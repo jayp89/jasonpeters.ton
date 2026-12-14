@@ -1,4 +1,5 @@
 
+import jaypAvatar from '../src/assets/logos/jayp';
 import React from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 
@@ -15,7 +16,7 @@ const IntroSection: React.FC = () => {
         {/* Profile Image */}
         <div className="relative w-40 h-40 rounded-full overflow-hidden border-2 border-amber-400/30 shadow-[0_0_30px_rgba(245,158,11,0.3)] z-10 bg-black">
             <img
-            src="https://etneco.ethio-tech.com/logos/jayp.png"
+            src={jaypAvatar}
             alt="JayP Avatar"
             className="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
             />

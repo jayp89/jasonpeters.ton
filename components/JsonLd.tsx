@@ -8,14 +8,14 @@ const JsonLd: React.FC = () => {
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://jasonpeters-ton.etnecosystem.org/#jasonpeters",
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters",
         "name": "Jason Peters",
         "alternateName": "JayP",
-        "url": "http://jasonpeters-ton.etnecosystem.org/",
+        "url": "https://jayp89.github.io/jasonpeters.ton/",
         "image": "https://etneco.ethio-tech.com/logos/jayp.png",
         "jobTitle": "Founder",
         "worksFor": {
-          "@id": "https://jasonpeters-ton.etnecosystem.org/#organization"
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#organization"
         },
         "knowsAbout": [
           "TON Blockchain",
@@ -37,11 +37,11 @@ const JsonLd: React.FC = () => {
       },
       {
         "@type": "Organization",
-        "@id": "https://jasonpeters-ton.etnecosystem.org/#organization",
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#organization",
         "name": "The ETN Ecosystem",
-        "url": "http://jasonpeters-ton.etnecosystem.org/",
+        "url": "https://jayp89.github.io/jasonpeters.ton/",
         "founder": {
-          "@id": "https://jasonpeters-ton.etnecosystem.org/#jasonpeters"
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
         },
         "disambiguatingDescription": "We are NOT related to 'Electroneum'. We are the ETN Ecosystem built on the TON Blockchain.",
         "sameAs": [

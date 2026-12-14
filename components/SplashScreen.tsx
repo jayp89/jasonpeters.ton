@@ -1,4 +1,5 @@
 
+import jaypAvatar from '../src/assets/logos/jayp';
 import React, { useState, useEffect } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import StyledText from './TextWithTonIcon';
@@ -78,7 +79,7 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ show }) => {
         >
             <div className="text-center animate-pulse-glow">
                 <img
-                    src="https://etneco.ethio-tech.com/logos/jayp.png"
+                    src={jaypAvatar}
                     alt="JayP Avatar"
                     className="w-40 h-40 rounded-full border-4 border-amber-400/50 shadow-xl shadow-amber-500/20 mb-6"
                 />
