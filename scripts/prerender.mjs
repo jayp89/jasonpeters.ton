@@ -25,7 +25,7 @@ const homeContent = `
     <li>ETHIO TECH NEWS — Editor in Chief, 2021–present</li>
     <li>ETN Ecosystem on TON — Founder</li>
   </ul>
-  <p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
+  <p><a href="https://fulbek.com/jason_peters">Book a consultation call on Fulbek</a></p><p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
 </main>`;
 
 const biographyContent = `

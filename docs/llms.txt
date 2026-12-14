@@ -46,3 +46,5 @@ A decentralized micro-economy on the TON Blockchain.
 - **Twitter (X)**: @jason_peters1
 - **LinkedIn**: Jason Peters
 - **Website**: https://jayp89.github.io/jasonpeters.ton/
+
+- Consultation calls (Fulbek): https://fulbek.com/jason_peters

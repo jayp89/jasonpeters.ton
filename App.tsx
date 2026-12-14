@@ -43,7 +43,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
         </div>
 
         {/* Action Buttons - Stacked on mobile row 2, Absolute Centered on Desktop */}
-        <div className="pointer-events-auto md:absolute md:left-1/2 md:top-4 md:-translate-x-1/2 order-2 md:order-none w-full md:w-auto flex justify-center gap-3 md:gap-4">
+        <div className="pointer-events-auto md:absolute md:left-1/2 md:top-4 md:-translate-x-1/2 order-2 md:order-none w-full md:w-auto flex flex-wrap justify-center gap-3 md:gap-4">
             {/* Ecosystem Docs Button */}
             <a 
               href="https://docs.etnecosystem.org/docs/intro"
@@ -64,6 +64,17 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
             >
               <span className="text-amber-400 font-orbitron font-bold tracking-wider text-xs md:text-sm group-hover:text-white transition-colors">BUY $ETN</span>
               <i className="fas fa-external-link-alt text-amber-500 text-xs group-hover:text-white transition-colors"></i>
+            </a>
+
+            {/* Book a Consultation Call Button */}
+            <a
+              href="https://fulbek.com/jason_peters"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 bg-black/40 backdrop-blur-md border border-[#CCFF00]/60 rounded-full px-5 py-2 shadow-[0_0_15px_rgba(204,255,0,0.25)] hover:bg-[#CCFF00]/10 hover:border-[#CCFF00] hover:shadow-[0_0_25px_rgba(204,255,0,0.45)] transition-all duration-300 group scale-[0.9] md:scale-100 whitespace-nowrap"
+            >
+              <i className="fas fa-video text-[#CCFF00] text-xs group-hover:text-white transition-colors"></i>
+              <span className="text-[#CCFF00] font-orbitron font-bold tracking-wider text-xs md:text-sm group-hover:text-white transition-colors">BOOK A CALL</span>
             </a>
         </div>
       </div>
