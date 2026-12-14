@@ -3,6 +3,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
+  // Temporary GitHub Pages project site (no custom DNS pointed at GitHub).
+  base: '/jasonpeters.ton/',
   plugins: [
     react(),
   ],

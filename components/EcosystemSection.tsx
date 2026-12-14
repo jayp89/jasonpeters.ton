@@ -1,4 +1,5 @@
 
+import etnEcosystemLogo from '../src/assets/logos/etn-ecosystem';
 import React from 'react';
 import AnimatedCard from './AnimatedCard';
 import { ETN_ECOSYSTEM_PROJECTS } from '../constants';
@@ -47,7 +48,7 @@ const EcosystemSection: React.FC = () => {
                     </p>
                 </div>
                 <div className="flex-shrink-0 hidden md:block animate-float">
-                    <img src="https://etn.ethio-tech.com/beta1/wp-content/uploads/2023/05/memeseason-final-4-e1685408938352-1024x987.png" alt="ETN Ecosystem Logo" className="w-32 h-32 md:w-40 md:h-40 filter drop-shadow-[0_0_25px_rgba(245,158,11,0.5)]" />
+                    <img src={etnEcosystemLogo} alt="ETN Ecosystem Logo" className="w-32 h-32 md:w-40 md:h-40 filter drop-shadow-[0_0_25px_rgba(245,158,11,0.5)]" />
                 </div>
             </div>
 

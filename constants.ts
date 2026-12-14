@@ -1,16 +1,25 @@
+import petersIndustrialLogo from './src/assets/logos/peters-industrial';
+import afroFmLogo from './src/assets/logos/afro-fm';
+import addisRegencyLogo from './src/assets/logos/addis-regency';
+import bunifuLogo from './src/assets/logos/bunifu';
+import ethiotechAiLogo from './src/assets/logos/ethiotech-ai';
+import ethioTechWithJpLogo from './src/assets/logos/ethio-tech-with-jp';
+import geezEsportLogo from './src/assets/logos/geez-esport';
+import ethiotechNewsLogo from './src/assets/logos/ethiotech-news';
+import etnEcosystemLogo from './src/assets/logos/etn-ecosystem';
 import { JourneyItem, SocialLink, EcosystemProject } from './types';
 
 export const JOURNEY_DATA: JourneyItem[] = [
-  { companyKey: "journey_1_company", roleKey: "journey_1_role", period: "Apr 2008 - Apr 2013", logoUrl: "https://etneco.ethio-tech.com/logos/peters-industrial.png" },
-  { companyKey: "journey_2_company", roleKey: "journey_2_role", period: "Jun 2009 - Oct 2015", logoUrl: "https://etneco.ethio-tech.com/logos/afro-fm.png" },
-  { companyKey: "journey_3_company", roleKey: "journey_3_role", period: "Sep 2011 - Jul 2012", logoUrl: "https://etneco.ethio-tech.com/logos/addis-regency.png" },
-  { companyKey: "journey_4_company", roleKey: "journey_4_role", period: "Dec 2013 - Nov 2021", logoUrl: "https://etneco.ethio-tech.com/logos/bunifu.jpg" },
-  { companyKey: "journey_5_company", roleKey: "journey_5_role", period: "Sep 2014 - Oct 2015", logoUrl: "https://etneco.ethio-tech.com/logos/afro-fm.png" },
-  { companyKey: "journey_6_company", roleKey: "journey_6_role", period: "Dec 2019 - Present", logoUrl: "https://etneco.ethio-tech.com/logos/ethiotech-ai.png" },
-  { companyKey: "journey_7_company", roleKey: "journey_7_role", period: "Dec 2019 - Present", logoUrl: "https://etneco.ethio-tech.com/logos/ethio-tech-with-jp.jpg" },
-  { companyKey: "journey_8_company", roleKey: "journey_8_role", period: "Oct 2020 - Present", logoUrl: "https://etneco.ethio-tech.com/logos/geez-esport.jpg" },
-  { companyKey: "journey_9_company", roleKey: "journey_9_role", period: "Sep 2021 - Present", logoUrl: "https://etneco.ethio-tech.com/logos/ethiotech-news.jpg" },
-  { companyKey: "journey_10_company", roleKey: "journey_10_role", period: "2024 - Present", logoUrl: "https://etn.ethio-tech.com/beta1/wp-content/uploads/2023/05/memeseason-final-4-e1685408938352-1024x987.png" },
+  { companyKey: "journey_1_company", roleKey: "journey_1_role", period: "Apr 2008 - Apr 2013", logoUrl: petersIndustrialLogo },
+  { companyKey: "journey_2_company", roleKey: "journey_2_role", period: "Jun 2009 - Oct 2015", logoUrl: afroFmLogo },
+  { companyKey: "journey_3_company", roleKey: "journey_3_role", period: "Sep 2011 - Jul 2012", logoUrl: addisRegencyLogo },
+  { companyKey: "journey_4_company", roleKey: "journey_4_role", period: "Dec 2013 - Nov 2021", logoUrl: bunifuLogo },
+  { companyKey: "journey_5_company", roleKey: "journey_5_role", period: "Sep 2014 - Oct 2015", logoUrl: afroFmLogo },
+  { companyKey: "journey_6_company", roleKey: "journey_6_role", period: "Dec 2019 - Present", logoUrl: ethiotechAiLogo },
+  { companyKey: "journey_7_company", roleKey: "journey_7_role", period: "Dec 2019 - Present", logoUrl: ethioTechWithJpLogo },
+  { companyKey: "journey_8_company", roleKey: "journey_8_role", period: "Oct 2020 - Present", logoUrl: geezEsportLogo },
+  { companyKey: "journey_9_company", roleKey: "journey_9_role", period: "Sep 2021 - Present", logoUrl: ethiotechNewsLogo },
+  { companyKey: "journey_10_company", roleKey: "journey_10_role", period: "2024 - Present", logoUrl: etnEcosystemLogo },
 ];
 
 export const SOCIAL_LINKS: SocialLink[] = [

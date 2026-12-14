@@ -1,4 +1,5 @@
 
+import coffeeImage from '../src/assets/logos/Coffee';
 import React, { useState } from 'react';
 import AnimatedCard from './AnimatedCard';
 import { TON_WALLET_ADDRESS, TON_AMOUNT_NANOTON } from '../constants';
@@ -27,7 +28,7 @@ const CoffeeSection: React.FC = () => {
                 <div className="relative group">
                     <div className="absolute inset-0 bg-amber-500/20 blur-xl rounded-full group-hover:bg-amber-500/30 transition-all duration-500"></div>
                     <img
-                        src="https://etneco.ethio-tech.com/logos/Coffee.webp"
+                        src={coffeeImage}
                         alt="Cup of coffee"
                         className="relative w-48 h-48 object-contain filter drop-shadow-[0_0_15px_rgba(245,158,11,0.3)] transform transition-transform duration-500 group-hover:scale-105 group-hover:rotate-6"
                     />

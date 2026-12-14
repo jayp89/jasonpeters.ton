@@ -18,10 +18,10 @@ const HomePage: React.FC = () => {
       <Helmet>
         <title>Jason Peters - The Digital Alchemist</title>
         <meta name="description" content="An immersive portfolio for Jason Peters (JayP), a Tech Alchemist and founder of the ETN Ecosystem on the TON Blockchain. Explore the future of Web3 and AI." />
-        <link rel="canonical" href="https://jasonpeters-ton.etnecosystem.org/" />
+        <link rel="canonical" href="https://jayp89.github.io/jasonpeters.ton/" />
         <meta property="og:title" content="Jason Peters - The Digital Alchemist" />
         <meta property="og:description" content="An immersive portfolio for Jason Peters (JayP), founder of the ETN Ecosystem on TON (Jetton). Distinct from Electroneum." />
-        <meta property="og:url" content="https://jasonpeters-ton.etnecosystem.org/" />
+        <meta property="og:url" content="https://jayp89.github.io/jasonpeters.ton/" />
       </Helmet>
       
       <JsonLd />

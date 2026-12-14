@@ -87,7 +87,7 @@ const App: React.FC = () => {
   const [isMounted, setIsMounted] = useState(false);
   
   // Splash only on the home page; deep links go straight to content.
-  const shouldShowSplash = () => window.location.pathname === '/';
+  const shouldShowSplash = () => window.location.pathname === import.meta.env.BASE_URL;
 
   const [showSplash, setShowSplash] = useState(shouldShowSplash());
   
@@ -112,7 +112,7 @@ const App: React.FC = () => {
         <title>Jason Peters - The Digital Alchemist</title>
       </Helmet>
       <LanguageProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
             <ScrollToTop />
             {/* Splash Screen is an overlay. It does not unmount the app content.
                 This ensures bots can read content immediately behind it. */}

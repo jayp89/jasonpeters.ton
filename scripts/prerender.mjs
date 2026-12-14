@@ -25,7 +25,7 @@ const homeContent = `
     <li>ETHIO TECH NEWS — Editor in Chief, 2021–present</li>
     <li>ETN Ecosystem on TON — Founder</li>
   </ul>
-  <p><a href="/biography/">Read the full biography of Jason Peters</a></p>
+  <p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
 </main>`;
 
 const biographyContent = `
@@ -35,7 +35,7 @@ const biographyContent = `
   <p>His career runs from industrial management at Peters Industrial Enterprises PLC to broadcasting at 105.3 Afro FM, hospitality at the Addis Regency Hotel, and advertising as General Partner and Marketing Director of Bunifu Advertising.</p>
   <p>In December 2019 he founded Ethio Tech AI, builder of Maqdala-AI, an Ethiopian-language large language model, and ETHIO ቴክ with JayP, Ethiopia's No. 1 technology channel. He is a founding member and CTO of Ge'ez eSport, Editor in Chief of ETHIO TECH NEWS, host of CYBER Ethiopia, and founder of the ETN Ecosystem on the TON Blockchain — well over 30 platforms rooted in Netsa (ነፃ, freedom), and distinct from Electroneum.</p>
   <p>His strategy embeds technology in Ethiopian history, language and tradition — Maqdala, Ge'ez, the Jebena — building trust through media and community, then funnelling that community toward Ethiopian-built technology products.</p>
-  <p><a href="/">Back to the Jason Peters portfolio home page</a></p>
+  <p><a href="/jasonpeters.ton/">Back to the Jason Peters portfolio home page</a></p>
 </main>`;
 
 function withContent(html, content) {
@@ -51,8 +51,8 @@ let bio = shell
            '<title>Biography | Jason Peters - The Digital Alchemist</title>')
   .replace(/<meta name="description" content="[^"]*" \/>/,
            '<meta name="description" content="Read the comprehensive biography of Jason Peters (JayP): early life in Addis Ababa, Afro FM, Ethio Tech AI, Maqdala-AI, ETHIO ቴክ with JayP and the ETN Ecosystem on TON." />')
-  .replaceAll('https://jasonpeters-ton.etnecosystem.org/"',
-              'https://jasonpeters-ton.etnecosystem.org/biography/"');
+  .replaceAll('https://jayp89.github.io/jasonpeters.ton/"',
+              'https://jayp89.github.io/jasonpeters.ton/biography/"');
 mkdirSync(join(dist, 'biography'), { recursive: true });
 writeFileSync(join(dist, 'biography', 'index.html'), withContent(bio, biographyContent));
 
