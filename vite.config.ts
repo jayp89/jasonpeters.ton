@@ -8,5 +8,8 @@ export default defineConfig({
   ],
   build: {
     outDir: 'dist',
+    // Inline fonts/icons as data URIs so the docs/ GitHub Pages deploy
+    // is self-contained text files with no external CDN dependency.
+    assetsInlineLimit: 10000000,
   }
 });
