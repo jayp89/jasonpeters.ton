@@ -11,7 +11,7 @@ const JsonLd: React.FC = () => {
         "@id": "https://jasonpeters-ton.etnecosystem.org/#jasonpeters",
         "name": "Jason Peters",
         "alternateName": "JayP",
-        "url": "http://jasonpeters-ton.etnecosystem.org/",
+        "url": "https://jasonpeters-ton.etnecosystem.org/",
         "image": "https://etneco.ethio-tech.com/logos/jayp.png",
         "jobTitle": "Founder",
         "worksFor": {
@@ -39,7 +39,7 @@ const JsonLd: React.FC = () => {
         "@type": "Organization",
         "@id": "https://jasonpeters-ton.etnecosystem.org/#organization",
         "name": "The ETN Ecosystem",
-        "url": "http://jasonpeters-ton.etnecosystem.org/",
+        "url": "https://jasonpeters-ton.etnecosystem.org/",
         "founder": {
           "@id": "https://jasonpeters-ton.etnecosystem.org/#jasonpeters"
         },

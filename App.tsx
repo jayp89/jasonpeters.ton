@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
-import { HashRouter, Routes, Route, useLocation, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-router-dom';
 import { Helmet, HelmetProvider } from 'react-helmet-async';
 import { LanguageProvider } from './contexts/LanguageContext';
 import LanguageSwitcher from './components/LanguageSwitcher';
@@ -9,13 +9,6 @@ import Background from './components/Background';
 import HomePage from './components/pages/HomePage';
 import BiographyPage from './components/pages/BiographyPage';
 import { SOCIAL_LINKS } from './constants';
-
-// Helper function to detect search engine bots
-const isSearchBot = (): boolean => {
-  if (typeof navigator === 'undefined') return false;
-  const ua = navigator.userAgent.toLowerCase();
-  return /bot|googlebot|crawler|spider|robot|crawling/i.test(ua);
-};
 
 const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return (
@@ -91,20 +84,10 @@ const ScrollToTop = () => {
 }
 
 const App: React.FC = () => {
-  const isBot = isSearchBot();
   const [isMounted, setIsMounted] = useState(false);
   
-  // Logic to determine if splash screen should be shown
-  const shouldShowSplash = () => {
-    if (isBot) return false;
-    if (typeof window === 'undefined') return false;
-    
-    // Check current hash to see if we are deep linking
-    const hash = window.location.hash;
-    // Only show splash on root path ('', '#', or '#/')
-    // If hash is '#/biography', this returns false
-    return hash === '' || hash === '#' || hash === '#/';
-  };
+  // Splash only on the home page; deep links go straight to content.
+  const shouldShowSplash = () => window.location.pathname === '/';
 
   const [showSplash, setShowSplash] = useState(shouldShowSplash());
   
@@ -129,7 +112,7 @@ const App: React.FC = () => {
         <title>Jason Peters - The Digital Alchemist</title>
       </Helmet>
       <LanguageProvider>
-        <HashRouter>
+        <BrowserRouter>
             <ScrollToTop />
             {/* Splash Screen is an overlay. It does not unmount the app content.
                 This ensures bots can read content immediately behind it. */}
@@ -143,7 +126,7 @@ const App: React.FC = () => {
                     <Route path="*" element={<Navigate to="/" replace />} />
                 </Routes>
             </Layout>
-        </HashRouter>
+        </BrowserRouter>
       </LanguageProvider>
     </HelmetProvider>
   );

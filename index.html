@@ -9,7 +9,9 @@
     <!-- SEO Meta Tags -->
     <meta name="description" content="An immersive portfolio for Jason Peters (JayP), a Tech Alchemist and founder of the ETN Ecosystem on the TON Blockchain (Jetton: EQAz...5Vl). NOTE: We are NOT related to Electroneum." />
     <meta name="keywords" content="Jason Peters, JayP, Digital Alchemist, TON Blockchain, ETN Ecosystem, Ethio Tech AI, Maqdala-AI, Web3, Cryptocurrency, Addis Ababa, Ethiopia, Tech Visionary, Jetton, TON Jetton, EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl, $ETN" />
-    <link rel="canonical" href="http://jasonpeters-ton.etnecosystem.org/" />
+    <link rel="canonical" href="https://jasonpeters-ton.etnecosystem.org/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="icon" type="image/png" href="https://etneco.ethio-tech.com/logos/jayp.png" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
     
     <!-- AI & LLM Discovery -->
@@ -17,7 +19,7 @@
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="http://jasonpeters-ton.etnecosystem.org/" />
+    <meta property="og:url" content="https://jasonpeters-ton.etnecosystem.org/" />
     <meta property="og:title" content="Jason Peters - The Digital Alchemist" />
     <meta property="og:description" content="An immersive portfolio for Jason Peters (JayP), founder of the ETN Ecosystem on TON (Jetton). Distinct from Electroneum." />
     <meta property="og:image" content="https://etneco.ethio-tech.com/logos/jayp.png" />
@@ -25,7 +27,7 @@
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="http://jasonpeters-ton.etnecosystem.org/" />
+    <meta property="twitter:url" content="https://jasonpeters-ton.etnecosystem.org/" />
     <meta property="twitter:title" content="Jason Peters - The Digital Alchemist" />
     <meta property="twitter:description" content="An immersive portfolio for Jason Peters (JayP), founder of the ETN Ecosystem on TON (Jetton). Distinct from Electroneum." />
     <meta property="twitter:image" content="https://etneco.ethio-tech.com/logos/jayp.png" />
@@ -35,76 +37,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
     
-    <!-- Tailwind CSS with Custom Config -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: {
-              orbitron: ['Orbitron', 'sans-serif'],
-              rajdhani: ['Rajdhani', 'sans-serif'],
-            },
-            colors: {
-              'ton-blue': '#0098EA',
-              'etn-gold': '#f59e0b',
-            },
-            animation: {
-              'fade-in-up': 'fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1)',
-              'pulse-glow': 'pulseGlow 3s ease-in-out infinite',
-              'float': 'float 6s ease-in-out infinite',
-              'blink-caret': 'blinkCaret 1s step-end infinite',
-              'blob': 'blob 10s infinite',
-            },
-            keyframes: {
-              fadeInUp: {
-                'from': { opacity: '0', transform: 'translateY(3rem)' },
-                'to': { opacity: '1', transform: 'translateY(0)' },
-              },
-              pulseGlow: {
-                '0%, 100%': { transform: 'scale(1)', filter: 'drop-shadow(0 0 15px rgba(218, 165, 32, 0.3))' },
-                '50%': { transform: 'scale(1.02)', filter: 'drop-shadow(0 0 25px rgba(218, 165, 32, 0.6))' },
-              },
-              float: {
-                '0%': { transform: 'translateY(0px)' },
-                '50%': { transform: 'translateY(-10px)' },
-                '100%': { transform: 'translateY(0px)' },
-              },
-              blinkCaret: {
-                'from, to': { borderColor: 'transparent' },
-                '50%': { borderColor: '#daa520' },
-              },
-              blob: {
-                '0%': { transform: 'translate(0px, 0px) scale(1)' },
-                '33%': { transform: 'translate(50px, -50px) scale(1.2)' },
-                '66%': { transform: 'translate(-30px, 40px) scale(0.8)' },
-                '100%': { transform: 'translate(0px, 0px) scale(1)' },
-              }
-            }
-          }
-        }
-      }
-    </script>
-<script type="importmap">
-{
-  "imports": {
-    "react": "https://esm.sh/react@18.3.1",
-    "react/": "https://esm.sh/react@18.3.1/",
-    "react-dom": "https://esm.sh/react-dom@18.3.1",
-    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
-    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
-    "vite": "https://esm.sh/vite@^5.0.0",
-    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^4.2.0",
-    "react-router-dom": "https://esm.sh/react-router-dom@6.22.3?external=react,react-dom",
-    "react-router": "https://esm.sh/react-router@6.22.3?external=react,react-dom",
-    "@remix-run/router": "https://esm.sh/@remix-run/router@1.15.3",
-    "react-helmet-async": "https://esm.sh/react-helmet-async@2.0.4?external=react,react-dom"
-  }
-}
-</script>
 </head>
 <body>
     <div id="root"></div>
+    <script>
+      // Legacy hash-route URLs (/#/biography) -> clean indexable paths.
+      if (window.location.hash.startsWith('#/')) {
+        var target = window.location.hash.slice(1);
+        window.location.replace(target === '/' ? '/' : target.replace(/\/?$/, '/'));
+      }
+    </script>
     <script type="module" src="./index.tsx"></script>
     
     <!-- SVG Definitions for Icons (Hidden) -->

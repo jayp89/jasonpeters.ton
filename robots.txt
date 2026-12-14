@@ -1,7 +1,4 @@
-User-agent: Searchbot
-User-agent: Crawlbot
 User-agent: *
 Allow: /
-Allow: /llms.txt
 
-Sitemap: http://jasonpeters-ton.etnecosystem.org/sitemap.xml
+Sitemap: https://jasonpeters-ton.etnecosystem.org/sitemap.xml

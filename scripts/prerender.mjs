@@ -1,0 +1,62 @@
+// Build-time prerender for search engines and no-JS visitors.
+// The React app replaces this static content on mount; it mirrors the
+// same public content the app renders, so crawlers get real HTML in the
+// first response instead of an empty SPA shell.
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { join } from 'node:path';
+
+const dist = join(process.cwd(), 'dist');
+const shell = readFileSync(join(dist, 'index.html'), 'utf8');
+
+const homeContent = `
+<main>
+  <h1>Jason Peters — The Digital Alchemist</h1>
+  <p>Jason Aaron Peters, known as JayP, is a South African national born in Durban and raised in Addis Ababa, Ethiopia. Fluent in English and Amharic, he works at the intersection of media, artificial intelligence, eSports and Web3.</p>
+  <p>He is the founder of <strong>ETHIO ቴክ with JayP</strong> — የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል (Ethiopia's No. 1 technology channel) — of Ethio Tech AI and its Ethiopian-language model Maqdala-AI, a founding member and CTO of Ge'ez eSport, and the founder of the ETN Ecosystem on the TON Blockchain, an ecosystem of well over 30 platforms rooted in Netsa (ነፃ, freedom). The ETN Ecosystem is distinct from Electroneum.</p>
+  <h2>Journey</h2>
+  <ul>
+    <li>Peters Industrial Enterprises PLC — General Manager, 2008–2013</li>
+    <li>105.3 Afro FM — Presenter, Producer and Program Manager, 2009–2015</li>
+    <li>Addis Regency Hotel — Manager, 2011–2012</li>
+    <li>Bunifu Advertising — General Partner and Marketing Director, 2013–2021</li>
+    <li>Ethio Tech AI and Maqdala-AI — Founder and CEO, 2019–present</li>
+    <li>ETHIO ቴክ with JayP — Founder and Host, 2019–present</li>
+    <li>Ge'ez eSport — Founding Member and CTO, 2020–present</li>
+    <li>ETHIO TECH NEWS — Editor in Chief, 2021–present</li>
+    <li>ETN Ecosystem on TON — Founder</li>
+  </ul>
+  <p><a href="/biography/">Read the full biography of Jason Peters</a></p>
+</main>`;
+
+const biographyContent = `
+<main>
+  <h1>Biography of Jason Peters (JayP)</h1>
+  <p>Jason Aaron Peters was born in 1989 in Durban, KwaZulu-Natal, South Africa, and raised in Addis Ababa, Ethiopia, where he developed an early interest in computers and network infrastructure and became fluent in Amharic.</p>
+  <p>His career runs from industrial management at Peters Industrial Enterprises PLC to broadcasting at 105.3 Afro FM, hospitality at the Addis Regency Hotel, and advertising as General Partner and Marketing Director of Bunifu Advertising.</p>
+  <p>In December 2019 he founded Ethio Tech AI, builder of Maqdala-AI, an Ethiopian-language large language model, and ETHIO ቴክ with JayP, Ethiopia's No. 1 technology channel. He is a founding member and CTO of Ge'ez eSport, Editor in Chief of ETHIO TECH NEWS, host of CYBER Ethiopia, and founder of the ETN Ecosystem on the TON Blockchain — well over 30 platforms rooted in Netsa (ነፃ, freedom), and distinct from Electroneum.</p>
+  <p>His strategy embeds technology in Ethiopian history, language and tradition — Maqdala, Ge'ez, the Jebena — building trust through media and community, then funnelling that community toward Ethiopian-built technology products.</p>
+  <p><a href="/">Back to the Jason Peters portfolio home page</a></p>
+</main>`;
+
+function withContent(html, content) {
+  return html.replace('<div id="root"></div>', `<div id="root">${content}</div>`);
+}
+
+writeFileSync(join(dist, 'index.html'), withContent(shell, homeContent));
+
+// Biography as a real directory index so /biography/ returns 200 on
+// GitHub Pages with its own title, description and canonical.
+let bio = shell
+  .replace('<title>Jason Peters - The Digital Alchemist</title>',
+           '<title>Biography | Jason Peters - The Digital Alchemist</title>')
+  .replace(/<meta name="description" content="[^"]*" \/>/,
+           '<meta name="description" content="Read the comprehensive biography of Jason Peters (JayP): early life in Addis Ababa, Afro FM, Ethio Tech AI, Maqdala-AI, ETHIO ቴክ with JayP and the ETN Ecosystem on TON." />')
+  .replaceAll('https://jasonpeters-ton.etnecosystem.org/"',
+              'https://jasonpeters-ton.etnecosystem.org/biography/"');
+mkdirSync(join(dist, 'biography'), { recursive: true });
+writeFileSync(join(dist, 'biography', 'index.html'), withContent(bio, biographyContent));
+
+// SPA fallback for any other clean path (GitHub Pages serves 404.html).
+writeFileSync(join(dist, '404.html'), shell);
+
+console.log('Prerendered /, /biography/ and 404 fallback.');

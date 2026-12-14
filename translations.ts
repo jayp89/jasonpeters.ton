@@ -44,7 +44,7 @@ export const translations: Translations = {
         journey_5_role: "Program Manager",
         journey_6_company: "Ethio Tech AI",
         journey_6_role: "Founder/CEO",
-        journey_7_company: "ETHIO TECH with JayP",
+        journey_7_company: "ETHIO ቴክ with JayP",
         journey_7_role: "Founder",
         journey_8_company: "Ge'ez eSport",
         journey_8_role: "Founding Member & CTO",
@@ -147,7 +147,7 @@ export const translations: Translations = {
         // Executive Summary
         bio_exec_summary_title: "Executive Summary",
         bio_exec_summary_p1: `Jason Aaron Peters, known widely by his professional persona "JayP," stands as a prominent and multifaceted figure at the intersection of media, technology, and entrepreneurship in Ethiopia. A South African national raised in Addis Ababa, his career is a compelling narrative of adaptation, cultural integration, and innovation. Over nearly two decades, Peters has charted a course from industrial management and broadcasting to the frontiers of artificial intelligence, eSports, and Web3 technology.`,
-        bio_exec_summary_p2: `He first gained public recognition through his extensive work in radio at 105.3 Afro FM, where he honed his skills as a communicator and media strategist. This foundation paved the way for the creation of a powerful digital media ecosystem, centered around the influential "ETHIO TECH with JayP" brand. This platform, which he has positioned as "Ethiopia's #1 Tech Channel," has established him as a leading voice and educator in the nation's burgeoning tech scene.`,
+        bio_exec_summary_p2: `He first gained public recognition through his extensive work in radio at 105.3 Afro FM, where he honed his skills as a communicator and media strategist. This foundation paved the way for the creation of a powerful digital media ecosystem, centered around the influential "ETHIO ቴክ with JayP" brand. This platform, which he has positioned as "Ethiopia's #1 Tech Channel," has established him as a leading voice and educator in the nation's burgeoning tech scene.`,
         bio_exec_summary_p3: `As a founder and CEO, Peters has demonstrated a consistent ability to identify and capitalize on emerging technological trends, leveraging a deep, nuanced understanding of the Ethiopian market. His company, Ethio Tech AI, developed Maqdala-AI, a pioneering Large Language Model (LLM) focused on Ethiopian languages. His ventures in eSports (Ge'ez eSport) and blockchain (The ETN Ecosystem) showcase a sophisticated strategy of embedding modern technology within local heritage to foster community and drive adoption.`,
         bio_exec_summary_p4: `His career demonstrates a sophisticated, self-reinforcing model: leveraging media influence to educate and build a community, then driving that community's adoption of his own culturally resonant technology products. Through this integrated approach, Jason Peters has evolved from a media personality into a key architect and translator of Ethiopia's digital future.`,
 
@@ -178,7 +178,7 @@ export const translations: Translations = {
         bio_chrono_row5_role: "Founder/CEO",
         bio_chrono_row5_notes: "Established Ethiopia's first AI organization, predating the national AI ministry/institute.",
         bio_chrono_row6_period: "Dec 2019 - Present",
-        bio_chrono_row6_org: "ETHIO TECH with JayP",
+        bio_chrono_row6_org: "ETHIO ቴክ with JayP",
         bio_chrono_row6_role: "Founder, Host, Content Creator",
         bio_chrono_row6_notes: "Created and hosts Ethiopia's leading technology-focused YouTube channel and media brand.",
         bio_chrono_row7_period: "Oct 2020 - Present",
@@ -213,8 +213,8 @@ export const translations: Translations = {
         
         // Media Ecosystem
         bio_media_title: `The Digital Vanguard: Building the "ETHIO TECH" Media Ecosystem`,
-        bio_media_subtitle1: `"ETHIO TECH with JayP" YouTube Channel`,
-        bio_media_p1: `The flagship of this ecosystem is the YouTube channel <strong>ETHIO TECH with JayP</strong>, founded in December 2019. The channel is explicitly branded in Amharic as "የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል" ("Ethiopia's number 1 technology channel"). As the sole creative force, JayP researches, edits, and presents all content, which ranges from tech reviews (e.g., Samsung Galaxy A12), and hardware projects (e.g., Raspberry Pi Zero W) to tutorials on digital marketing and making money online.`,
+        bio_media_subtitle1: `"ETHIO ቴክ with JayP" YouTube Channel`,
+        bio_media_p1: `The flagship of this ecosystem is the YouTube channel <strong>ETHIO ቴክ with JayP</strong>, founded in December 2019. The channel is explicitly branded in Amharic as "የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል" ("Ethiopia's number 1 technology channel"). As the sole creative force, JayP researches, edits, and presents all content, which ranges from tech reviews (e.g., Samsung Galaxy A12), and hardware projects (e.g., Raspberry Pi Zero W) to tutorials on digital marketing and making money online.`,
         bio_media_p2: `Analysis of the channel's content reveals a strategic evolution. While founded on general technology, its most popular and recent videos are heavily concentrated in FinTech, particularly cryptocurrency. Videos analyzing crypto-gaming platforms like Hamster Kombat have garnered exceptionally high view counts. This shift reflects a response to clear market demand, serving the dual purpose of capturing a highly motivated audience and cultivating a community receptive to his own FinTech ventures.`,
         bio_media_subtitle2: `"CYBER Ethiopia" Podcast and Broadcast`,
         bio_media_p3: `Complementing his YouTube presence, Peters hosts <strong>CYBER Ethiopia</strong>, a technology-focused podcast. The show is distributed on major platforms (Apple Podcasts, Spotify) and, significantly, is also broadcast as an "English Tech news Update" every Monday on <strong>104.7 EBC radio</strong>, a major state-affiliated broadcast outlet. This hybrid digital and traditional broadcast strategy allows him to reach diverse demographics, from digitally-native youth to a broader audience that relies on traditional radio.`,
@@ -242,7 +242,7 @@ export const translations: Translations = {
         bio_ventures_p8: `The project is a micro-economy experiment designed to create real-world applications for digital currencies in Africa. Its identity is rooted in the Amharic word <strong>"Netsa" (ነፃ)</strong>, meaning "free" or "liberation," encapsulating the core tenet of empowerment. The ecosystem is centered around the <strong>ET NETSA Coin ($ETN)</strong> and a suite of "ET Netsa Apps™".`,
         bio_ventures_p9: `The choice of the TON blockchain is strategic, leveraging its low fees and integration with the Telegram messaging app, which has massive user penetration in Ethiopia. To foster engagement, the ecosystem launched an innovative, Ethiopian-themed Telegram airdrop game where players collect digital coins while avoiding the "Jebena," the traditional clay coffee pot.`,
         bio_ventures_subtitle4: "Platforms within The ETN Ecosystem",
-        bio_ventures_p10: `The ecosystem has an ambitious roadmap of 27 distinct services, including:`,
+        bio_ventures_p10: `The ecosystem has an ambitious ecosystem of well over 30 platforms, including:`,
         bio_ventures_table1_header1: "Platform/Utility",
         bio_ventures_table1_header2: "Description/Purpose",
         bio_ventures_t1r1_c1: "ETN Learn",
@@ -380,7 +380,7 @@ export const translations: Translations = {
         journey_5_role: "Программный менеджер",
         journey_6_company: "Ethio Tech AI",
         journey_6_role: "Основатель/Генеральный директор",
-        journey_7_company: "ETHIO TECH with JayP",
+        journey_7_company: "ETHIO ቴክ with JayP",
         journey_7_role: "Основатель",
         journey_8_company: "Ge'ez eSport",
         journey_8_role: "Член-основатель и технический директор",
@@ -483,7 +483,7 @@ export const translations: Translations = {
         // Executive Summary
         bio_exec_summary_title: "Краткое содержание",
         bio_exec_summary_p1: `Джейсон Аарон Питерс, широко известный под своим профессиональным псевдонимом "JayP", является выдающейся и многогранной фигурой на стыке медиа, технологий и предпринимательства в Эфиопии. Гражданин Южной Африки, выросший в Аддис-Абебе, его карьера представляет собой убедительное повествование об адаптации, культурной интеграции и инновациях. За почти два десятилетия Питерс прошел путь от промышленного управления и радиовещания до передовых рубежей искусственного интеллекта, киберспорта и технологии Web3.`,
-        bio_exec_summary_p2: `Впервые он получил общественное признание благодаря своей обширной работе на радио 105.3 Afro FM, где он оттачивал свои навыки коммуникатора и медиа-стратега. Эта основа проложила путь к созданию мощной цифровой медиа-экосистемы, сосредоточенной вокруг влиятельного бренда "ETHIO TECH with JayP". Эта платформа, которую он позиционирует как "Технологический канал №1 в Эфиопии", утвердила его в качестве ведущего голоса и просветителя на бурно развивающейся технологической сцене страны.`,
+        bio_exec_summary_p2: `Впервые он получил общественное признание благодаря своей обширной работе на радио 105.3 Afro FM, где он оттачивал свои навыки коммуникатора и медиа-стратега. Эта основа проложила путь к созданию мощной цифровой медиа-экосистемы, сосредоточенной вокруг влиятельного бренда "ETHIO ቴክ with JayP". Эта платформа, которую он позиционирует как "Технологический канал №1 в Эфиопии", утвердила его в качестве ведущего голоса и просветителя на бурно развивающейся технологической сцене страны.`,
         bio_exec_summary_p3: `Как основатель и генеральный директор, Питерс продемонстрировал постоянную способность выявлять и использовать возникающие технологические тенденции, опираясь на глубокое, тонкое понимание эфиопского рынка. Его компания, Ethio Tech AI, разработала Maqdala-AI, новаторскую большую языковую модель (LLM), ориентированную на эфиопские языки. Его предприятия в киберспорте (Ge'ez eSport) и блокчейне (The ETN Ecosystem) демонстрируют сложную стратегию внедрения современных технологий в местное наследие для содействия сообществу и стимулирования внедрения.`,
         bio_exec_summary_p4: `Его карьера демонстрирует сложную, самоподкрепляющуюся модель: использование медийного влияния для обучения и создания сообщества, а затем стимулирование принятия этим сообществом его собственных культурно-резонансных технологических продуктов. Благодаря этому комплексному подходу Джейсон Питерс превратился из медийной личности в ключевого архитектора и транслятора цифрового будущего Эфиопии.`,
 
@@ -514,7 +514,7 @@ export const translations: Translations = {
         bio_chrono_row5_role: "Основатель/Генеральный директор",
         bio_chrono_row5_notes: "Основал первую в Эфиопии организацию по искусственному интеллекту, опередив национальное министерство/институт ИИ.",
         bio_chrono_row6_period: "Дек 2019 - Наст. время",
-        bio_chrono_row6_org: "ETHIO TECH with JayP",
+        bio_chrono_row6_org: "ETHIO ቴክ with JayP",
         bio_chrono_row6_role: "Основатель, Ведущий, Создатель контента",
         bio_chrono_row6_notes: "Создал и ведет ведущий технологический YouTube-канал и медиа-бренд Эфиопии.",
         bio_chrono_row7_period: "Окт 2020 - Наст. время",
@@ -549,8 +549,8 @@ export const translations: Translations = {
 
         // Media Ecosystem
         bio_media_title: `Цифровой авангард: создание медиа-экосистемы "ETHIO TECH"`,
-        bio_media_subtitle1: `YouTube-канал "ETHIO TECH with JayP"`,
-        bio_media_p1: `Флагманом этой экосистемы является YouTube-канал <strong>ETHIO TECH with JayP</strong>, основанный в декабре 2019 года. Канал явно брендирован на амхарском как "የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል" ("Технологический канал №1 в Эфиопии"). Как единственная творческая сила, JayP исследует, редактирует и представляет весь контент, который варьируется от обзоров техники (например, Samsung Galaxy A12) и аппаратных проектов (например, Raspberry Pi Zero W) до учебных пособий по цифровому маркетингу и заработку в Интернете.`,
+        bio_media_subtitle1: `YouTube-канал "ETHIO ቴክ with JayP"`,
+        bio_media_p1: `Флагманом этой экосистемы является YouTube-канал <strong>ETHIO ቴክ with JayP</strong>, основанный в декабре 2019 года. Канал явно брендирован на амхарском как "የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል" ("Технологический канал №1 в Эфиопии"). Как единственная творческая сила, JayP исследует, редактирует и представляет весь контент, который варьируется от обзоров техники (например, Samsung Galaxy A12) и аппаратных проектов (например, Raspberry Pi Zero W) до учебных пособий по цифровому маркетингу и заработку в Интернете.`,
         bio_media_p2: `Анализ контента канала выявляет стратегическую эволюцию. Хотя канал был основан на общих технологиях, его самые популярные и последние видео в значительной степени сосредоточены на финтехе, в частности на криптовалюте. Видео, анализирующие крипто-игровые платформы, такие как Hamster Kombat, набрали исключительно большое количество просмотров. Этот сдвиг отражает реакцию на явный рыночный спрос, служа двойной цели: привлечению высокомотивированной аудитории и созданию сообщества, восприимчивого к его собственным финтех-проектам.`,
         bio_media_subtitle2: `Подкаст и вещание "CYBER Ethiopia"`,
         bio_media_p3: `В дополнение к своему присутствию на YouTube, Питерс ведет <strong>CYBER Ethiopia</strong>, технологический подкаст. Шоу распространяется на крупных платформах (Apple Podcasts, Spotify) и, что важно, также транслируется как "English Tech news Update" каждый понедельник на <strong>104.7 EBC radio</strong>, крупном государственном вещательном канале. Эта гибридная стратегия цифрового и традиционного вещания позволяет ему охватывать различные демографические группы, от цифровых аборигенов до более широкой аудитории, которая полагается на традиционное радио.`,
@@ -578,7 +578,7 @@ export const translations: Translations = {
         bio_ventures_p8: `Проект представляет собой эксперимент по созданию микроэкономики, направленный на создание реальных приложений для цифровых валют в Африке. Его идентичность коренится в амхарском слове <strong>"Netsa" (ነፃ)</strong>, что означает "свободный" или "освобождение", воплощая основной принцип расширения прав и возможностей. Экосистема сосредоточена вокруг <strong>ET NETSA Coin ($ETN)</strong> и набора "ET Netsa Apps™".`,
         bio_ventures_p9: `Выбор блокчейна TON является стратегическим, используя его низкие комиссии и интеграцию с мессенджером Telegram, который имеет огромное количество пользователей в Эфиопии. Для стимулирования вовлеченности экосистема запустила инновационную игру-аирдроп в Telegram на эфиопскую тематику, где игроки собирают цифровые монеты, избегая "Джебена", традиционного глиняного кофейника.`,
         bio_ventures_subtitle4: "Платформы в The ETN Ecosystem",
-        bio_ventures_p10: `Экосистема имеет амбициозную дорожную карту из 27 различных сервисов, включая:`,
+        bio_ventures_p10: `Экосистема имеет амбициозную экосистему из более чем 30 платформ, включая:`,
         bio_ventures_table1_header1: "Платформа/Утилита",
         bio_ventures_table1_header2: "Описание/Назначение",
         bio_ventures_t1r1_c1: "ETN Learn",
@@ -716,7 +716,7 @@ export const translations: Translations = {
         journey_5_role: "የፕሮግራም ሥራ አስኪያጅ",
         journey_6_company: "ኢትዮ ቴክ ኤ አይ",
         journey_6_role: "መሥራች/ዋና ሥራ አስፈፃሚ",
-        journey_7_company: "ETHIO TECH with JayP",
+        journey_7_company: "ETHIO ቴክ with JayP",
         journey_7_role: "መሥራች",
         journey_8_company: "ግዕዝ ኢስፖርት",
         journey_8_role: "መሥራች አባል እና ዋና የቴክኖሎጂ ኦፊሰር",
@@ -819,7 +819,7 @@ export const translations: Translations = {
         // Executive Summary
         bio_exec_summary_title: "ማጠቃለያ",
         bio_exec_summary_p1: `ጄሰን አሮን ፒተርስ፣ በሙያው "JayP" በሚለው ስሙ በሰፊው የሚታወቀው፣ በኢትዮጵያ ውስጥ በሚዲያ፣ በቴክኖሎጂ እና በኢንተርፕረነርሺፕ መስቀለኛ መንገድ ላይ እንደ ታዋቂ እና ሁለገብ ስብዕና ሆኖ ይቆማል። በአዲስ አበባ ያደገው ደቡብ አፍሪካዊ ዜጋ፣ ስራው የማላመድ፣ የባህል ውህደት እና የፈጠራ አሳማኝ ትረካ ነው። ፒተርስ ለሁለት አስርት ዓመታት ያህል ከኢንዱስትሪ አስተዳደር እና ብሮድካስቲንግ እስከ አርቴፊሻል ኢንተለጀንስ፣ ኢ-ስፖርት እና የዌብ3 ቴክኖሎጂ ድንበሮች ድረስ ኮርስ ቀይሷል።`,
-        bio_exec_summary_p2: `ለመጀመሪያ ጊዜ የህዝብ እውቅና ያገኘው በ105.3 አፍሮ ኤፍ ኤም በሬዲዮ በሰራው ሰፊ ስራ ሲሆን፣ እዚያም እንደ ተግባቢ እና የሚዲያ ስትራቴጂስት ችሎታውን አዳብሯል። ይህ መሰረት በ"ETHIO TECH with JayP" በሚለው ተ заทธิኖ ፈጣሪ ብራንድ ላይ ያተኮረ ኃይለኛ የዲጂታል ሚዲያ ስነ-ምህዳር ለመፍጠር መንገዱን ከፍቷል። "የኢትዮጵያ #1 የቴክኖሎጂ ቻናል" ብሎ ያስቀመጠው ይህ መድረክ፣ በሀገሪቱ እያደገ ባለው የቴክኖሎጂ ዘርፍ ውስጥ እንደ መሪ ድምጽ እና አስተማሪ አድርጎ አስቀምጦታል።`,
+        bio_exec_summary_p2: `ለመጀመሪያ ጊዜ የህዝብ እውቅና ያገኘው በ105.3 አፍሮ ኤፍ ኤም በሬዲዮ በሰራው ሰፊ ስራ ሲሆን፣ እዚያም እንደ ተግባቢ እና የሚዲያ ስትራቴጂስት ችሎታውን አዳብሯል። ይህ መሰረት በ"ETHIO ቴክ with JayP" በሚለው ተ заทธิኖ ፈጣሪ ብራንድ ላይ ያተኮረ ኃይለኛ የዲጂታል ሚዲያ ስነ-ምህዳር ለመፍጠር መንገዱን ከፍቷል። "የኢትዮጵያ #1 የቴክኖሎጂ ቻናል" ብሎ ያስቀመጠው ይህ መድረክ፣ በሀገሪቱ እያደገ ባለው የቴክኖሎጂ ዘርፍ ውስጥ እንደ መሪ ድምጽ እና አስተማሪ አድርጎ አስቀምጦታል።`,
         bio_exec_summary_p3: `እንደ መስራች እና ዋና ስራ አስፈፃሚ፣ ፒተርስ የኢትዮጵያን ገበያ ጥልቅ እና ረቂቅ ግንዛቤ በመጠቀም፣ ብቅ ያሉ የቴክኖሎጂ አዝማሚያዎችን የመለየት እና የመጠቀም ወጥ ችሎታ አሳይቷል። የእሱ ኩባንያ፣ ኢትዮ ቴክ ኤአይ፣ መቅደላ-ኤአይ የተባለውን በኢትዮጵያ ቋንቋዎች ላይ ያተኮረ አዲስ ትልቅ የቋንቋ ሞዴል (LLM) አዘጋጅቷል። በኢ-ስፖርት (ግዕዝ ኢ-ስፖርት) እና በብሎክቼይን (The ETN Ecosystem) ያደረጋቸው ስራዎች ማህበረሰብን ለማጎልበት እና ተቀባይነትን ለማምጣት ዘመናዊ ቴክኖሎጂን ከአካባቢያዊ ቅርስ ጋር የማዋሃድ የተራቀቀ ስትራቴጂ ያሳያሉ።`,
         bio_exec_summary_p4: `የእሱ ስራ የተራቀቀ፣ እራሱን የሚያጠናክር ሞዴል ያሳያል፡ ማህበረሰብን ለማስተማር እና ለመገንባት የሚዲያ ተጽእኖን መጠቀም፣ ከዚያም ያንን ማህበረሰብ የራሱን ባህላዊ አስተጋቢ የቴክኖሎጂ ምርቶች እንዲቀበል መንዳት። በዚህ የተቀናጀ አቀራረብ፣ ጄሰን ፒተርስ ከሚዲያ ስብዕና ወደ የኢትዮጵያ ዲጂታል የወደፊት ቁልፍ αρχιτέκτονας እና ተርጓሚነት ተለውጧል።`,
         
@@ -850,7 +850,7 @@ export const translations: Translations = {
         bio_chrono_row5_role: "መሥራች/ዋና ሥራ አስፈፃሚ",
         bio_chrono_row5_notes: "ብሔራዊውን የኤአይ ሚኒስቴር/ኢንስቲትዩት በመቅደም የኢትዮጵያን የመጀመሪያውን የኤአይ ድርጅት አቋቋመ።",
         bio_chrono_row6_period: "ታህሳስ 2019 - አሁን",
-        bio_chrono_row6_org: "ETHIO TECH with JayP",
+        bio_chrono_row6_org: "ETHIO ቴክ with JayP",
         bio_chrono_row6_role: "መሥራች፣ አቅራቢ፣ የይዘት ፈጣሪ",
         bio_chrono_row6_notes: "የኢትዮጵያን መሪ የቴክኖሎጂ-ተኮር የዩቲዩብ ቻናል እና የሚዲያ ብራንድ ፈጥሯል እና ያስተናግዳል።",
         bio_chrono_row7_period: "ጥቅምት 2020 - አሁን",
@@ -885,8 +885,8 @@ export const translations: Translations = {
 
         // Media Ecosystem
         bio_media_title: `ዲጂታል አቫንጋርድ፡ የ"ETHIO TECH" ሚዲያ ስነ-ምህዳር መገንባት`,
-        bio_media_subtitle1: `"ETHIO TECH with JayP" የዩቲዩብ ቻናል`,
-        bio_media_p1: `የዚህ ስነ-ምህዳር ዋናው የዩቲዩብ ቻናል <strong>ETHIO TECH with JayP</strong> ሲሆን በታህሳስ 2019 የተመሰረተ ነው። ቻናሉ በአማርኛ "የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል" ተብሎ በግልጽ ብራንድ ተደርጓል። ብቸኛ የፈጠራ ኃይል እንደመሆኑ፣ JayP ሁሉንም ይዘቶች ይመረምራል፣ ያርትዕና ያቀርባል፣ ይህም ከቴክኖሎጂ ግምገማዎች (ለምሳሌ ሳምሰንግ ጋላክሲ A12)፣ እና ከሃርድዌር ፕሮጀክቶች (ለምሳሌ Raspberry Pi Zero W) እስከ ዲጂታል ግብይት እና በመስመር ላይ ገንዘብ ማግኛ ላይ ያሉ ትምህርቶችን ያካትታል።`,
+        bio_media_subtitle1: `"ETHIO ቴክ with JayP" የዩቲዩብ ቻናል`,
+        bio_media_p1: `የዚህ ስነ-ምህዳር ዋናው የዩቲዩብ ቻናል <strong>ETHIO ቴክ with JayP</strong> ሲሆን በታህሳስ 2019 የተመሰረተ ነው። ቻናሉ በአማርኛ "የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል" ተብሎ በግልጽ ብራንድ ተደርጓል። ብቸኛ የፈጠራ ኃይል እንደመሆኑ፣ JayP ሁሉንም ይዘቶች ይመረምራል፣ ያርትዕና ያቀርባል፣ ይህም ከቴክኖሎጂ ግምገማዎች (ለምሳሌ ሳምሰንግ ጋላክሲ A12)፣ እና ከሃርድዌር ፕሮጀክቶች (ለምሳሌ Raspberry Pi Zero W) እስከ ዲጂታል ግብይት እና በመስመር ላይ ገንዘብ ማግኛ ላይ ያሉ ትምህርቶችን ያካትታል።`,
         bio_media_p2: `የቻናሉ ይዘት ትንተና ስትራቴጂካዊ ዝግመተ ለውጥን ያሳያል። ምንም እንኳን በአጠቃላይ ቴክኖሎጂ ላይ የተመሰረተ ቢሆንም፣ በጣም ተወዳጅ እና የቅርብ ጊዜ ቪዲዮዎቹ በፊንቴክ፣ በተለይም በክሪፕቶከረንሲ ላይ በከፍተኛ ሁኔታ ያተኮሩ ናቸው። እንደ Hamster Kombat ያሉ የክሪፕቶ-ጨዋታ መድረኮችን የሚተነትኑ ቪዲዮዎች በጣም ከፍተኛ የእይታ ብዛት አግኝተዋል። ይህ ለውጥ ለገበያ ፍላጎት ግልጽ ምላሽ ያንጸባርቃል፣ ይህም ከፍተኛ ተነሳሽነት ያላቸውን ተመልካቾች የመሳብ እና ለራሱ የፊንቴክ ስራዎች ተቀባይነት ያለው ማህበረሰብ የማዳበር ድርብ ዓላማን ያገለግላል።`,
         bio_media_subtitle2: `"CYBER Ethiopia" ፖድካስት እና ስርጭት`,
         bio_media_p3: `የዩቲዩብ ተገኝነቱን በማሟላት፣ ፒተርስ <strong>CYBER Ethiopia</strong> የተባለውን በቴክኖሎጂ ላይ ያተኮረ ፖድካስት ያስተናግዳል። ትርኢቱ በዋና ዋና መድረኮች (Apple Podcasts, Spotify) ላይ ይሰራጫል እና፣ በከፍተኛ ደረጃ፣ በየሰኞው በ<strong>104.7 EBC radio</strong> ላይ እንደ "የእንግሊዝኛ የቴክኖሎጂ ዜና ዝመና" ይተላለፋል፣ ይህም ዋና የመንግስት ተባባሪ የስርጭት ጣቢያ ነው። ይህ የተቀላቀለ ዲጂታል እና ባህላዊ የስርጭት ስትራቴጂ ከዲጂታል-ተወላጅ ወጣቶች እስከ ባህላዊ ሬዲዮ ላይ ለሚመሰረተው ሰፊ ተመልካች ድረስ የተለያዩ ስነ-ህዝቦችን እንዲደርስ ያስችለዋል።`,
@@ -914,7 +914,7 @@ export const translations: Translations = {
         bio_ventures_p8: `ፕሮጀክቱ በአፍሪካ ውስጥ ለዲጂታል ምንዛሬዎች ተግባራዊ፣ እውነተኛ-ዓለም መተግበሪያዎችን ለመፍጠር የተነደፈ የማይክሮ-ኢኮኖሚ ሙከራ ነው። ማንነቱ <strong>"ነፃ"</strong> በሚለው የአማርኛ ቃል ላይ የተመሰረተ ነው፣ ይህም "ነፃ" ወይም "ነፃነት" ማለት ሲሆን፣ የማብቃት ዋናውን መርህ ያጠቃልላል። ስነ-ምህዳሩ በ<strong>ET NETSA Coin ($ETN)</strong> እና በ"ET Netsa Apps™" ስብስብ ላይ ያተኮረ ነው።`,
         bio_ventures_p9: `የTON ብሎክቼይን ምርጫ ስትራቴጂካዊ ነው፣ ዝቅተኛ ክፍያዎቹን እና በኢትዮጵያ ውስጥ ከፍተኛ የተጠቃሚ ተሳትፎ ካለው የቴሌግራም መልእክት መተግበሪያ ጋር ያለውን ውህደት ይጠቀማል። ተሳትፎን ለማሳደግ፣ ስነ-ምህዳሩ ተጫዋቾች ባህላዊውን የሸክላ ቡና ማሰሮ "ጀበና" እየሸሹ ዲጂታል ሳንቲሞችን የሚሰበסבוበት አዲስ፣ የኢትዮጵያ-ገጽታ ያለው የቴሌግራም ኤርድሮፕ ጨዋታ አስጀምሯል።`,
         bio_ventures_subtitle4: "በ The ETN Ecosystem ውስጥ ያሉ መድረኮች",
-        bio_ventures_p10: `ስነ-ምህዳሩ 27 የተለያዩ አገልግሎቶችን ያካተተ ትልቅ ፍላጎት ያለው የመንገድ ካርታ አለው፣ እነሱም፡`,
+        bio_ventures_p10: `ስነ-ምህዳሩ ከ30 በላይ መድረኮችን ያካተተ ስነ-ምህዳር አለው፣ እነሱም፡`,
         bio_ventures_table1_header1: "መድረክ/መገልገያ",
         bio_ventures_table1_header2: "תיאור/מטרה",
         bio_ventures_t1r1_c1: "ETN Learn",
@@ -1052,7 +1052,7 @@ export const translations: Translations = {
         journey_5_role: "Hogganaa Sagantaa",
         journey_6_company: "Ethio Tech AI",
         journey_6_role: "Hundeessaa/CEO",
-        journey_7_company: "ETHIO TECH with JayP",
+        journey_7_company: "ETHIO ቴክ with JayP",
         journey_7_role: "Hundeessaa",
         journey_8_company: "Ge'ez eSport",
         journey_8_role: "Miseensa Hundeessaa & CTO",
@@ -1155,7 +1155,7 @@ export const translations: Translations = {
         // Executive Summary
         bio_exec_summary_title: "Cuunfaa Hojii Raawwachiiftuu",
         bio_exec_summary_p1: `Jason Aaron Peters, maqaa ogummaa isaa "JayP" jedhamuun bal'inaan kan beekamu, Itoophiyaa keessatti wal-hidhata miidiyaa, teeknooloojii fi intrepiriineershiippii irratti nama beekamaa fi garaagaraa ti. Lammummaan isaa Afrikaa Kibbaa ta'ee Finfinneetti kan guddate, hojiin isaa seenaa of-makuu, wal-simannaa aadaa fi haaromsaati. Peters waggoota digdamaaf bulchiinsa industirii fi tamsaasa irraa ka'ee hanga sadarkaa olaanaa artificial intelligence, eSports fi teeknooloojii Web3 tti hojjeteera.`,
-        bio_exec_summary_p2: `Yeroo jalqabaaf beekamtiin ummataa kan argate raadiyoo 105.3 Afro FM irratti hojii bal'aa hojjetee yoo ta'u, achittis dandeettii isaa akka nama qunnamuu fi tarsiimoo miidiyaa baasuutti cimsate. Bu'uurri kun sirna ikoo miidiyaa dijitaalaa cimaa uumuuf karaa bane, kunis marka beekamaa "ETHIO TECH with JayP" jedhamu irratti xiyyeeffata. Marsariitiin kun, "Chaanaalii Teeknooloojii #1 Itoophiyaa" jedhee kan kaa'e, sagalee fi barsiisaa olaanaa ta'ee akka mul'atu isa taasiseera.`,
+        bio_exec_summary_p2: `Yeroo jalqabaaf beekamtiin ummataa kan argate raadiyoo 105.3 Afro FM irratti hojii bal'aa hojjetee yoo ta'u, achittis dandeettii isaa akka nama qunnamuu fi tarsiimoo miidiyaa baasuutti cimsate. Bu'uurri kun sirna ikoo miidiyaa dijitaalaa cimaa uumuuf karaa bane, kunis marka beekamaa "ETHIO ቴክ with JayP" jedhamu irratti xiyyeeffata. Marsariitiin kun, "Chaanaalii Teeknooloojii #1 Itoophiyaa" jedhee kan kaa'e, sagalee fi barsiisaa olaanaa ta'ee akka mul'atu isa taasiseera.`,
         bio_exec_summary_p3: `Akka hundeessaa fi CEO tti, Peters gabaa Itoophiyaa irratti hubannoo gadi-fagoo fi xaxamaa fayyadamuun, guddina teeknooloojii haaraa adda baasuu fi itti fayyadamuuf dandeettii wal-irraa hin cinne agarsiiseera. Dhaabbanni isaa, Ethio Tech AI, Maqdala-AI, moodeela afaanii guddaa (LLM) afaanota Itoophiyaa irratti xiyyeeffate, kan adda duree ta'e uume. Hojiin isaa eSports (Ge'ez eSport) fi blockchain (The ETN Ecosystem) keessatti hawaasa cimsuu fi fudhatama argamsiisuuf teeknooloojii ammayyaa aadaa naannoo keessatti galchuu tarsiimoo cimaa agarsiisa.`,
         bio_exec_summary_p4: `Hojiin isaa moodeela cimaa, of-jajjabeessu agarsiisa: hawaasa barsiisuu fi ijaaruuf dhiibbaa miidiyaa fayyadamuu, sana booda hawaasni sun oomishaalee teeknooloojii isaa kan aadaa wajjin walsiman akka fudhatan gochuu. Karaa wal-xaxaa kanaan, Jason Peters nama miidiyaa irraa gara nama ijaaruu fi hiikuu gara fuuldura dijitaalaa Itoophiyaatti jijjiirameera.`,
 
@@ -1186,7 +1186,7 @@ export const translations: Translations = {
         bio_chrono_row5_role: "Hundeessaa/CEO",
         bio_chrono_row5_notes: "Dhaabbata AI kan Itoophiyaa kan jalqabaa hundeesse, ministeera/institiyuutii AI biyyaalessaa dura.",
         bio_chrono_row6_period: "Mudde 2019 - Amma",
-        bio_chrono_row6_org: "ETHIO TECH with JayP",
+        bio_chrono_row6_org: "ETHIO ቴክ with JayP",
         bio_chrono_row6_role: "Hundeessaa, Dhiyeessaa, Uumaa Qabiyyee",
         bio_chrono_row6_notes: "Chaanaalii YouTube fi marka miidiyaa teeknooloojii Itoophiyaa kan olaanaa ta'e uumee dhiyeessa.",
         bio_chrono_row7_period: "Onkoloolessa 2020 - Amma",
@@ -1221,8 +1221,8 @@ export const translations: Translations = {
         
         // Media Ecosystem
         bio_media_title: `Garee Dijitaalaa Duraa: Sirna Ikoo Miidiyaa "ETHIO TECH" Ijaaruu`,
-        bio_media_subtitle1: `Chaanaalii YouTube "ETHIO TECH with JayP"`,
-        bio_media_p1: `Ijoon sirna ikoo kanaa chaanaalii YouTube <strong>ETHIO TECH with JayP</strong> yoo ta'u, Mudde 2019 hundeeffame. Chaanaalichi afaan Amaaraatiin "የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል" ("Chaanaalii Teeknooloojii Itoophiyaa kan lakkoofsa 1ffaa") jedhamee ifatti beeksifama. Humna uumamaa tokkicha ta'ee, JayP qabiyyee hunda qorata, gulaala fi dhiyeessa, kunis qorannoo teeknooloojii (fkn, Samsung Galaxy A12), pirojektiiwwan hardware (fkn, Raspberry Pi Zero W) irraa kaasee hanga barumsa gabaa dijitaalaa fi interneetii irraa maallaqa argachuu irratti kennamu of keessatti qabata.`,
+        bio_media_subtitle1: `Chaanaalii YouTube "ETHIO ቴክ with JayP"`,
+        bio_media_p1: `Ijoon sirna ikoo kanaa chaanaalii YouTube <strong>ETHIO ቴክ with JayP</strong> yoo ta'u, Mudde 2019 hundeeffame. Chaanaalichi afaan Amaaraatiin "የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል" ("Chaanaalii Teeknooloojii Itoophiyaa kan lakkoofsa 1ffaa") jedhamee ifatti beeksifama. Humna uumamaa tokkicha ta'ee, JayP qabiyyee hunda qorata, gulaala fi dhiyeessa, kunis qorannoo teeknooloojii (fkn, Samsung Galaxy A12), pirojektiiwwan hardware (fkn, Raspberry Pi Zero W) irraa kaasee hanga barumsa gabaa dijitaalaa fi interneetii irraa maallaqa argachuu irratti kennamu of keessatti qabata.`,
         bio_media_p2: `Qorannoon qabiyyee chaanaalichaa jijjiirama tarsiimoo agarsiisa. Teeknooloojii waliigalaa irratti kan hundeeffame ta'us, viidiyoowwan isaa kanneen baay'ee jaallatamanii fi dhiyeenyaa FinTech, addatti cryptocurrency irratti xiyyeeffatu. Viidiyoowwan platformiiwwan tapha crypto kan akka Hamster Kombat qorataman ilaalcha baay'ee olaanaa argataniiru. Jijjiiramni kun fedhii gabaa ifa ta'eef deebii kan agarsiisu yoo ta'u, kaayyoo lamaaf gargaara: dhaggeeffattoota kaka'umsa guddaa qaban booji'uu fi hawaasa hojiiwwan FinTech isaa fudhachuuf qophaa'e horachuu.`,
         bio_media_subtitle2: `Poodkaastii fi Tamsaasa "CYBER Ethiopia"`,
         bio_media_p3: `YouTube irratti argamuu isaa cinatti, Peters <strong>CYBER Ethiopia</strong>, poodkaastii teeknooloojii irratti xiyyeeffate, dhiyeessa. Sagantichi platformiiwwan gurguddoo (Apple Podcasts, Spotify) irratti kan raabsamu yoo ta'u, daran ammoo Wiixata hunda <strong>104.7 EBC radio</strong> irratti akka "Odeeffannoo Haaraa Teeknooloojii Afaan Ingiliffaa" tti tamsaafama, kunis buufata tamsaasa mootummaa wajjin walitti dhufeenya qabuudha. Tarsiimoon tamsaasa dijitaalaa fi aadaa wal-makaa kun gareewwan demogiraafii adda addaa, dargaggoota dijitaalaan guddatan irraa kaasee hanga dhaggeeffattoota bal'aa raadiyoo aadaa irratti hirkataniitti akka gahu isa dandeessisa.`,
