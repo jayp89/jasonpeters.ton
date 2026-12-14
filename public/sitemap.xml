@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- LLM map: https://jayp89.github.io/jasonpeters.ton/llms.txt (referenced in robots.txt and page head; llms.txt is not a sitemap URL) -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jayp89.github.io/jasonpeters.ton/</loc>
     <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://jayp89.github.io/jasonpeters.ton/biography/</loc>
     <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>

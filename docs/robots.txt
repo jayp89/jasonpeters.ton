@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jayp89.github.io/jasonpeters.ton/sitemap.xml
+# LLM map: https://jayp89.github.io/jasonpeters.ton/llms.txt
