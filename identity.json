@@ -19,22 +19,6 @@
       }
     },
     {
-      "@type": "ProfilePage",
-      "@id": "__PAGE_ID__",
-      "url": "__PAGE_URL__",
-      "name": "__PAGE_NAME__",
-      "isPartOf": {
-        "@id": "https://jayp89.github.io/jasonpeters.ton/#website"
-      },
-      "mainEntity": {
-        "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
-      },
-      "inLanguage": [
-        "en",
-        "am"
-      ]
-    },
-    {
       "@type": "Person",
       "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters",
       "name": "Jason Peters",
@@ -50,7 +34,11 @@
       "mainEntityOfPage": {
         "@id": "https://jayp89.github.io/jasonpeters.ton/#profile-page"
       },
-      "image": "https://etneco.ethio-tech.com/logos/jayp.png",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://etneco.ethio-tech.com/logos/jayp.png",
+        "caption": "Jason Peters (JayP)"
+      },
       "description": "Jason Aaron Peters, known as JayP, is a South African technologist, broadcaster and founder born in Durban and raised in Addis Ababa, Ethiopia. He founded ETHIO ቴክ with JayP, Ethio Tech AI and the ETN Ecosystem on TON.",
       "disambiguatingDescription": "The Addis Ababa-based founder of ETHIO ቴክ with JayP, Ethio Tech AI and the ETN Ecosystem on TON; presenter at 105.3 Afro FM and former manager of the Addis Regency Hotel.",
       "birthPlace": {
@@ -169,20 +157,24 @@
         "https://t.me/etnetsacoin",
         "https://www.youtube.com/@ETNetsaCoin",
         "https://www.linkedin.com/company/etn-ecosystem"
+      ]
+    },
+    {
+      "@type": "FinancialProduct",
+      "@id": "https://jayp89.github.io/jasonpeters.ton/#etn-coin",
+      "name": "ET Netsa Coin ($ETN)",
+      "tickerSymbol": "$ETN",
+      "description": "The native utility token of the ETN Ecosystem on TON. Distinct from Electroneum.",
+      "identifier": "EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl",
+      "category": "Jetton",
+      "additionalType": "https://github.com/ton-blockchain/TEPs/blob/master/text/0074-jettons-standard.md",
+      "sameAs": [
+        "https://dyor.io/token/EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl",
+        "https://tonviewer.com/EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl",
+        "https://t.me/Buy_ETN_bot"
       ],
-      "isRelatedTo": {
-        "@type": "FinancialProduct",
-        "name": "ET Netsa Coin ($ETN)",
-        "tickerSymbol": "$ETN",
-        "description": "The native utility token of the ETN Ecosystem on TON. Distinct from Electroneum.",
-        "identifier": "EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl",
-        "category": "Jetton",
-        "additionalType": "https://github.com/ton-blockchain/TEPs/blob/master/text/0074-jettons-standard.md",
-        "sameAs": [
-          "https://dyor.io/token/EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl",
-          "https://tonviewer.com/EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl",
-          "https://t.me/Buy_ETN_bot"
-        ]
+      "provider": {
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#organization"
       }
     }
   ]

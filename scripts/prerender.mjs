@@ -7,19 +7,32 @@ import { join } from 'node:path';
 
 const dist = join(process.cwd(), 'dist');
 const CANONICAL_URL = 'https://jayp89.github.io/jasonpeters.ton/';
-const identityGraph = readFileSync(join(process.cwd(), 'identity.json'), 'utf8');
+const identityGraph = JSON.parse(readFileSync(join(process.cwd(), 'identity.json'), 'utf8'));
 
-// Same graph the React JsonLd component renders, injected into the static
+// Same graph the React JsonLd component builds, injected into the static
 // HTML so crawlers and AI overviews see the identity in the first response.
+// One <script id="identity-graph"> per page; the component updates it in
+// place on route changes instead of adding a duplicate.
 function withJsonLd(html, pageUrl, pageName) {
   const pageId = pageUrl === CANONICAL_URL
     ? `${CANONICAL_URL}#profile-page`
     : `${pageUrl}#profile-page`;
-  const graph = identityGraph
-    .replaceAll('__PAGE_ID__', pageId)
-    .replaceAll('__PAGE_URL__', pageUrl)
-    .replaceAll('__PAGE_NAME__', pageName);
-  const script = `<script type="application/ld+json">${graph}</script>`;
+  const profilePage = {
+    '@type': 'ProfilePage',
+    '@id': pageId,
+    url: pageUrl,
+    name: pageName,
+    isPartOf: { '@id': `${CANONICAL_URL}#website` },
+    mainEntity: { '@id': `${CANONICAL_URL}#jasonpeters` },
+    inLanguage: ['en', 'am'],
+    dateModified: '2026-12-18',
+  };
+  const [website, ...entities] = identityGraph['@graph'];
+  const graph = {
+    '@context': identityGraph['@context'],
+    '@graph': [website, profilePage, ...entities],
+  };
+  const script = `<script id="identity-graph" type="application/ld+json">${JSON.stringify(graph)}</script>`;
   return html.replace('</head>', `${script}</head>`);
 }
 const shell = readFileSync(join(dist, 'index.html'), 'utf8');
