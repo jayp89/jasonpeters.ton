@@ -27,7 +27,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                         key={link.key}
                         href={link.url}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="me noopener noreferrer"
                         className={`text-gray-400 transition-all duration-300 transform hover:scale-125 hover:text-amber-400 flex-shrink-0 ${link.color}`}
                         title={link.name}
                     >

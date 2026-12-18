@@ -25,7 +25,7 @@ const ConnectSection: React.FC = () => {
                         key={link.key}
                         href={link.url}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="me noopener noreferrer"
                         className="group flex flex-col items-center justify-center p-6 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10 hover:border-amber-500/50 hover:shadow-[0_0_20px_rgba(245,158,11,0.15)] transition-all duration-300"
                     >
                         <i className={`${link.icon} text-3xl mb-3 text-gray-400 group-hover:text-amber-400 transition-colors duration-300 group-hover:scale-110 transform`}></i>

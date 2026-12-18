@@ -6,6 +6,22 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const dist = join(process.cwd(), 'dist');
+const CANONICAL_URL = 'https://jayp89.github.io/jasonpeters.ton/';
+const identityGraph = readFileSync(join(process.cwd(), 'identity.json'), 'utf8');
+
+// Same graph the React JsonLd component renders, injected into the static
+// HTML so crawlers and AI overviews see the identity in the first response.
+function withJsonLd(html, pageUrl, pageName) {
+  const pageId = pageUrl === CANONICAL_URL
+    ? `${CANONICAL_URL}#profile-page`
+    : `${pageUrl}#profile-page`;
+  const graph = identityGraph
+    .replaceAll('__PAGE_ID__', pageId)
+    .replaceAll('__PAGE_URL__', pageUrl)
+    .replaceAll('__PAGE_NAME__', pageName);
+  const script = `<script type="application/ld+json">${graph}</script>`;
+  return html.replace('</head>', `${script}</head>`);
+}
 const shell = readFileSync(join(dist, 'index.html'), 'utf8');
 
 const homeContent = `
@@ -25,6 +41,19 @@ const homeContent = `
     <li>ETHIO TECH NEWS — Editor in Chief, 2021–present</li>
     <li>ETN Ecosystem on TON — Founder</li>
   </ul>
+<h2>Verified profiles</h2>
+  <ul>
+    <li><a rel="me" href="https://profile.google.com/@jason_peters1">Jason Peters on Google (@jason_peters1)</a></li>
+    <li><a rel="me" href="https://www.linkedin.com/in/jasonpeters-et">Jason Peters on LinkedIn</a></li>
+    <li><a rel="me" href="https://www.instagram.com/jason_peters1">Jason Peters on Instagram (@jason_peters1)</a></li>
+    <li><a rel="me" href="https://x.com/jason_peters1">Jason Peters on X (@jason_peters1)</a></li>
+    <li><a rel="me" href="https://www.threads.net/@jason_peters1">Jason Peters on Threads (@jason_peters1)</a></li>
+    <li><a rel="me" href="https://github.com/jayp89">Jason Peters on GitHub (jayp89)</a></li>
+    <li><a rel="me" href="https://www.facebook.com/ethiojay">ETHIO ቴክ with JayP on Facebook (@ethiojay)</a></li>
+    <li><a rel="me" href="https://www.youtube.com/@ethiotechj">ETHIO ቴክ with JayP on YouTube (@ethiotechj)</a></li>
+    <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
+    <li><a rel="me" href="https://t.me/ethiojay">ETHIO ቴክ with JayP on Telegram (@ethiojay)</a></li>
+  </ul>
   <p><a href="https://fulbek.com/jason_peters">Book a consultation call on Fulbek</a></p><p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
 </main>`;
 
@@ -35,6 +64,19 @@ const biographyContent = `
   <p>His career runs from industrial management at Peters Industrial Enterprises PLC to broadcasting at 105.3 Afro FM, hospitality at the Addis Regency Hotel, and advertising as General Partner and Marketing Director of Bunifu Advertising.</p>
   <p>In December 2019 he founded Ethio Tech AI, builder of Maqdala-AI, an Ethiopian-language large language model, and ETHIO ቴክ with JayP, Ethiopia's No. 1 technology channel. He is a founding member and CTO of Ge'ez eSport, Editor in Chief of ETHIO TECH NEWS, host of CYBER Ethiopia, and founder of the ETN Ecosystem on the TON Blockchain — well over 30 platforms rooted in Netsa (ነፃ, freedom), and distinct from Electroneum.</p>
   <p>His strategy embeds technology in Ethiopian history, language and tradition — Maqdala, Ge'ez, the Jebena — building trust through media and community, then funnelling that community toward Ethiopian-built technology products.</p>
+<h2>Verified profiles</h2>
+  <ul>
+    <li><a rel="me" href="https://profile.google.com/@jason_peters1">Jason Peters on Google (@jason_peters1)</a></li>
+    <li><a rel="me" href="https://www.linkedin.com/in/jasonpeters-et">Jason Peters on LinkedIn</a></li>
+    <li><a rel="me" href="https://www.instagram.com/jason_peters1">Jason Peters on Instagram (@jason_peters1)</a></li>
+    <li><a rel="me" href="https://x.com/jason_peters1">Jason Peters on X (@jason_peters1)</a></li>
+    <li><a rel="me" href="https://www.threads.net/@jason_peters1">Jason Peters on Threads (@jason_peters1)</a></li>
+    <li><a rel="me" href="https://github.com/jayp89">Jason Peters on GitHub (jayp89)</a></li>
+    <li><a rel="me" href="https://www.facebook.com/ethiojay">ETHIO ቴክ with JayP on Facebook (@ethiojay)</a></li>
+    <li><a rel="me" href="https://www.youtube.com/@ethiotechj">ETHIO ቴክ with JayP on YouTube (@ethiotechj)</a></li>
+    <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
+    <li><a rel="me" href="https://t.me/ethiojay">ETHIO ቴክ with JayP on Telegram (@ethiojay)</a></li>
+  </ul>
   <p><a href="/jasonpeters.ton/">Back to the Jason Peters portfolio home page</a></p>
 </main>`;
 
@@ -42,21 +84,21 @@ function withContent(html, content) {
   return html.replace('<div id="root"></div>', `<div id="root">${content}</div>`);
 }
 
-writeFileSync(join(dist, 'index.html'), withContent(shell, homeContent));
+writeFileSync(join(dist, 'index.html'), withJsonLd(withContent(shell, homeContent), CANONICAL_URL, 'Jason Peters (JayP) | ETHIO ቴክ with JayP'));
 
 // Biography as a real directory index so /biography/ returns 200 on
 // GitHub Pages with its own title, description and canonical.
 let bio = shell
-  .replace('<title>Jason Peters - The Digital Alchemist</title>',
-           '<title>Biography | Jason Peters - The Digital Alchemist</title>')
+  .replace('<title>Jason Peters (JayP) | ETHIO ቴክ with JayP</title>',
+           '<title>Biography of Jason Peters (JayP) | ETHIO ቴክ with JayP</title>')
   .replace(/<meta name="description" content="[^"]*" \/>/,
            '<meta name="description" content="Read the comprehensive biography of Jason Peters (JayP): early life in Addis Ababa, Afro FM, Ethio Tech AI, Maqdala-AI, ETHIO ቴክ with JayP and the ETN Ecosystem on TON." />')
   .replaceAll('https://jayp89.github.io/jasonpeters.ton/"',
               'https://jayp89.github.io/jasonpeters.ton/biography/"');
 mkdirSync(join(dist, 'biography'), { recursive: true });
-writeFileSync(join(dist, 'biography', 'index.html'), withContent(bio, biographyContent));
+writeFileSync(join(dist, 'biography', 'index.html'), withJsonLd(withContent(bio, biographyContent), `${CANONICAL_URL}biography/`, 'Biography of Jason Peters (JayP) | ETHIO ቴክ with JayP'));
 
 // SPA fallback for any other clean path (GitHub Pages serves 404.html).
-writeFileSync(join(dist, '404.html'), shell);
+writeFileSync(join(dist, '404.html'), withJsonLd(shell, CANONICAL_URL, 'Jason Peters (JayP) | ETHIO ቴክ with JayP'));
 
 console.log('Prerendered /, /biography/ and 404 fallback.');

@@ -23,12 +23,16 @@ export const JOURNEY_DATA: JourneyItem[] = [
 ];
 
 export const SOCIAL_LINKS: SocialLink[] = [
-    { key: "youtube", name: "YouTube", icon: "fab fa-youtube", url: "https://youtube.com/c/ETHIOTECHwithJayP", color: "hover:text-red-500" },
-    { key: "linkedin", name: "LinkedIn", icon: "fab fa-linkedin", url: "https://www.linkedin.com/in/jason-peters-37761877/", color: "hover:text-amber-400" },
-    { key: "github", name: "GitHub", icon: "fab fa-github", url: "https://github.com/jayp89", color: "hover:text-white" },
+    { key: "google", name: "Google", icon: "fab fa-google", url: "https://profile.google.com/@jason_peters1", color: "hover:text-amber-400" },
+    { key: "facebook", name: "Facebook", icon: "fab fa-facebook", url: "https://www.facebook.com/ethiojay", color: "hover:text-blue-500" },
+    { key: "instagram", name: "Instagram", icon: "fab fa-instagram", url: "https://www.instagram.com/jason_peters1", color: "hover:text-pink-500" },
+    { key: "tiktok", name: "TikTok", icon: "fab fa-tiktok", url: "https://www.tiktok.com/@ethio_jason", color: "hover:text-amber-400" },
+    { key: "youtube", name: "YouTube", icon: "fab fa-youtube", url: "https://www.youtube.com/@ethiotechj", color: "hover:text-red-500" },
     { key: "x", name: "X (Twitter)", icon: "fab fa-x-twitter", url: "https://x.com/jason_peters1", color: "hover:text-white" },
-    { key: "tiktok", name: "TikTok", icon: "fab fa-tiktok", url: "https://tiktok.com/@ethio_jason", color: "hover:text-amber-400" },
-    { key: "telegram_channel", name: "Telegram Channel", icon: "fab fa-telegram", url: "https://t.me/ET_apps", color: "hover:text-amber-400" },
+    { key: "threads", name: "Threads", icon: "fab fa-threads", url: "https://www.threads.net/@jason_peters1", color: "hover:text-white" },
+    { key: "linkedin", name: "LinkedIn", icon: "fab fa-linkedin", url: "https://www.linkedin.com/in/jasonpeters-et", color: "hover:text-amber-400" },
+    { key: "github", name: "GitHub", icon: "fab fa-github", url: "https://github.com/jayp89", color: "hover:text-white" },
+    { key: "telegram_channel", name: "Telegram Channel", icon: "fab fa-telegram", url: "https://t.me/ethiojay", color: "hover:text-amber-400" },
     { key: "telegram_contact", name: "Telegram Contact", icon: "fa fa-paper-plane", url: "https://t.me/jayp89", color: "hover:text-amber-400" }
 ];
 

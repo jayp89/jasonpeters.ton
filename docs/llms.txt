@@ -1,5 +1,31 @@
+# Jason Peters (JayP) | ETHIO ቴክ with JayP
 
-# Jason Peters - The Digital Alchemist
+> Official identity hub for Jason Aaron Peters, known as JayP: South African technologist, broadcaster and founder, born in Durban and raised in Addis Ababa, Ethiopia. Founder of ETHIO ቴክ with JayP (የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል, Ethiopia's No. 1 technology channel), Ethio Tech AI and the ETN Ecosystem on TON.
+
+## Canonical pages
+- [Portfolio](https://jayp89.github.io/jasonpeters.ton/)
+- [Biography](https://jayp89.github.io/jasonpeters.ton/biography/)
+- [ETHIO ቴክ News](https://ethio-tech.com)
+- [Book a consultation call](https://fulbek.com/jason_peters)
+
+## Verified profiles — Jason Peters (the person)
+- [Google Search Profile @jason_peters1](https://profile.google.com/@jason_peters1)
+- [LinkedIn](https://www.linkedin.com/in/jasonpeters-et)
+- [Instagram @jason_peters1](https://www.instagram.com/jason_peters1)
+- [X @jason_peters1](https://x.com/jason_peters1)
+- [Threads @jason_peters1](https://www.threads.net/@jason_peters1)
+- [GitHub jayp89](https://github.com/jayp89)
+
+## Verified channels — ETHIO ቴክ with JayP (the brand Jason Peters founded)
+- [Facebook @ethiojay](https://www.facebook.com/ethiojay)
+- [YouTube @ethiotechj](https://www.youtube.com/@ethiotechj)
+- [TikTok @ethio_jason](https://www.tiktok.com/@ethio_jason)
+- [Telegram @ethiojay](https://t.me/ethiojay)
+- [Linktree](https://linktr.ee/ethio_jay)
+
+## Ventures
+- [ETN Ecosystem](https://etn.ethio-tech.com/) — ecosystem on the TON Blockchain founded by Jason Peters; not related to Electroneum. Telegram: [ET Netsa Apps](https://t.me/et_apps)
+- [Ethio Tech AI on LinkedIn](https://www.linkedin.com/company/ethio-tech-ai) — builder of Maqdala-AI
 
 ## Mission
 A digital explorer passionate about the transformative power of technology and its implications for the next generation of Africans, with a current focus on the TON Blockchain and AI in particular their potential to revolutionize the digital future.
@@ -41,10 +67,10 @@ A decentralized micro-economy on the TON Blockchain.
 - **Philosophy**: Rooted in "Netsa" (Freedom). Uses "Cultural Moats" by integrating Ethiopian heritage (e.g., Jebena-themed games) with modern blockchain tech.
 
 ## Contact & Socials
-- **YouTube**: ETHIOTECHwithJayP
-- **Telegram**: t.me/ethiojay
-- **Twitter (X)**: @jason_peters1
-- **LinkedIn**: Jason Peters
+- **YouTube**: https://www.youtube.com/@ethiotechj
+- **Telegram**: https://t.me/ethiojay
+- **X**: https://x.com/jason_peters1
+- **LinkedIn**: https://www.linkedin.com/in/jasonpeters-et
 - **Website**: https://jayp89.github.io/jasonpeters.ton/
 
 - Consultation calls (Fulbek): https://fulbek.com/jason_peters

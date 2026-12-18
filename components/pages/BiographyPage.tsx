@@ -21,15 +21,15 @@ const BiographyPage: React.FC = () => {
   return (
     <div className="w-full flex flex-col items-center gap-12 md:gap-20 pb-24">
         <Helmet>
-            <title>Biography | Jason Peters - The Digital Alchemist</title>
+            <title>Biography of Jason Peters (JayP) | ETHIO ቴክ with JayP</title>
             <meta name="description" content="Read the comprehensive biography of Jason Peters (JayP). From his early life in Addis Ababa and career at Afro FM to founding Ethio Tech AI and the ETN Ecosystem on TON Blockchain." />
             <link rel="canonical" href="https://jayp89.github.io/jasonpeters.ton/biography/" />
-            <meta property="og:title" content="Biography | Jason Peters - The Digital Alchemist" />
+            <meta property="og:title" content="Biography of Jason Peters (JayP) | ETHIO ቴክ with JayP" />
             <meta property="og:description" content="Read the comprehensive biography of Jason Peters (JayP). From his early life in Addis Ababa to founding the ETN Ecosystem." />
             <meta property="og:url" content="https://jayp89.github.io/jasonpeters.ton/biography/" />
         </Helmet>
 
-        <JsonLd />
+        <JsonLd pageUrl="https://jayp89.github.io/jasonpeters.ton/biography/" pageName="Biography of Jason Peters (JayP) | ETHIO ቴክ with JayP" />
 
         <div className="w-full max-w-5xl px-4 md:px-0 pt-4">
             <Link 

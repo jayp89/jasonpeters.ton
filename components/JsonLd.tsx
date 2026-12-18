@@ -1,73 +1,32 @@
-
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
+import identityGraph from '../identity.json';
 
-const JsonLd: React.FC = () => {
-  const schema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters",
-        "name": "Jason Peters",
-        "alternateName": "JayP",
-        "url": "https://jayp89.github.io/jasonpeters.ton/",
-        "image": "https://etneco.ethio-tech.com/logos/jayp.png",
-        "jobTitle": "Founder",
-        "worksFor": {
-          "@id": "https://jayp89.github.io/jasonpeters.ton/#organization"
-        },
-        "knowsAbout": [
-          "TON Blockchain",
-          "Artificial Intelligence",
-          "Web3",
-          "Decentralized Technology",
-          "Cryptocurrency",
-          "Media Production",
-          "Network Infrastructure"
-        ],
-        "sameAs": [
-          "https://youtube.com/c/ETHIOTECHwithJayP",
-          "https://www.linkedin.com/in/jason-peters-37761877/",
-          "https://github.com/jayp89",
-          "https://x.com/jason_peters1",
-          "https://tiktok.com/@ethio_jason",
-          "https://t.me/ET_apps"
-        ]
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://jayp89.github.io/jasonpeters.ton/#organization",
-        "name": "The ETN Ecosystem",
-        "url": "https://jayp89.github.io/jasonpeters.ton/",
-        "founder": {
-          "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
-        },
-        "disambiguatingDescription": "We are NOT related to 'Electroneum'. We are the ETN Ecosystem built on the TON Blockchain.",
-        "sameAs": [
-          "https://x.com/etnetsa",
-          "https://t.me/et_apps",
-          "https://t.me/etnetsacoin",
-          "https://www.youtube.com/@ETNetsaCoin"
-        ],
-        "isRelatedTo": {
-          "@type": "FinancialProduct",
-          "name": "ET Netsa Coin ($ETN)",
-          "tickerSymbol": "$ETN",
-          "description": "The native utility token of the ETN Ecosystem on TON. Distinct from Electroneum.",
-          "identifier": "EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl",
-          "category": "Jetton",
-          "additionalType": "https://github.com/ton-blockchain/TEPs/blob/master/text/0074-jettons-standard.md",
-          "disambiguatingDescription": "We are NOT related to 'Electroneum'. This is the ET Netsa Coin on the TON Blockchain (Jetton standard).",
-          "sameAs": [
-            "https://dyor.io/token/EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl",
-            "https://tonviewer.com/EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl",
-            "https://t.me/Buy_ETN_bot"
-          ]
-        }
-      }
-    ]
-  };
+// Single source of truth for the identity graph is identity.json.
+// scripts/prerender.mjs injects the same graph into the static HTML so
+// crawlers see it in the first response, without waiting for JavaScript.
+// Person, brand and ETN are separate entities; every profile URL is
+// assigned to exactly one of them so search engines do not merge them.
+export interface JsonLdProps {
+  pageUrl?: string;
+  pageName?: string;
+}
+
+const CANONICAL_URL = 'https://jayp89.github.io/jasonpeters.ton/';
+
+const JsonLd: React.FC<JsonLdProps> = ({
+  pageUrl = CANONICAL_URL,
+  pageName = 'Jason Peters (JayP) | ETHIO ቴክ with JayP',
+}) => {
+  const pageId = pageUrl === CANONICAL_URL
+    ? `${CANONICAL_URL}#profile-page`
+    : `${pageUrl}#profile-page`;
+  const schema = JSON.parse(
+    JSON.stringify(identityGraph)
+      .replaceAll('__PAGE_ID__', pageId)
+      .replaceAll('__PAGE_URL__', pageUrl)
+      .replaceAll('__PAGE_NAME__', pageName),
+  );
 
   return (
     <Helmet>
