@@ -10,6 +10,10 @@ export default {
       colors: {
         'ton-blue': '#0098EA',
         'etn-gold': '#f59e0b',
+        'cyber-lime': '#CCFF00',
+        'void-black': '#050505',
+        'charcoal': '#1A1A1A',
+        'amber-glow': '#FFB300',
       },
       animation: {
         'fade-in-up': 'fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1)',

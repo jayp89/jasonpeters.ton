@@ -67,6 +67,8 @@ const homeContent = `
     <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
     <li><a rel="me" href="https://t.me/ethiojay">ETHIO ቴክ with JayP on Telegram (@ethiojay)</a></li>
   </ul>
+  <h2>GitHub activity</h2>
+  <p><a rel="me" href="https://github.com/jayp89">Jason Peters on GitHub (jayp89)</a></p>
   <p><a href="https://fulbek.com/jason_peters">Book a consultation call on Fulbek</a></p><p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
 </main>`;
 
@@ -76,6 +78,20 @@ const biographyContent = `
   <p>Jason Aaron Peters was born in 1989 in Durban, KwaZulu-Natal, South Africa, and raised in Addis Ababa, Ethiopia, where he developed an early interest in computers and network infrastructure and became fluent in Amharic.</p>
   <p>His career runs from industrial management at Peters Industrial Enterprises PLC to broadcasting at 105.3 Afro FM, hospitality at the Addis Regency Hotel, and advertising as General Partner and Marketing Director of Bunifu Advertising.</p>
   <p>In December 2019 he founded Ethio Tech AI, builder of Maqdala-AI, an Ethiopian-language large language model, and ETHIO ቴክ with JayP, Ethiopia's No. 1 technology channel. He is a founding member and CTO of Ge'ez eSport, Editor in Chief of ETHIO TECH NEWS, host of CYBER Ethiopia, and founder of the ETN Ecosystem on the TON Blockchain — well over 30 platforms rooted in Netsa (ነፃ, freedom), and distinct from Electroneum.</p>
+  <nav aria-label="Biography chapters">
+    <h2>Chapters</h2>
+    <ol>
+      <li><a href="/jasonpeters.ton/biography/#executive-summary">Executive Summary</a></li>
+      <li><a href="/jasonpeters.ton/biography/#chronology">Professional Chronology</a></li>
+      <li><a href="/jasonpeters.ton/biography/#early-life">Early Life &amp; Career</a></li>
+      <li><a href="/jasonpeters.ton/biography/#marketing">Mastering Marketing and Advertising (2013–2021)</a></li>
+      <li><a href="/jasonpeters.ton/biography/#media-ecosystem">The Digital Vanguard: Building the &quot;ETHIO TECH&quot; Media Ecosystem</a></li>
+      <li><a href="/jasonpeters.ton/biography/#ventures">Entrepreneurial Ventures: Pioneering Ethiopian Technology</a></li>
+      <li><a href="/jasonpeters.ton/biography/#public-profile">Public Profile and Enduring Influence</a></li>
+      <li><a href="/jasonpeters.ton/biography/#disambiguation">Disambiguation</a></li>
+      <li><a href="/jasonpeters.ton/biography/#conclusion">Conclusion: An Architect of Ethiopia's Digital Future</a></li>
+    </ol>
+  </nav>
   <p>His strategy embeds technology in Ethiopian history, language and tradition — Maqdala, Ge'ez, the Jebena — building trust through media and community, then funnelling that community toward Ethiopian-built technology products.</p>
 <h2>Verified profiles</h2>
   <ul>

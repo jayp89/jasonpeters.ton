@@ -9,7 +9,7 @@ export const VenturesCard: React.FC = () => {
   const { t } = useLanguage();
   return (
     <>
-      <AnimatedCard>
+      <AnimatedCard id="ventures" index="06">
         <SectionHeader>{t('bio_ventures_title')}</SectionHeader>
         
         <SubSubHeader>{t('bio_ventures_subtitle1')}</SubSubHeader>
@@ -32,7 +32,7 @@ export const VenturesCard: React.FC = () => {
         </BioParagraph>
       </AnimatedCard>
 
-      <AnimatedCard>
+      <AnimatedCard id="ventures-etn-ecosystem">
         <SubSubSubHeader>{t('bio_ventures_subtitle4')}</SubSubSubHeader>
         <BioParagraph>{t('bio_ventures_p10')}</BioParagraph>
         <BioTable>
@@ -71,7 +71,7 @@ export const VenturesCard: React.FC = () => {
         </BioTable>
       </AnimatedCard>
 
-      <AnimatedCard>
+      <AnimatedCard id="ventures-tokenomics">
         <SubSubSubHeader>{t('bio_ventures_subtitle5')}</SubSubSubHeader>
         <BioParagraph>{t('bio_ventures_p11')}</BioParagraph>
         <BioTable>
@@ -90,7 +90,7 @@ export const VenturesCard: React.FC = () => {
         </BioTable>
       </AnimatedCard>
 
-      <AnimatedCard>
+      <AnimatedCard id="ventures-cultural-moat">
         <SubSubSubHeader>{t('bio_ventures_subtitle6')}</SubSubSubHeader>
         <BioParagraph>
             <StyledText text={t('bio_ventures_p12')} />

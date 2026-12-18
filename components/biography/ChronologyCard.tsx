@@ -8,7 +8,7 @@ import { useLanguage } from '../../contexts/LanguageContext';
 const ChronologyCard: React.FC = () => {
   const { t } = useLanguage();
   return (
-    <AnimatedCard>
+    <AnimatedCard id="chronology" index="02">
       <SectionHeader>{t('bio_chrono_title')}</SectionHeader>
       <BioTable>
         <BioTableHead>

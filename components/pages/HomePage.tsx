@@ -5,6 +5,7 @@ import IntroSection from '../IntroSection';
 import AboutSection from '../AboutSection';
 import JourneySection from '../JourneySection';
 import EcosystemSection from '../EcosystemSection';
+import GitHubSection from '../GitHubSection';
 import ConnectSection from '../ConnectSection';
 import CoffeeSection from '../CoffeeSection';
 import Footer from '../Footer';
@@ -31,6 +32,7 @@ const HomePage: React.FC = () => {
       <AboutSection />
       <JourneySection />
       <EcosystemSection />
+      <GitHubSection />
       <ConnectSection />
       <CoffeeSection />
       <BiographyLink />

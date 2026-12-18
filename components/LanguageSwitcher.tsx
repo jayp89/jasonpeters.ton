@@ -33,7 +33,7 @@ const LanguageSwitcher: React.FC = () => {
         <div className="relative pointer-events-auto" ref={dropdownRef}>
             <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="flex items-center gap-2 bg-black/30 backdrop-blur-md border border-white/10 hover:border-amber-500/50 rounded-full px-4 py-2 shadow-lg transition-all duration-300 text-gray-300 hover:text-amber-400 group"
+                className="flex items-center gap-2 border border-white/25 clip-corner-sm px-3 py-2 min-h-[40px] transition-colors text-gray-200 hover:border-[#CCFF00] hover:text-[#CCFF00] group"
             >
                 <i className="fas fa-globe text-sm group-hover:rotate-12 transition-transform duration-300"></i>
                 <span className="font-orbitron text-xs font-bold uppercase tracking-wider hidden sm:inline">{currentLangLabel}</span>
@@ -42,7 +42,7 @@ const LanguageSwitcher: React.FC = () => {
             </button>
 
             {isOpen && (
-                <div className="absolute right-0 mt-2 w-48 bg-[#0a0a0f] border border-white/10 rounded-xl shadow-[0_0_20px_rgba(0,0,0,0.5)] overflow-hidden z-50 animate-fade-in-up backdrop-blur-xl">
+                <div className="absolute right-0 mt-2 w-48 bg-[#101010] border border-[#CCFF00]/30 clip-corner-sm shadow-[0_0_20px_rgba(0,0,0,0.5)] overflow-hidden z-50 animate-fade-in-up backdrop-blur-xl">
                     <div className="py-1">
                         {languages.map((lang) => (
                             <button
@@ -52,9 +52,9 @@ const LanguageSwitcher: React.FC = () => {
                                     setIsOpen(false);
                                 }}
                                 className={`
-                                    w-full text-left px-4 py-3 text-sm font-orbitron transition-all duration-200 flex items-center justify-between
+                                    w-full text-left px-4 py-3 text-sm font-orbitron transition-[opacity,transform,background-color,border-color,color] duration-200 flex items-center justify-between
                                     ${language === lang.code
-                                        ? 'bg-amber-500/10 text-amber-400 border-l-2 border-amber-500'
+                                        ? 'bg-[#CCFF00]/10 text-[#CCFF00] border-l-2 border-[#CCFF00]'
                                         : 'text-gray-400 hover:bg-white/5 hover:text-white hover:pl-5'
                                     }
                                 `}
