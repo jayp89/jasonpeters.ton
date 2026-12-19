@@ -5,6 +5,17 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
+
+// Full ISO 8601 datetime with timezone — Search Console rejects a bare
+// date ("Invalid datetime value for 'dateModified'").
+function nowEAT() {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Africa/Addis_Ababa', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
+  }).formatToParts(new Date()).reduce((acc, p) => ({ ...acc, [p.type]: p.value }), {});
+  return `${parts.year}-${parts.month}-${parts.day}T${parts.hour}:${parts.minute}:${parts.second}+03:00`;
+}
+
 const dist = join(process.cwd(), 'dist');
 const CANONICAL_URL = 'https://jayp89.github.io/jasonpeters.ton/';
 const identityGraph = JSON.parse(readFileSync(join(process.cwd(), 'identity.json'), 'utf8'));
@@ -25,7 +36,7 @@ function withJsonLd(html, pageUrl, pageName) {
     isPartOf: { '@id': `${CANONICAL_URL}#website` },
     mainEntity: { '@id': `${CANONICAL_URL}#jasonpeters` },
     inLanguage: ['en', 'am'],
-    dateModified: '2026-12-18',
+    dateModified: nowEAT(),
   };
   const [website, ...entities] = identityGraph['@graph'];
   const graph = {
@@ -66,8 +77,17 @@ const homeContent = `
     <li><a rel="me" href="https://www.youtube.com/@ethiotechj">ETHIO ቴክ with JayP on YouTube (@ethiotechj)</a></li>
     <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
     <li><a rel="me" href="https://t.me/ethiojay">ETHIO ቴክ with JayP on Telegram (@ethiojay)</a></li>
+    <li><a rel="me" href="https://t.me/jasonpeters_et">Jason Peters (JayP) on Telegram (@jasonpeters_et)</a></li>
+    <li><a rel="me" href="https://t.me/et_apps">ET Netsa Apps on Telegram (@et_apps)</a></li>
+    <li><a rel="me" href="https://t.me/etnetsacoin">ETN Ecosystem on Telegram (@etnetsacoin)</a></li>
+    <li><a rel="me" href="https://www.wikidata.org/wiki/Q142739735">Jason Peters on Wikidata (Q142739735)</a></li>
+    <li><a rel="me" href="https://muckrack.com/jasonpeters-jayp">Jason Peters on Muck Rack</a></li>
+    <li><a rel="me" href="https://www.crunchbase.com/person/jason-peters-efd3">Jason Peters on Crunchbase</a></li>
+    <li><a rel="me" href="https://www.crunchbase.com/organization/ethio-tech-ai">Ethio Tech AI on Crunchbase</a></li>
   </ul>
-  <p><a href="https://fulbek.com/jason_peters">Book a consultation call on Fulbek</a></p><p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
+  <h2>GitHub activity</h2>
+  <p><a rel="me" href="https://github.com/jayp89">Jason Peters on GitHub (jayp89)</a></p>
+  <p><a href="https://fulbek.com/call/AV-ejl8bSziSidK7hXku7Q">Book a consultation call on Fulbek</a></p><p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
 </main>`;
 
 const biographyContent = `
@@ -76,6 +96,20 @@ const biographyContent = `
   <p>Jason Aaron Peters was born in 1989 in Durban, KwaZulu-Natal, South Africa, and raised in Addis Ababa, Ethiopia, where he developed an early interest in computers and network infrastructure and became fluent in Amharic.</p>
   <p>His career runs from industrial management at Peters Industrial Enterprises PLC to broadcasting at 105.3 Afro FM, hospitality at the Addis Regency Hotel, and advertising as General Partner and Marketing Director of Bunifu Advertising.</p>
   <p>In December 2019 he founded Ethio Tech AI, builder of Maqdala-AI, an Ethiopian-language large language model, and ETHIO ቴክ with JayP, Ethiopia's No. 1 technology channel. He is a founding member and CTO of Ge'ez eSport, Editor in Chief of ETHIO TECH NEWS, host of CYBER Ethiopia, and founder of the ETN Ecosystem on the TON Blockchain — well over 30 platforms rooted in Netsa (ነፃ, freedom), and distinct from Electroneum.</p>
+  <nav aria-label="Biography chapters">
+    <h2>Chapters</h2>
+    <ol>
+      <li><a href="/jasonpeters.ton/biography/#executive-summary">Executive Summary</a></li>
+      <li><a href="/jasonpeters.ton/biography/#chronology">Professional Chronology</a></li>
+      <li><a href="/jasonpeters.ton/biography/#early-life">Early Life &amp; Career</a></li>
+      <li><a href="/jasonpeters.ton/biography/#marketing">Mastering Marketing and Advertising (2013–2021)</a></li>
+      <li><a href="/jasonpeters.ton/biography/#media-ecosystem">The Digital Vanguard: Building the &quot;ETHIO TECH&quot; Media Ecosystem</a></li>
+      <li><a href="/jasonpeters.ton/biography/#ventures">Entrepreneurial Ventures: Pioneering Ethiopian Technology</a></li>
+      <li><a href="/jasonpeters.ton/biography/#public-profile">Public Profile and Enduring Influence</a></li>
+      <li><a href="/jasonpeters.ton/biography/#disambiguation">Disambiguation</a></li>
+      <li><a href="/jasonpeters.ton/biography/#conclusion">Conclusion: An Architect of Ethiopia's Digital Future</a></li>
+    </ol>
+  </nav>
   <p>His strategy embeds technology in Ethiopian history, language and tradition — Maqdala, Ge'ez, the Jebena — building trust through media and community, then funnelling that community toward Ethiopian-built technology products.</p>
 <h2>Verified profiles</h2>
   <ul>
@@ -89,6 +123,13 @@ const biographyContent = `
     <li><a rel="me" href="https://www.youtube.com/@ethiotechj">ETHIO ቴክ with JayP on YouTube (@ethiotechj)</a></li>
     <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
     <li><a rel="me" href="https://t.me/ethiojay">ETHIO ቴክ with JayP on Telegram (@ethiojay)</a></li>
+    <li><a rel="me" href="https://t.me/jasonpeters_et">Jason Peters (JayP) on Telegram (@jasonpeters_et)</a></li>
+    <li><a rel="me" href="https://t.me/et_apps">ET Netsa Apps on Telegram (@et_apps)</a></li>
+    <li><a rel="me" href="https://t.me/etnetsacoin">ETN Ecosystem on Telegram (@etnetsacoin)</a></li>
+    <li><a rel="me" href="https://www.wikidata.org/wiki/Q142739735">Jason Peters on Wikidata (Q142739735)</a></li>
+    <li><a rel="me" href="https://muckrack.com/jasonpeters-jayp">Jason Peters on Muck Rack</a></li>
+    <li><a rel="me" href="https://www.crunchbase.com/person/jason-peters-efd3">Jason Peters on Crunchbase</a></li>
+    <li><a rel="me" href="https://www.crunchbase.com/organization/ethio-tech-ai">Ethio Tech AI on Crunchbase</a></li>
   </ul>
   <p><a href="/jasonpeters.ton/">Back to the Jason Peters portfolio home page</a></p>
 </main>`;

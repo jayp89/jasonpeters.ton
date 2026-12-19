@@ -5,10 +5,12 @@ import IntroSection from '../IntroSection';
 import AboutSection from '../AboutSection';
 import JourneySection from '../JourneySection';
 import EcosystemSection from '../EcosystemSection';
+import GitHubSection from '../GitHubSection';
 import ConnectSection from '../ConnectSection';
 import CoffeeSection from '../CoffeeSection';
 import Footer from '../Footer';
 import MissionSection from '../MissionSection';
+import ReachSection from '../ReachSection';
 import BiographyLink from '../BiographyLink';
 import JsonLd from '../JsonLd';
 
@@ -27,6 +29,8 @@ const HomePage: React.FC = () => {
       <JsonLd />
 
       <IntroSection />
+      <ReachSection />
+      <GitHubSection />
       <MissionSection />
       <AboutSection />
       <JourneySection />

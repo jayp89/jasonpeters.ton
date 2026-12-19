@@ -8,7 +8,7 @@ import { useLanguage } from '../../contexts/LanguageContext';
 const MediaEcosystemCard: React.FC = () => {
   const { t } = useLanguage();
   return (
-    <AnimatedCard>
+    <AnimatedCard id="media-ecosystem" index="05">
       <SectionHeader>{t('bio_media_title')}</SectionHeader>
       
       <SubSubHeader>{t('bio_media_subtitle1')}</SubSubHeader>

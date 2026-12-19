@@ -7,7 +7,7 @@ import { useLanguage } from '../../contexts/LanguageContext';
 const ConclusionCard: React.FC = () => {
   const { t } = useLanguage();
   return (
-    <AnimatedCard>
+    <AnimatedCard id="conclusion" index="09">
       <SectionHeader>{t('bio_conclusion_title')}</SectionHeader>
       <BioParagraph>
           {t('bio_conclusion_p1')}

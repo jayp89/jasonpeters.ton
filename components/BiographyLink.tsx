@@ -1,19 +1,21 @@
-
 import React from 'react';
 import { Link } from 'react-router-dom';
 import AnimatedCard from './AnimatedCard';
 import { useLanguage } from '../contexts/LanguageContext';
 
+// Full-width lime slab CTA into the biography chapters.
 const BiographyLink: React.FC = () => {
     const { t } = useLanguage();
-
     return (
-        <AnimatedCard className="text-center">
+        <AnimatedCard id="biography" index="09" className="!max-w-6xl">
             <Link
                 to="/biography"
-                className="cursor-pointer inline-block bg-gradient-to-r from-yellow-500/80 via-amber-500/80 to-orange-500/80 text-white font-bold py-4 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 shadow-[0_0_20px_#daa52090] hover:shadow-[0_0_30px_#daa520] border border-amber-400/50 hover:from-yellow-500 hover:via-amber-500 hover:to-orange-500"
+                className="group flex items-center justify-between gap-4 lime-slab clip-corner px-5 py-6 md:px-10 md:py-9 transition-colors hover:bg-white"
             >
-                {t('biography_title')} &rarr;
+                <span className="font-orbitron font-extrabold uppercase leading-tight text-2xl sm:text-4xl md:text-5xl">
+                    {t('biography_title')}
+                </span>
+                <i className="fas fa-arrow-right text-3xl md:text-5xl shrink-0 transition-transform duration-300 group-hover:translate-x-2" aria-hidden="true" />
             </Link>
         </AnimatedCard>
     );

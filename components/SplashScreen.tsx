@@ -47,12 +47,12 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ show }) => {
                     }
                     return prevIndex + 1;
                 });
-            }, 1200);
+            }, 340);
 
             // Start the first line a bit faster
             const initialTimeout = setTimeout(() => {
                 setBootIndex(1);
-            }, 1000);
+            }, 250);
 
             return () => {
                 clearInterval(interval);
@@ -71,37 +71,37 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ show }) => {
     return (
         <div
             className={`
-                fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#0a0a0f]
+                fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#050505] grid-lines
                 transition-opacity duration-700 ease-in-out
                 ${show ? 'opacity-100' : 'opacity-0 pointer-events-none'}
             `}
             aria-hidden={!show}
         >
-            <div className="text-center animate-pulse-glow">
+            <div className="text-center ">
                 <img
                     src={jaypAvatar}
                     alt="JayP Avatar"
-                    className="w-40 h-40 rounded-full border-4 border-amber-400/50 shadow-xl shadow-amber-500/20 mb-6"
+                    className="w-36 h-36 md:w-44 md:h-44 object-cover clip-corner border-2 border-[#CCFF00] shadow-[8px_8px_0_#CCFF00] mb-7"
                 />
-                <h1 className="font-orbitron text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-orange-500 mb-2">
+                <h1 className="font-orbitron text-4xl md:text-6xl font-extrabold uppercase text-white mb-2">
                     {t('splash_name')}
                 </h1>
-                <h2 className="font-orbitron text-xl text-gold-300" style={{ textShadow: '0 0 10px #daa520' }}>
+                <h2 className="font-orbitron text-lg md:text-2xl text-[#CCFF00] tracking-[0.2em] uppercase" >
                     {t('splash_title')}
                 </h2>
             </div>
             
-            <div className="font-mono text-amber-300 text-sm md:text-base w-full max-w-lg mt-8 text-left px-4 h-48">
+            <div className="font-mono text-[#CCFF00] text-sm md:text-base w-full max-w-lg mt-8 text-left px-4 h-48">
                 {renderedLines.map((line, index) => (
                     <p key={index}>
-                        <span className="text-green-400 mr-2">{'>'}</span>
+                        <span className="text-[#FFB300] mr-2">{'>'}</span>
                         <StyledText text={line} />
                     </p>
                 ))}
                 {show && bootIndex <= BOOT_SEQUENCE_KEYS.length && (
                     <p>
-                        <span className="text-green-400 mr-2">{'>'}</span>
-                        <span className="inline-block align-bottom w-0 h-5 border-r-4 border-amber-300 animate-[blink-caret_1s_step-end_infinite]"></span>
+                        <span className="text-[#FFB300] mr-2">{'>'}</span>
+                        <span className="inline-block align-bottom w-0 h-5 border-r-4 border-[#CCFF00] animate-[blink-caret_1s_step-end_infinite]"></span>
                     </p>
                 )}
             </div>

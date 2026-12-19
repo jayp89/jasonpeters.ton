@@ -1,0 +1,34 @@
+{
+ "user": "jayp89",
+ "source": "https://api.github.com/users/jayp89 + /repos",
+ "fetched": "2026-12-19",
+ "accountSince": "2017-07-23",
+ "publicRepos": 61,
+ "followers": 21,
+ "following": 22,
+ "totalStars": 4,
+ "totalForks": 1,
+ "lifetimeContributions": 2496,
+ "activeDays": 301,
+ "longestStreak": 16,
+ "currentStreak": 2,
+ "bestDay": {
+  "date": "2025-04-06",
+  "count": 65,
+  "level": 4
+ },
+ "topLanguages": [
+  {
+   "name": "TypeScript",
+   "repos": 6
+  },
+  {
+   "name": "Python",
+   "repos": 5
+  },
+  {
+   "name": "HTML",
+   "repos": 3
+  }
+ ]
+}

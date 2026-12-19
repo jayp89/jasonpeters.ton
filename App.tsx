@@ -9,79 +9,104 @@ import Background from './components/Background';
 import HomePage from './components/pages/HomePage';
 import BiographyPage from './components/pages/BiographyPage';
 import { SOCIAL_LINKS } from './constants';
+import ethioTechLogo from './src/assets/logos/ethio-tech-logo';
+
+const NAV_ITEMS = [
+  { href: '#mission', icon: 'fas fa-crosshairs', label: 'Mission' },
+  { href: '#journey', icon: 'fas fa-route', label: 'Journey' },
+  { href: '#ecosystem', icon: 'fas fa-layer-group', label: 'ETN' },
+  { href: '#github', icon: 'fab fa-github', label: 'GitHub' },
+  { href: '#connect', icon: 'fas fa-share-nodes', label: 'Connect' },
+];
 
 const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const { pathname } = useLocation();
+  const isHome = pathname === '/';
   return (
     <div className="relative min-h-screen">
       <Background />
-      
-      {/* Navigation Header - Responsive Layout */}
-      <div className="fixed top-0 left-0 right-0 z-50 p-3 md:p-4 flex flex-col md:flex-row items-center md:justify-between gap-3 pointer-events-none">
-        
-        {/* Row 1 on Mobile: Socials & Language */}
-        <div className="w-full md:w-auto flex justify-between items-center md:contents">
-            {/* Social Header */}
-            <div className="pointer-events-auto flex items-center gap-3 bg-black/30 backdrop-blur-md border border-white/10 rounded-full px-4 py-2 shadow-[0_0_15px_rgba(0,0,0,0.5)] hover:border-amber-500/30 transition-all duration-300 overflow-x-auto max-w-[65%] md:max-w-none no-scrollbar">
-                {SOCIAL_LINKS.map((link) => (
-                    <a
-                        key={link.key}
-                        href={link.url}
-                        target="_blank"
-                        rel="me noopener noreferrer"
-                        className={`text-gray-400 transition-all duration-300 transform hover:scale-125 hover:text-amber-400 flex-shrink-0 ${link.color}`}
-                        title={link.name}
-                    >
-                        <i className={`${link.icon} text-lg`}></i>
-                    </a>
-                ))}
-            </div>
 
-            {/* Language Switcher */}
-            <div className="md:order-3 pointer-events-auto">
-                 <LanguageSwitcher />
+      {/* Compact mobile-first header: socials scroll, actions scroll,
+          BOOK A CALL is the lime slab. No three-row stack. */}
+      <header className="fixed top-0 left-0 right-0 z-50 bg-[#050505]/85 backdrop-blur-md border-b border-[#CCFF00]/20">
+        <div className="mx-auto max-w-7xl px-3 md:px-6">
+          <div className="flex flex-wrap md:flex-nowrap items-center gap-x-2 gap-y-1 py-2">
+            <a href={import.meta.env.BASE_URL} className="shrink-0 inline-flex items-center gap-2 font-orbitron font-extrabold tracking-wider text-white text-sm md:text-base" aria-label="Jason Peters (JayP) — home">
+              <img src={ethioTechLogo} alt="ETHIO ቴክ with JayP" className="h-9 md:h-10 w-auto" width={380} height={610} />
+              <span>JAYP<span className="text-[#CCFF00]">.</span></span>
+            </a>
+            <nav aria-label="Social profiles" className="order-3 md:order-none w-full md:w-auto flex items-center justify-between md:justify-start gap-0 md:gap-1 flex-1 px-0 md:px-1">
+              {SOCIAL_LINKS.map((link) => (
+                <a
+                  key={link.key}
+                  href={link.url}
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  aria-label={link.name}
+                  title={link.name}
+                  className="shrink-0 inline-flex items-center justify-center w-8 h-8 md:w-9 md:h-9 text-gray-300 hover:text-[#CCFF00] transition-colors"
+                >
+                  <i className={`${link.icon} text-base`} aria-hidden="true"></i>
+                </a>
+              ))}
+            </nav>
+            <div className="shrink-0 ml-auto md:ml-0">
+              <LanguageSwitcher />
             </div>
-        </div>
-
-        {/* Action Buttons - Stacked on mobile row 2, Absolute Centered on Desktop */}
-        <div className="pointer-events-auto md:absolute md:left-1/2 md:top-4 md:-translate-x-1/2 order-2 md:order-none w-full md:w-auto flex flex-wrap justify-center gap-3 md:gap-4">
-            {/* Ecosystem Docs Button */}
-            <a 
-              href="https://docs.etnecosystem.org/docs/intro"
+          </div>
+          <div className="flex items-center gap-2 pb-2.5">
+            <a
+              href="https://fulbek.com/call/AV-ejl8bSziSidK7hXku7Q"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 bg-black/40 backdrop-blur-md border border-white/20 rounded-full px-4 py-2 shadow-[0_0_15px_rgba(255,255,255,0.05)] hover:bg-white/5 hover:border-amber-500/30 hover:shadow-[0_0_20px_rgba(255,255,255,0.1)] transition-all duration-300 group scale-[0.9] md:scale-100 whitespace-nowrap"
+              className="flex-1 md:flex-none justify-center inline-flex items-center gap-2 lime-slab clip-corner-sm px-4 py-2 font-orbitron font-extrabold tracking-wider text-xs md:text-sm hover:bg-white transition-colors min-h-[40px]"
             >
-              <i className="fas fa-book text-gray-400 text-xs group-hover:text-amber-400 transition-colors"></i>
-              <span className="text-gray-300 font-orbitron font-bold tracking-wider text-xs md:text-sm group-hover:text-amber-400 transition-colors">ECOSYSTEM DOCS</span>
+              <i className="fas fa-video" aria-hidden="true"></i>
+              BOOK A CALL
             </a>
-
-            {/* Buy $ETN Button */}
-            <a 
+            <a
               href="https://app.ston.fi/swap?chartVisible=false&chartInterval=1w&ft=TON&tt=EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl&fa=%222%22"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 bg-black/40 backdrop-blur-md border border-amber-500/50 rounded-full px-5 py-2 shadow-[0_0_15px_rgba(245,158,11,0.3)] hover:bg-amber-900/40 hover:border-amber-400 hover:shadow-[0_0_25px_rgba(245,158,11,0.5)] transition-all duration-300 group scale-[0.9] md:scale-100 whitespace-nowrap"
+              className="flex-1 md:flex-none justify-center inline-flex items-center gap-2 bg-[#FFB300] text-black clip-corner-sm px-4 py-2 font-orbitron font-extrabold tracking-wider text-xs md:text-sm hover:bg-white transition-colors min-h-[40px]"
             >
-              <span className="text-amber-400 font-orbitron font-bold tracking-wider text-xs md:text-sm group-hover:text-white transition-colors">BUY $ETN</span>
-              <i className="fas fa-external-link-alt text-amber-500 text-xs group-hover:text-white transition-colors"></i>
+              BUY $ETN
+              <i className="fas fa-arrow-up-right-from-square text-[10px]" aria-hidden="true"></i>
             </a>
-
-            {/* Book a Consultation Call Button */}
-            <a
-              href="https://fulbek.com/jason_peters"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 bg-black/40 backdrop-blur-md border border-[#CCFF00]/60 rounded-full px-5 py-2 shadow-[0_0_15px_rgba(204,255,0,0.25)] hover:bg-[#CCFF00]/10 hover:border-[#CCFF00] hover:shadow-[0_0_25px_rgba(204,255,0,0.45)] transition-all duration-300 group scale-[0.9] md:scale-100 whitespace-nowrap"
-            >
-              <i className="fas fa-video text-[#CCFF00] text-xs group-hover:text-white transition-colors"></i>
-              <span className="text-[#CCFF00] font-orbitron font-bold tracking-wider text-xs md:text-sm group-hover:text-white transition-colors">BOOK A CALL</span>
-            </a>
+            {isHome && NAV_ITEMS.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="hidden md:inline-flex shrink-0 items-center px-3 py-2 font-orbitron font-bold tracking-wider text-xs text-gray-400 hover:text-[#CCFF00] transition-colors min-h-[40px]"
+              >
+                {item.label.toUpperCase()}
+              </a>
+            ))}
+          </div>
         </div>
-      </div>
+      </header>
 
-      <main className="relative z-10 flex flex-col items-center px-4 md:px-6 pt-36 pb-20 md:py-32 space-y-24 md:space-y-40 max-w-7xl mx-auto">
+      <main className="relative z-10 flex flex-col items-center px-4 md:px-6 pt-[10rem] md:pt-36 pb-28 md:pb-24 space-y-14 md:space-y-24 max-w-7xl mx-auto w-full">
         {children}
       </main>
+
+      {/* Mobile bottom nav (home only): thumb-reach section jumps */}
+      {isHome && (
+        <nav aria-label="Page sections" className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#050505]/92 backdrop-blur-md border-t border-[#CCFF00]/30 pb-[env(safe-area-inset-bottom)]">
+          <div className="grid grid-cols-5">
+            {NAV_ITEMS.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="flex flex-col items-center justify-center gap-1 pt-2.5 pb-3 min-h-[62px] text-gray-300 active:text-[#CCFF00]"
+              >
+                <i className={`${item.icon} text-lg`} aria-hidden="true"></i>
+                <span className="font-orbitron text-[10px] font-bold tracking-widest uppercase">{item.label}</span>
+              </a>
+            ))}
+          </div>
+        </nav>
+      )}
     </div>
   );
 };
@@ -89,6 +114,16 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 const ScrollToTop = () => {
     const { pathname } = useLocation();
     useEffect(() => {
+        // Deep links to biography chapters (/#ventures style anchors)
+        // land on the chapter, not the top of the page.
+        const hash = window.location.hash;
+        if (hash.length > 1 && !hash.startsWith('#/')) {
+            const target = document.getElementById(hash.slice(1));
+            if (target) {
+                target.scrollIntoView();
+                return;
+            }
+        }
         window.scrollTo(0, 0);
     }, [pathname]);
     return null;
@@ -107,10 +142,10 @@ const App: React.FC = () => {
     
     if (!showSplash) return;
 
-    // Reduced duration to 3.5s for better UX
+    // Mobile-first: splash is a 2.4s brand beat, not a gate.
     const timer = setTimeout(() => {
       setShowSplash(false);
-    }, 3500); 
+    }, 2400); 
 
     return () => clearTimeout(timer);
   }, [showSplash]);
