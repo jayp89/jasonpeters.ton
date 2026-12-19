@@ -1,24 +1,25 @@
 import React from 'react';
 import AnimatedCard from './AnimatedCard';
 import SectionHeader from './SectionHeader';
-import { REACH_LINES, REACH_TOTAL, REACH_COUNTED_ON } from '../src/data/community-reach';
+import { REACH_LINES, REACH_TOTAL } from '../src/data/community-reach';
+import { useLanguage } from '../contexts/LanguageContext';
 
 // Total community reach across all social platforms. The big number is the
 // exact sum of the per-platform lines in src/data/community-reach.ts —
 // counted and sourced there, never rounded up.
 const fmt = (n: number) => n.toLocaleString('en-US');
 
-const ReachSection: React.FC = () => (
+const ReachSection: React.FC = () => {
+  const { t } = useLanguage();
+  return (
   <AnimatedCard id="reach" index="01">
-    <SectionHeader id="reach">Community Reach</SectionHeader>
+    <SectionHeader id="reach">{t('reach_title')}</SectionHeader>
     <div className="flex flex-wrap items-end gap-x-5 gap-y-2">
       <p className="font-orbitron font-extrabold leading-none text-[#CCFF00] text-[clamp(2.6rem,11vw,5rem)]">
         {fmt(REACH_TOTAL)}
       </p>
       <p className="pb-1 font-orbitron font-bold uppercase tracking-wider text-gray-300 text-xs md:text-sm">
-        Total community
-        <br />
-        across all social media
+{t('reach_total_label')}
       </p>
     </div>
     <div className="mt-7 grid grid-cols-2 lg:grid-cols-4 gap-2.5 md:gap-3">
@@ -32,7 +33,7 @@ const ReachSection: React.FC = () => (
             <span className="font-orbitron font-bold uppercase tracking-wide text-[10px] md:text-xs leading-tight">{line.platform}</span>
           </span>
           <span className="mt-2 block font-orbitron font-extrabold text-white text-xl md:text-2xl leading-none">{fmt(line.count)}</span>
-          <span className="mt-1.5 block text-gray-400 text-xs">{line.handle}</span>
+          <span className="mt-1.5 block text-gray-400 text-xs">{t('reach_channels_combined')}</span>
           <span className="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1">
             {line.sublines?.map((sub) => (
               <a key={sub.url} href={sub.url} target="_blank" rel="me noopener noreferrer"
@@ -69,9 +70,10 @@ const ReachSection: React.FC = () => (
       ))}
     </div>
     <p className="mt-5 text-gray-500 text-xs">
-      Counted {REACH_COUNTED_ON}. Total is the exact sum of the platforms above.
+      {t('reach_footnote').replace('{date}', t('reach_counted_on'))}
     </p>
   </AnimatedCard>
-);
+  );
+};
 
 export default ReachSection;

@@ -30,11 +30,11 @@ const HomePage: React.FC = () => {
 
       <IntroSection />
       <ReachSection />
+      <GitHubSection />
       <MissionSection />
       <AboutSection />
       <JourneySection />
       <EcosystemSection />
-      <GitHubSection />
       <ConnectSection />
       <CoffeeSection />
       <BiographyLink />

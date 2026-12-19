@@ -10,7 +10,7 @@ import StyledText from './TextWithTonIcon';
 const JourneySection: React.FC = () => {
   const { t } = useLanguage();
   return (
-    <AnimatedCard id="journey" index="04">
+    <AnimatedCard id="journey" index="05">
       <SectionHeader>{t('journey_title')}</SectionHeader>
       <div className="relative pl-4 md:pl-8">
         {/* Continuous vertical line */}

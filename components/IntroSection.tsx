@@ -32,11 +32,11 @@ const IntroSection: React.FC = () => {
             <span aria-hidden="true" className="text-[#CCFF00]">.</span>
           </h1>
           <a
-            href="mailto:jason@etnecosystem.org"
+            href="mailto:jason@ethio-tech.com"
             className="animate-rise animate-rise-2 mt-4 inline-flex items-center gap-2 text-base md:text-xl text-gray-300 hover:text-[#CCFF00] transition-colors tracking-wide break-all"
           >
             <i className="fas fa-envelope text-sm text-[#CCFF00]" aria-hidden="true" />
-            <span>jason@etnecosystem.org</span>
+            <span>jason@ethio-tech.com</span>
           </a>
           <div className="animate-rise animate-rise-3 mt-5 flex flex-wrap gap-2">
             {BADGES.map((badge, i) => (
