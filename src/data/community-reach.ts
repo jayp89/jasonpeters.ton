@@ -37,6 +37,15 @@ export const REACH_LINES: ReachLine[] = [
     source: 'vidIQ public count, 2026-12-18 (YouTube rounds public counts)',
   },
   {
+    platform: 'ethio-tech.com',
+    handle: 'readers',
+    icon: 'fas fa-newspaper',
+    url: 'https://ethio-tech.com',
+    count: 28903,
+    detail: 'Google Analytics new users, Dec 2023–Dec 2026',
+    source: 'JayP GA export Acquisition_overview (ethio-tech.com, 2023-12-18 to 2026-12-19): 28,903 new users, 30,469 sessions',
+  },
+  {
     platform: 'Telegram',
     handle: '4 channels combined',
     icon: 'fab fa-telegram',

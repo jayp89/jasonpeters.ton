@@ -62,9 +62,9 @@ const ReachSection: React.FC = () => {
           <span className="mt-2 block font-orbitron font-extrabold text-white text-xl md:text-2xl leading-none">
             {fmt(line.count)}
           </span>
-          <span className="mt-1.5 block text-gray-400 text-xs break-words">{line.handle}</span>
+          <span className="mt-1.5 block text-gray-400 text-xs break-words">{line.platform === 'ethio-tech.com' ? t('reach_readers') : line.handle}</span>
           {line.detail && (
-            <span className="mt-0.5 block text-gray-500 text-[11px] leading-snug">{line.detail}</span>
+            <span className="mt-0.5 block text-gray-500 text-[11px] leading-snug">{line.platform === 'ethio-tech.com' ? t('reach_readers_source') : line.detail}</span>
           )}
         </a>
       ))}
