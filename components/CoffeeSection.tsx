@@ -19,7 +19,7 @@ const CoffeeSection: React.FC = () => {
     };
 
     return (
-        <AnimatedCard id="coffee" index="07">
+        <AnimatedCard id="coffee" index="08">
             <div className="flex flex-col md:flex-row items-center gap-10">
                 <div className="relative group">
                     <div className="absolute inset-0 bg-[#FFB300]/20 blur-xl rounded-full group-hover:bg-[#FFB300]/30 transition-[opacity,transform,background-color,border-color,color] duration-500"></div>

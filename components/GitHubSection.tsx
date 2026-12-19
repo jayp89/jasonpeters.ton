@@ -61,7 +61,7 @@ const GitHubSection: React.FC = () => {
   const height = 7 * STEP + 22;
 
   return (
-    <AnimatedCard id="github" index="05">
+    <AnimatedCard id="github" index="06">
       <SectionHeader>GitHub Activity</SectionHeader>
 
       <div className="flex flex-wrap items-end gap-x-8 gap-y-3 mb-6">

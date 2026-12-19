@@ -8,7 +8,7 @@ import { useLanguage } from '../contexts/LanguageContext';
 const AboutSection: React.FC = () => {
   const { t } = useLanguage();
   return (
-    <AnimatedCard id="about" index="02">
+    <AnimatedCard id="about" index="03">
       <SectionHeader>{t('about_title')}</SectionHeader>
       <div className="space-y-4 text-gray-200 leading-relaxed text-lg md:text-xl md:leading-relaxed max-w-3xl">
         <p>{t('about_p1')}</p>

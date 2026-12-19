@@ -7,7 +7,7 @@ import { useLanguage } from '../contexts/LanguageContext';
 const BiographyLink: React.FC = () => {
     const { t } = useLanguage();
     return (
-        <AnimatedCard id="biography" index="08" className="!max-w-6xl">
+        <AnimatedCard id="biography" index="09" className="!max-w-6xl">
             <Link
                 to="/biography"
                 className="group flex items-center justify-between gap-4 lime-slab clip-corner px-5 py-6 md:px-10 md:py-9 transition-colors hover:bg-white"

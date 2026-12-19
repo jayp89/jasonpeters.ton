@@ -10,6 +10,7 @@ import ConnectSection from '../ConnectSection';
 import CoffeeSection from '../CoffeeSection';
 import Footer from '../Footer';
 import MissionSection from '../MissionSection';
+import ReachSection from '../ReachSection';
 import BiographyLink from '../BiographyLink';
 import JsonLd from '../JsonLd';
 
@@ -28,6 +29,7 @@ const HomePage: React.FC = () => {
       <JsonLd />
 
       <IntroSection />
+      <ReachSection />
       <MissionSection />
       <AboutSection />
       <JourneySection />

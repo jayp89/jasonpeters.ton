@@ -10,7 +10,7 @@ import StyledText from './TextWithTonIcon';
 const ConnectSection: React.FC = () => {
     const { t } = useLanguage();
     return (
-        <AnimatedCard id="connect" index="06">
+        <AnimatedCard id="connect" index="07">
             <SectionHeader>{t('connect_title')}</SectionHeader>
             <p className="text-lg text-gray-200 mb-8 md:mb-10 max-w-2xl leading-relaxed">
                 <StyledText text={t('connect_p')} />

@@ -34,7 +34,7 @@ const ProjectCard: React.FC<{ nameKey: string; descriptionKey: string }> = ({ na
 const EcosystemSection: React.FC = () => {
     const { t } = useLanguage();
     return (
-        <AnimatedCard id="ecosystem" index="04">
+        <AnimatedCard id="ecosystem" index="05">
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-12">
                 <div>
                     <SectionHeader><StyledText text={t('ecosystem_title')} /></SectionHeader>
