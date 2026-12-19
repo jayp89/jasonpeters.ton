@@ -1,11 +1,10 @@
 // Community reach — counted, sourced, adjustable in one place.
 // Every figure below was verified on the date in `countedOn`; the section
 // total is computed from these lines, so it always reconciles exactly.
-// NOTE (2026-12-19): JayP quoted "ET Netsa Apps is 30k". The ET Netsa Apps
-// Telegram channel's public count we could verify is 23,678 (Telekit index,
-// crawled ~2026-12-11; Telegram Rankings shows 23.8K synced 2026-12-18).
-// If the 30k is a separate app-user figure, add it as its own line here and
-// the total updates automatically.
+// NOTE (2026-12-19): JayP quoted "ET Netsa Apps is 30k" and clarified to
+// count all four Telegram channels combined. Verified combined Telegram is
+// 28,134 (@et_apps 23,678 is the big one) — close to, but not, 30k. We show
+// the verified figures; if 30k is a separate app-user count, add a line.
 export interface ReachLine {
   platform: string;
   handle: string;
@@ -13,6 +12,8 @@ export interface ReachLine {
   url: string;
   count: number;
   detail?: string;
+  sublines?: { label: string; count: number; url: string }[];
+  wide?: boolean;
   source: string;
 }
 
@@ -36,12 +37,19 @@ export const REACH_LINES: ReachLine[] = [
     source: 'vidIQ public count, 2026-12-18 (YouTube rounds public counts)',
   },
   {
-    platform: 'ET Netsa Apps',
-    handle: '@et_apps · Telegram',
+    platform: 'Telegram',
+    handle: '4 channels combined',
     icon: 'fab fa-telegram',
     url: 'https://t.me/et_apps',
-    count: 23678,
-    source: 'Telekit channel index, crawled ~2026-12-11 (23.8K on Telegram Rankings, synced 2026-12-18)',
+    count: 28134,
+    wide: true,
+    sublines: [
+      { label: 'ET Netsa Apps @et_apps', count: 23678, url: 'https://t.me/et_apps' },
+      { label: 'ETN Ecosystem @etnetsacoin', count: 2180, url: 'https://t.me/etnetsacoin' },
+      { label: 'ETHIO ቴክ NEWS @ethiojay', count: 2038, url: 'https://t.me/ethiojay' },
+      { label: 'Jason Peters @jasonpeters_et', count: 238, url: 'https://t.me/jasonpeters_et' },
+    ],
+    source: 'Public t.me channel pages 2026-12-19; @et_apps via Telekit index crawled ~2026-12-11 (23.8K Telegram Rankings synced 2026-12-18)',
   },
   {
     platform: 'Instagram',
@@ -58,15 +66,6 @@ export const REACH_LINES: ReachLine[] = [
     url: 'https://www.facebook.com/ethiojay',
     count: 5597,
     source: 'Facebook Page insights follower_count, 2026-12-19',
-  },
-  {
-    platform: 'Telegram channels',
-    handle: 'NEWS + ETN Ecosystem',
-    icon: 'fab fa-telegram-plane',
-    url: 'https://t.me/ethiojay',
-    count: 4218,
-    detail: 'ETHIO ቴክ NEWS 2,038 + ETN Ecosystem 2,180',
-    source: 'Public t.me channel pages, 2026-12-19',
   },
   {
     platform: 'X',

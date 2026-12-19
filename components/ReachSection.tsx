@@ -22,7 +22,28 @@ const ReachSection: React.FC = () => (
       </p>
     </div>
     <div className="mt-7 grid grid-cols-2 lg:grid-cols-4 gap-2.5 md:gap-3">
-      {REACH_LINES.map((line) => (
+      {REACH_LINES.map((line) => line.wide ? (
+        <div
+          key={line.platform}
+          className="col-span-2 lg:col-span-2 min-w-0 border border-white/10 bg-black/40 px-3.5 py-3.5"
+        >
+          <span className="flex items-center gap-2 text-gray-300">
+            <i className={`${line.icon} text-lg`} aria-hidden="true"></i>
+            <span className="font-orbitron font-bold uppercase tracking-wide text-[10px] md:text-xs leading-tight">{line.platform}</span>
+          </span>
+          <span className="mt-2 block font-orbitron font-extrabold text-white text-xl md:text-2xl leading-none">{fmt(line.count)}</span>
+          <span className="mt-1.5 block text-gray-400 text-xs">{line.handle}</span>
+          <span className="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1">
+            {line.sublines?.map((sub) => (
+              <a key={sub.url} href={sub.url} target="_blank" rel="me noopener noreferrer"
+                 className="flex items-baseline justify-between gap-2 text-xs text-gray-400 hover:text-[#CCFF00] transition-colors">
+                <span className="min-w-0">{sub.label}</span>
+                <span className="font-orbitron font-bold text-gray-200">{fmt(sub.count)}</span>
+              </a>
+            ))}
+          </span>
+        </div>
+      ) : (
         <a
           key={line.platform}
           href={line.url}

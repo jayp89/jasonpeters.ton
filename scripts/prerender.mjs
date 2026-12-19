@@ -77,6 +77,9 @@ const homeContent = `
     <li><a rel="me" href="https://www.youtube.com/@ethiotechj">ETHIO ቴክ with JayP on YouTube (@ethiotechj)</a></li>
     <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
     <li><a rel="me" href="https://t.me/ethiojay">ETHIO ቴክ with JayP on Telegram (@ethiojay)</a></li>
+    <li><a rel="me" href="https://t.me/jasonpeters_et">Jason Peters (JayP) on Telegram (@jasonpeters_et)</a></li>
+    <li><a rel="me" href="https://t.me/et_apps">ET Netsa Apps on Telegram (@et_apps)</a></li>
+    <li><a rel="me" href="https://t.me/etnetsacoin">ETN Ecosystem on Telegram (@etnetsacoin)</a></li>
     <li><a rel="me" href="https://www.wikidata.org/wiki/Q142739735">Jason Peters on Wikidata (Q142739735)</a></li>
     <li><a rel="me" href="https://muckrack.com/jasonpeters-jayp">Jason Peters on Muck Rack</a></li>
     <li><a rel="me" href="https://www.crunchbase.com/person/jason-peters-efd3">Jason Peters on Crunchbase</a></li>
@@ -120,6 +123,9 @@ const biographyContent = `
     <li><a rel="me" href="https://www.youtube.com/@ethiotechj">ETHIO ቴክ with JayP on YouTube (@ethiotechj)</a></li>
     <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
     <li><a rel="me" href="https://t.me/ethiojay">ETHIO ቴክ with JayP on Telegram (@ethiojay)</a></li>
+    <li><a rel="me" href="https://t.me/jasonpeters_et">Jason Peters (JayP) on Telegram (@jasonpeters_et)</a></li>
+    <li><a rel="me" href="https://t.me/et_apps">ET Netsa Apps on Telegram (@et_apps)</a></li>
+    <li><a rel="me" href="https://t.me/etnetsacoin">ETN Ecosystem on Telegram (@etnetsacoin)</a></li>
     <li><a rel="me" href="https://www.wikidata.org/wiki/Q142739735">Jason Peters on Wikidata (Q142739735)</a></li>
     <li><a rel="me" href="https://muckrack.com/jasonpeters-jayp">Jason Peters on Muck Rack</a></li>
     <li><a rel="me" href="https://www.crunchbase.com/person/jason-peters-efd3">Jason Peters on Crunchbase</a></li>
