@@ -9,6 +9,7 @@ import Background from './components/Background';
 import HomePage from './components/pages/HomePage';
 import BiographyPage from './components/pages/BiographyPage';
 import { SOCIAL_LINKS } from './constants';
+import ethioTechLogo from './src/assets/logos/ethio-tech-logo';
 
 const NAV_ITEMS = [
   { href: '#mission', icon: 'fas fa-crosshairs', label: 'Mission' },
@@ -30,8 +31,9 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       <header className="fixed top-0 left-0 right-0 z-50 bg-[#050505]/85 backdrop-blur-md border-b border-[#CCFF00]/20">
         <div className="mx-auto max-w-7xl px-3 md:px-6">
           <div className="flex flex-wrap md:flex-nowrap items-center gap-x-2 gap-y-1 py-2">
-            <a href={import.meta.env.BASE_URL} className="shrink-0 font-orbitron font-extrabold tracking-wider text-white text-sm md:text-base" aria-label="Jason Peters (JayP) — home">
-              JAYP<span className="text-[#CCFF00]">.</span>
+            <a href={import.meta.env.BASE_URL} className="shrink-0 inline-flex items-center gap-2 font-orbitron font-extrabold tracking-wider text-white text-sm md:text-base" aria-label="Jason Peters (JayP) — home">
+              <img src={ethioTechLogo} alt="ETHIO ቴክ with JayP" className="h-9 md:h-10 w-auto" width={380} height={610} />
+              <span>JAYP<span className="text-[#CCFF00]">.</span></span>
             </a>
             <nav aria-label="Social profiles" className="order-3 md:order-none w-full md:w-auto flex items-center justify-between md:justify-start gap-0 md:gap-1 flex-1 px-0 md:px-1">
               {SOCIAL_LINKS.map((link) => (

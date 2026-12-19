@@ -16,7 +16,7 @@ His career demonstrates a sophisticated, self-reinforcing model: leveraging medi
 
 | Period | Organization | Role(s) | Key Contributions & Notes |  
 | Apr 2008 \- Apr 2013 | Peters Industrial Enterprises PLC | General Manager | Oversaw industrial business operations; hosted an "Ubuntu Global Jam" event in 2011, showing early tech community engagement. |  
-| Jun 2009 \- Oct 2015 | 105.3 Afro FM | Presenter, Producer, Program Manager | Held multiple roles at Ethiopia's first private foreign-language radio station. Potentially hosted "Rock 101 With Jason." |  
+| Jun 2009 \- Oct 2015 | 105.3 Afro FM | Presenter, Producer, Program Manager | Held multiple roles at Ethiopia's first private foreign-language radio station. He hosted "Rock 101 with JP." |  
 | Sep 2011 \- Jul 2012 | Addis Regency Hotel | Manager | Gained experience in hospitality sector management, customer service, and operations. |  
 | Dec 2013 \- Nov 2021 | Bunifu Advertising | General Partner/Marketing Director | Co-led an advertising agency, bridging media content creation with strategic marketing and business development. |  
 | Dec 2019 \- Present | Ethio Tech AI | Founder/CEO | Established Ethiopia's first AI organization, predating the national AI ministry/institute. |  
@@ -39,7 +39,7 @@ Peters' early professional life was characterized by demanding roles in manageme
 
 His first major leadership role was as General Manager of **Peters Industrial Enterprises PLC** from 2008 to 2013\. Immersed in the challenges of the industrial sector, his underlying passion for technology was evident. In 2011, he responded to a public call for the "Ubuntu Global Jam," confirming, "We Peters Industrial Enterprises PLC will be hosting the Ethiopian Jam." This action revealed his early efforts to cultivate a grassroots tech culture in Addis Ababa.
 
-Concurrently, he embarked on a career that would define his public identity, joining **105.3 Afro FM** in June 2009\. Over a six-year tenure, he held various roles, including presenter and producer, ultimately ascending to Program Manager. His time at Afro FM was a strategic immersion into the key demographic of tech early adopters. It was here that "JayP" became a recognized voice, building the public trust he would later leverage. Evidence also suggests he may have hosted "Rock 101 With Jason," described as "ETHIOPIA'S FIRST AND ONLY ROCK SHOW," indicating a long-term passion for broadcasting.
+Concurrently, he embarked on a career that would define his public identity, joining **105.3 Afro FM** in June 2009\. Over a six-year tenure, he held various roles, including presenter and producer, ultimately ascending to Program Manager. His time at Afro FM was a strategic immersion into the key demographic of tech early adopters. It was here that "JayP" became a recognized voice, building the public trust he would later leverage. He hosted "Rock 101 with JP," described as "ETHIOPIA'S FIRST AND ONLY ROCK SHOW," indicating a long-term passion for broadcasting.
 
 Further diversifying his skill set, Peters served as Manager at the **Addis Regency Hotel** from 2011 to 2012, sharpening his abilities in operational logistics and customer service.
 

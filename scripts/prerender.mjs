@@ -5,6 +5,17 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
+
+// Full ISO 8601 datetime with timezone — Search Console rejects a bare
+// date ("Invalid datetime value for 'dateModified'").
+function nowEAT() {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Africa/Addis_Ababa', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
+  }).formatToParts(new Date()).reduce((acc, p) => ({ ...acc, [p.type]: p.value }), {});
+  return `${parts.year}-${parts.month}-${parts.day}T${parts.hour}:${parts.minute}:${parts.second}+03:00`;
+}
+
 const dist = join(process.cwd(), 'dist');
 const CANONICAL_URL = 'https://jayp89.github.io/jasonpeters.ton/';
 const identityGraph = JSON.parse(readFileSync(join(process.cwd(), 'identity.json'), 'utf8'));
@@ -25,7 +36,7 @@ function withJsonLd(html, pageUrl, pageName) {
     isPartOf: { '@id': `${CANONICAL_URL}#website` },
     mainEntity: { '@id': `${CANONICAL_URL}#jasonpeters` },
     inLanguage: ['en', 'am'],
-    dateModified: '2026-12-18',
+    dateModified: nowEAT(),
   };
   const [website, ...entities] = identityGraph['@graph'];
   const graph = {
