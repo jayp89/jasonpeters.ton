@@ -110,11 +110,11 @@ const BiographyPage: React.FC = () => {
         </div>
 
         {/* Mobile chapter rail */}
-        <nav aria-label="Biography chapters" className="lg:hidden sticky top-[6.9rem] z-40 -mx-4 px-4 py-2.5 bg-[#050505]/92 backdrop-blur-md border-y border-[#CCFF00]/25 mb-8">
-            <ol className="flex gap-2 overflow-x-auto no-scrollbar">
+        <nav aria-label="Biography chapters" className="lg:hidden -mx-4 px-4 py-2.5 bg-[#050505]/92 backdrop-blur-md border-y border-[#CCFF00]/25 mb-8">
+            <ol className="flex flex-wrap gap-2">
                 {CHAPTERS.map((c) => (
-                    <li key={c.id} className="shrink-0">
-                        <a href={`#${c.id}`} className="inline-flex items-center gap-2 clip-corner-sm border border-white/20 px-3 py-2 min-h-[40px] font-orbitron text-[11px] font-bold tracking-wider uppercase text-gray-200 active:border-[#CCFF00] active:text-[#CCFF00]">
+                    <li key={c.id} className="max-w-full">
+                        <a href={`#${c.id}`} className="inline-flex max-w-full items-center gap-2 clip-corner-sm border [overflow-wrap:break-word] border-white/20 px-3 py-2 min-h-[40px] font-orbitron text-[11px] font-bold tracking-wider uppercase text-gray-200 active:border-[#CCFF00] active:text-[#CCFF00]">
                             <span className="text-[#CCFF00]">{c.num}</span>
                             {t(c.titleKey)}
                         </a>

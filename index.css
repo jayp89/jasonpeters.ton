@@ -165,3 +165,21 @@ section[id], article[id] { scroll-margin-top:118px; }
   .animate-marquee,.animate-rise,.animate-blob{animation:none!important}
   html{scroll-behavior:auto}
 }
+
+/* Biography tables: stacked labelled cards on mobile — no sideways scroll.
+   Desktop keeps the real table. Labels come from data-label (translated
+   column headers), so meaning survives the stack. */
+@media (max-width:767px){
+  .bio-table, .bio-table tbody, .bio-table tr, .bio-table td { display:block; width:100%; }
+  .bio-table thead { display:none; }
+  .bio-table tr { padding:0.85rem 0; border-bottom:1px solid rgba(255,255,255,0.08); }
+  .bio-table tr:last-child { border-bottom:0; }
+  .bio-table td { padding:0.3rem 1rem; }
+  .bio-table td[data-label]::before{
+    content:attr(data-label);
+    display:block;
+    font-family:Orbitron,sans-serif;
+    font-size:0.62rem; font-weight:700; letter-spacing:0.14em;
+    text-transform:uppercase; color:var(--lime); margin-bottom:0.15rem;
+  }
+}

@@ -105,7 +105,10 @@
         "https://x.com/jason_peters1",
         "https://www.threads.net/@jason_peters1",
         "https://github.com/jayp89",
-        "https://fulbek.com/jason_peters"
+        "https://fulbek.com/jason_peters",
+        "https://www.wikidata.org/wiki/Q142739735",
+        "https://muckrack.com/jasonpeters-jayp",
+        "https://www.crunchbase.com/person/jason-peters-efd3"
       ]
     },
     {
@@ -139,7 +142,8 @@
         "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
       },
       "sameAs": [
-        "https://www.linkedin.com/company/ethio-tech-ai"
+        "https://www.linkedin.com/company/ethio-tech-ai",
+        "https://www.crunchbase.com/organization/ethio-tech-ai"
       ]
     },
     {

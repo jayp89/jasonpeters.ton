@@ -19,58 +19,58 @@ const ChronologyCard: React.FC = () => {
         </BioTableHead>
         <BioTableBody>
             <BioTableRow>
-                <BioTableCell>{t('bio_chrono_row1_period')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row1_org')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row1_role')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row1_notes')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_period')}>{t('bio_chrono_row1_period')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_org')}>{t('bio_chrono_row1_org')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_role')}>{t('bio_chrono_row1_role')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_notes')}>{t('bio_chrono_row1_notes')}</BioTableCell>
             </BioTableRow>
             <BioTableRow>
-                <BioTableCell>{t('bio_chrono_row2_period')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row2_org')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row2_role')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row2_notes')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_period')}>{t('bio_chrono_row2_period')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_org')}>{t('bio_chrono_row2_org')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_role')}>{t('bio_chrono_row2_role')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_notes')}>{t('bio_chrono_row2_notes')}</BioTableCell>
             </BioTableRow>
             <BioTableRow>
-                <BioTableCell>{t('bio_chrono_row3_period')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row3_org')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row3_role')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row3_notes')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_period')}>{t('bio_chrono_row3_period')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_org')}>{t('bio_chrono_row3_org')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_role')}>{t('bio_chrono_row3_role')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_notes')}>{t('bio_chrono_row3_notes')}</BioTableCell>
             </BioTableRow>
             <BioTableRow>
-                <BioTableCell>{t('bio_chrono_row4_period')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row4_org')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row4_role')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row4_notes')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_period')}>{t('bio_chrono_row4_period')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_org')}>{t('bio_chrono_row4_org')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_role')}>{t('bio_chrono_row4_role')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_notes')}>{t('bio_chrono_row4_notes')}</BioTableCell>
             </BioTableRow>
             <BioTableRow>
-                <BioTableCell>{t('bio_chrono_row5_period')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row5_org')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row5_role')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row5_notes')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_period')}>{t('bio_chrono_row5_period')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_org')}>{t('bio_chrono_row5_org')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_role')}>{t('bio_chrono_row5_role')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_notes')}>{t('bio_chrono_row5_notes')}</BioTableCell>
             </BioTableRow>
             <BioTableRow>
-                <BioTableCell>{t('bio_chrono_row6_period')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row6_org')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row6_role')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row6_notes')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_period')}>{t('bio_chrono_row6_period')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_org')}>{t('bio_chrono_row6_org')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_role')}>{t('bio_chrono_row6_role')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_notes')}>{t('bio_chrono_row6_notes')}</BioTableCell>
             </BioTableRow>
             <BioTableRow>
-                <BioTableCell>{t('bio_chrono_row7_period')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row7_org')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row7_role')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row7_notes')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_period')}>{t('bio_chrono_row7_period')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_org')}>{t('bio_chrono_row7_org')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_role')}>{t('bio_chrono_row7_role')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_notes')}>{t('bio_chrono_row7_notes')}</BioTableCell>
             </BioTableRow>
             <BioTableRow>
-                <BioTableCell>{t('bio_chrono_row8_period')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row8_org')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row8_role')}</BioTableCell>
-                <BioTableCell>{t('bio_chrono_row8_notes')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_period')}>{t('bio_chrono_row8_period')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_org')}>{t('bio_chrono_row8_org')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_role')}>{t('bio_chrono_row8_role')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_notes')}>{t('bio_chrono_row8_notes')}</BioTableCell>
             </BioTableRow>
             <BioTableRow>
-                <BioTableCell>{t('bio_chrono_row9_period')}</BioTableCell>
-                <BioTableCell><StyledText text={t('bio_chrono_row9_org')} /></BioTableCell>
-                <BioTableCell>{t('bio_chrono_row9_role')}</BioTableCell>
-                <BioTableCell><StyledText text={t('bio_chrono_row9_notes')} /></BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_period')}>{t('bio_chrono_row9_period')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_org')}><StyledText text={t('bio_chrono_row9_org')} /></BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_role')}>{t('bio_chrono_row9_role')}</BioTableCell>
+                <BioTableCell label={t('bio_chrono_col_notes')}><StyledText text={t('bio_chrono_row9_notes')} /></BioTableCell>
             </BioTableRow>
         </BioTableBody>
       </BioTable>

@@ -41,32 +41,32 @@ export const VenturesCard: React.FC = () => {
                 <BioTableHeader>{t('bio_ventures_table1_header2')}</BioTableHeader>
             </BioTableHead>
             <BioTableBody>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_learn_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r1_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_dns_name')}</strong></BioTableCell><BioTableCell><StyledText text={t('bio_ventures_t1r2_c2')} /></BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_hosting_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r3_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_pay_name')}</strong></BioTableCell><BioTableCell><StyledText text={t('bio_ventures_t1r4_c2')} /></BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_council_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r5_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_ads_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r6_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_daily_name')}</strong></BioTableCell><BioTableCell><StyledText text={t('bio_ventures_t1r7_c2')} /></BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_mesewer_books_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r8_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_ex_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r9_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_staking_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r10_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_jemaa_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r11_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_netsa_lancer_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r12_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_travel_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r13_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_cards_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r14_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_templates_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r15_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_fm_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r16_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_numbers_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r17_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_guardians_of_ethiopia_name')}</strong></BioTableCell><BioTableCell><StyledText text={t('bio_ventures_t1r18_c2')} /></BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_auth_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r19_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_gulit_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r20_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_equb_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r21_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_devs_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r22_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_bio_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r23_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_netsaai_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r24_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_authenticator_name')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t1r25_c2')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('project_etn_gebeya_name')}</strong></BioTableCell><BioTableCell>{t('project_etn_gebeya_desc')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_learn_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r1_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_dns_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}><StyledText text={t('bio_ventures_t1r2_c2')} /></BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_hosting_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r3_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_pay_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}><StyledText text={t('bio_ventures_t1r4_c2')} /></BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_council_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r5_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_ads_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r6_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_daily_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}><StyledText text={t('bio_ventures_t1r7_c2')} /></BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_mesewer_books_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r8_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_ex_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r9_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_staking_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r10_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_jemaa_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r11_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_netsa_lancer_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r12_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_travel_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r13_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_cards_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r14_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_templates_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r15_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_fm_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r16_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_numbers_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r17_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_guardians_of_ethiopia_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}><StyledText text={t('bio_ventures_t1r18_c2')} /></BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_auth_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r19_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_gulit_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r20_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_equb_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r21_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_devs_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r22_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_bio_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r23_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_netsaai_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r24_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_authenticator_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('bio_ventures_t1r25_c2')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table1_header1')}><strong>{t('project_etn_gebeya_name')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table1_header2')}>{t('project_etn_gebeya_desc')}</BioTableCell></BioTableRow>
             </BioTableBody>
         </BioTable>
       </AnimatedCard>
@@ -81,11 +81,11 @@ export const VenturesCard: React.FC = () => {
                 <BioTableHeader>{t('bio_ventures_table2_header3')}</BioTableHeader>
             </BioTableHead>
             <BioTableBody>
-                <BioTableRow><BioTableCell><strong>{t('bio_ventures_t2r1_c1')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t2r1_c2')}</BioTableCell><BioTableCell>{t('bio_ventures_t2r1_c3')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('bio_ventures_t2r2_c1')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t2r2_c2')}</BioTableCell><BioTableCell>{t('bio_ventures_t2r2_c3')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('bio_ventures_t2r3_c1')}</strong></BioTableCell><BioTableCell>{t('bio_ventures_t2r3_c2')}</BioTableCell><BioTableCell><StyledText text={t('bio_ventures_t2r3_c3')} /></BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('bio_ventures_t2r4_c1')}</strong></BioTableCell><BioTableCell><StyledText text={t('bio_ventures_t2r4_c2')} /></BioTableCell><BioTableCell>{t('bio_ventures_t2r4_c3')}</BioTableCell></BioTableRow>
-                <BioTableRow><BioTableCell><strong>{t('bio_ventures_t2r5_c1')}</strong></BioTableCell><BioTableCell><StyledText text={t('bio_ventures_t2r5_c2')}/></BioTableCell><BioTableCell>{t('bio_ventures_t2r5_c3')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table2_header1')}><strong>{t('bio_ventures_t2r1_c1')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table2_header2')}>{t('bio_ventures_t2r1_c2')}</BioTableCell><BioTableCell label={t('bio_ventures_table2_header3')}>{t('bio_ventures_t2r1_c3')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table2_header1')}><strong>{t('bio_ventures_t2r2_c1')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table2_header2')}>{t('bio_ventures_t2r2_c2')}</BioTableCell><BioTableCell label={t('bio_ventures_table2_header3')}>{t('bio_ventures_t2r2_c3')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table2_header1')}><strong>{t('bio_ventures_t2r3_c1')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table2_header2')}>{t('bio_ventures_t2r3_c2')}</BioTableCell><BioTableCell label={t('bio_ventures_table2_header3')}><StyledText text={t('bio_ventures_t2r3_c3')} /></BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table2_header1')}><strong>{t('bio_ventures_t2r4_c1')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table2_header2')}><StyledText text={t('bio_ventures_t2r4_c2')} /></BioTableCell><BioTableCell label={t('bio_ventures_table2_header3')}>{t('bio_ventures_t2r4_c3')}</BioTableCell></BioTableRow>
+                <BioTableRow><BioTableCell label={t('bio_ventures_table2_header1')}><strong>{t('bio_ventures_t2r5_c1')}</strong></BioTableCell><BioTableCell label={t('bio_ventures_table2_header2')}><StyledText text={t('bio_ventures_t2r5_c2')}/></BioTableCell><BioTableCell label={t('bio_ventures_table2_header3')}>{t('bio_ventures_t2r5_c3')}</BioTableCell></BioTableRow>
             </BioTableBody>
         </BioTable>
       </AnimatedCard>

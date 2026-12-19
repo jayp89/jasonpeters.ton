@@ -29,11 +29,11 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
           BOOK A CALL is the lime slab. No three-row stack. */}
       <header className="fixed top-0 left-0 right-0 z-50 bg-[#050505]/85 backdrop-blur-md border-b border-[#CCFF00]/20">
         <div className="mx-auto max-w-7xl px-3 md:px-6">
-          <div className="flex items-center gap-2 py-2">
+          <div className="flex flex-wrap md:flex-nowrap items-center gap-x-2 gap-y-1 py-2">
             <a href={import.meta.env.BASE_URL} className="shrink-0 font-orbitron font-extrabold tracking-wider text-white text-sm md:text-base" aria-label="Jason Peters (JayP) — home">
               JAYP<span className="text-[#CCFF00]">.</span>
             </a>
-            <nav aria-label="Social profiles" className="flex items-center gap-1 overflow-x-auto no-scrollbar flex-1 px-1">
+            <nav aria-label="Social profiles" className="order-3 md:order-none w-full md:w-auto flex items-center justify-between md:justify-start gap-0 md:gap-1 flex-1 px-0 md:px-1">
               {SOCIAL_LINKS.map((link) => (
                 <a
                   key={link.key}
@@ -42,22 +42,22 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                   rel="me noopener noreferrer"
                   aria-label={link.name}
                   title={link.name}
-                  className="shrink-0 inline-flex items-center justify-center w-9 h-9 text-gray-300 hover:text-[#CCFF00] transition-colors"
+                  className="shrink-0 inline-flex items-center justify-center w-8 h-8 md:w-9 md:h-9 text-gray-300 hover:text-[#CCFF00] transition-colors"
                 >
                   <i className={`${link.icon} text-base`} aria-hidden="true"></i>
                 </a>
               ))}
             </nav>
-            <div className="shrink-0">
+            <div className="shrink-0 ml-auto md:ml-0">
               <LanguageSwitcher />
             </div>
           </div>
-          <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2.5">
+          <div className="flex items-center gap-2 pb-2.5">
             <a
-              href="https://fulbek.com/jason_peters"
+              href="https://fulbek.com/call/AV-ejl8bSziSidK7hXku7Q"
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 inline-flex items-center gap-2 lime-slab clip-corner-sm px-4 py-2 font-orbitron font-extrabold tracking-wider text-xs md:text-sm hover:bg-white transition-colors min-h-[40px]"
+              className="flex-1 md:flex-none justify-center inline-flex items-center gap-2 lime-slab clip-corner-sm px-4 py-2 font-orbitron font-extrabold tracking-wider text-xs md:text-sm hover:bg-white transition-colors min-h-[40px]"
             >
               <i className="fas fa-video" aria-hidden="true"></i>
               BOOK A CALL
@@ -66,19 +66,10 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
               href="https://app.ston.fi/swap?chartVisible=false&chartInterval=1w&ft=TON&tt=EQAz_XrD0hA4cqlprWkpS7TIAhCG4CknAfob1VQm-2mBf5Vl&fa=%222%22"
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 inline-flex items-center gap-2 bg-[#FFB300] text-black clip-corner-sm px-4 py-2 font-orbitron font-extrabold tracking-wider text-xs md:text-sm hover:bg-white transition-colors min-h-[40px]"
+              className="flex-1 md:flex-none justify-center inline-flex items-center gap-2 bg-[#FFB300] text-black clip-corner-sm px-4 py-2 font-orbitron font-extrabold tracking-wider text-xs md:text-sm hover:bg-white transition-colors min-h-[40px]"
             >
               BUY $ETN
               <i className="fas fa-arrow-up-right-from-square text-[10px]" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://docs.etnecosystem.org/docs/intro"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="shrink-0 inline-flex items-center gap-2 border border-white/25 text-gray-200 clip-corner-sm px-4 py-2 font-orbitron font-bold tracking-wider text-xs md:text-sm hover:border-[#CCFF00] hover:text-[#CCFF00] transition-colors min-h-[40px]"
-            >
-              <i className="fas fa-book" aria-hidden="true"></i>
-              ECOSYSTEM DOCS
             </a>
             {isHome && NAV_ITEMS.map((item) => (
               <a
@@ -93,7 +84,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
         </div>
       </header>
 
-      <main className="relative z-10 flex flex-col items-center px-4 md:px-6 pt-[7.5rem] md:pt-36 pb-28 md:pb-24 space-y-14 md:space-y-24 max-w-7xl mx-auto w-full">
+      <main className="relative z-10 flex flex-col items-center px-4 md:px-6 pt-[10rem] md:pt-36 pb-28 md:pb-24 space-y-14 md:space-y-24 max-w-7xl mx-auto w-full">
         {children}
       </main>
 

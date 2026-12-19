@@ -38,8 +38,8 @@ export const BioParagraph: React.FC<{ children?: React.ReactNode; className?: st
 };
 
 export const BioTable: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-    <div className="heat-scroll overflow-x-auto my-8 md:my-10 clip-corner-sm border border-white/10 bg-black/40" tabIndex={0} aria-label="Table, scrollable">
-        <table className="w-full min-w-[620px] text-left border-collapse">{children}</table>
+    <div className="my-8 md:my-10 clip-corner-sm border border-white/10 bg-black/40">
+        <table className="bio-table w-full text-left border-collapse">{children}</table>
     </div>
 );
 
@@ -59,8 +59,8 @@ export const BioTableRow: React.FC<{ children: React.ReactNode }> = ({ children 
     <tr className="hover:bg-[#CCFF00]/5 transition-colors duration-200 group">{children}</tr>
 );
 
-export const BioTableCell: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-    <td className="p-3.5 md:p-5 align-top text-gray-200 text-[0.95rem] md:text-base leading-relaxed group-hover:text-white transition-colors">{children}</td>
+export const BioTableCell: React.FC<{ children: React.ReactNode; label?: string }> = ({ children, label }) => (
+    <td data-label={label} className="p-3.5 md:p-5 align-top text-gray-200 text-[0.95rem] md:text-base leading-relaxed group-hover:text-white transition-colors [overflow-wrap:break-word]">{children}</td>
 );
 
 export const BioOrderedList: React.FC<{ children: React.ReactNode }> = ({ children }) => (

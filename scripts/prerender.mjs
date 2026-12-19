@@ -66,10 +66,14 @@ const homeContent = `
     <li><a rel="me" href="https://www.youtube.com/@ethiotechj">ETHIO ቴክ with JayP on YouTube (@ethiotechj)</a></li>
     <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
     <li><a rel="me" href="https://t.me/ethiojay">ETHIO ቴክ with JayP on Telegram (@ethiojay)</a></li>
+    <li><a rel="me" href="https://www.wikidata.org/wiki/Q142739735">Jason Peters on Wikidata (Q142739735)</a></li>
+    <li><a rel="me" href="https://muckrack.com/jasonpeters-jayp">Jason Peters on Muck Rack</a></li>
+    <li><a rel="me" href="https://www.crunchbase.com/person/jason-peters-efd3">Jason Peters on Crunchbase</a></li>
+    <li><a rel="me" href="https://www.crunchbase.com/organization/ethio-tech-ai">Ethio Tech AI on Crunchbase</a></li>
   </ul>
   <h2>GitHub activity</h2>
   <p><a rel="me" href="https://github.com/jayp89">Jason Peters on GitHub (jayp89)</a></p>
-  <p><a href="https://fulbek.com/jason_peters">Book a consultation call on Fulbek</a></p><p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
+  <p><a href="https://fulbek.com/call/AV-ejl8bSziSidK7hXku7Q">Book a consultation call on Fulbek</a></p><p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
 </main>`;
 
 const biographyContent = `
@@ -105,6 +109,10 @@ const biographyContent = `
     <li><a rel="me" href="https://www.youtube.com/@ethiotechj">ETHIO ቴክ with JayP on YouTube (@ethiotechj)</a></li>
     <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
     <li><a rel="me" href="https://t.me/ethiojay">ETHIO ቴክ with JayP on Telegram (@ethiojay)</a></li>
+    <li><a rel="me" href="https://www.wikidata.org/wiki/Q142739735">Jason Peters on Wikidata (Q142739735)</a></li>
+    <li><a rel="me" href="https://muckrack.com/jasonpeters-jayp">Jason Peters on Muck Rack</a></li>
+    <li><a rel="me" href="https://www.crunchbase.com/person/jason-peters-efd3">Jason Peters on Crunchbase</a></li>
+    <li><a rel="me" href="https://www.crunchbase.com/organization/ethio-tech-ai">Ethio Tech AI on Crunchbase</a></li>
   </ul>
   <p><a href="/jasonpeters.ton/">Back to the Jason Peters portfolio home page</a></p>
 </main>`;
