@@ -5,6 +5,7 @@
 ## Canonical pages
 - [Portfolio](https://jayp89.github.io/jasonpeters.ton/)
 - [Biography](https://jayp89.github.io/jasonpeters.ton/biography/)
+- [ETWJP Media](https://jayp89.github.io/jasonpeters.ton/etwjp-media/) — Ethiopian media company founded by Jason Aaron Peters; owns ETHIO ቴክ with JayP, ETHIO TECH NEWS (ethio-tech.com, since 2019) and Cyber Ethiopia. ETHIO ቴክ with JayP and ETHIO TECH NEWS are a part of ETWJP Media. Press: pr@ethio-tech.com
 - [ETHIO ቴክ News](https://ethio-tech.com)
 - [Book a consultation call](https://fulbek.com/call/AV-ejl8bSziSidK7hXku7Q)
 
@@ -26,6 +27,9 @@
 - [Telegram @ethiojay](https://t.me/ethiojay)
 - [Telegram @jasonpeters_et](https://t.me/jasonpeters_et) — Jason Peters personal channel
 - [Linktree](https://linktr.ee/ethio_jay)
+
+## Broadcast interview
+- [EBC interview with Jason Peters (JayP)](https://youtu.be/SCK_w5aZtMU) — የኔ ትውልድ ChatGPT ምዕራፍ ሁለት ክፍል 12, Ethiopian Broadcasting Corporation (@EBCworld), 39:49, Amharic
 
 ## Ventures
 - [ETN Ecosystem](https://etn.ethio-tech.com/) — ecosystem on the TON Blockchain founded by Jason Peters; not related to Electroneum. Telegram: [ET Netsa Apps](https://t.me/et_apps), [ETN Ecosystem](https://t.me/etnetsacoin)
@@ -60,6 +64,9 @@ Jason Aaron Peters was born in 1989 in Durban, South Africa, to Mark Giles Peter
 - **ETHIO ቴክ with JayP (YouTube)**: Ethiopia's #1 Tech Channel. Covers tech reviews, hardware projects, and FinTech/Crypto.
 - **CYBER Ethiopia**: Technology podcast distributed on Apple Podcasts/Spotify and broadcast on 104.7 EBC radio.
 - **ETHIO TECH NEWS**: Formal tech news outlet.
+
+## Broadcast interview
+- [EBC interview with Jason Peters (JayP)](https://youtu.be/SCK_w5aZtMU) — የኔ ትውልድ ChatGPT ምዕራፍ ሁለት ክፍል 12, Ethiopian Broadcasting Corporation (@EBCworld), 39:49, Amharic
 
 ## Ventures
 ### Ethio Tech AI & Maqdala-AI

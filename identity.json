@@ -39,7 +39,7 @@
         "url": "https://etneco.ethio-tech.com/logos/jayp.png",
         "caption": "Jason Peters (JayP)"
       },
-      "description": "Jason Aaron Peters, known as JayP, is a South African technologist, broadcaster and founder born in Durban and raised in Addis Ababa, Ethiopia. He founded ETHIO ቴክ with JayP, Ethio Tech AI and the ETN Ecosystem on TON.",
+      "description": "Jason Aaron Peters, known as JayP, is a South African technologist, broadcaster and founder born in Durban and raised in Addis Ababa, Ethiopia. He founded ETWJP Media, ETHIO ቴክ with JayP, Ethio Tech AI and the ETN Ecosystem on TON.",
       "disambiguatingDescription": "The Addis Ababa-based founder of ETHIO ቴክ with JayP, Ethio Tech AI and the ETN Ecosystem on TON; presenter at 105.3 Afro FM and former manager of the Addis Regency Hotel.",
       "birthPlace": {
         "@type": "Place",
@@ -63,11 +63,15 @@
         "am"
       ],
       "jobTitle": [
+        "Founder, ETWJP Media",
         "Founder and Host, ETHIO ቴክ with JayP",
         "Founder, Ethio Tech AI",
         "Founder, ETN Ecosystem"
       ],
       "worksFor": [
+        {
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#etwjp-media"
+        },
         {
           "@id": "https://jayp89.github.io/jasonpeters.ton/#ethio-tek-with-jayp"
         },
@@ -79,6 +83,9 @@
         }
       ],
       "affiliation": [
+        {
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#etwjp-media"
+        },
         {
           "@id": "https://jayp89.github.io/jasonpeters.ton/#ethio-tek-with-jayp"
         },
@@ -110,6 +117,11 @@
         "https://muckrack.com/jasonpeters-jayp",
         "https://www.crunchbase.com/person/jason-peters-efd3",
         "https://t.me/jasonpeters_et"
+      ],
+      "subjectOf": [
+        {
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#ebc-interview"
+        }
       ]
     },
     {
@@ -117,12 +129,11 @@
       "@id": "https://jayp89.github.io/jasonpeters.ton/#ethio-tek-with-jayp",
       "name": "ETHIO ቴክ with JayP",
       "alternateName": [
-        "ETHIO TECH with JayP",
-        "ETHIO TECH News"
+        "ETHIO TECH with JayP"
       ],
       "slogan": "የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል",
       "url": "https://ethio-tech.com",
-      "description": "Ethiopia's No. 1 technology channel, founded and hosted by Jason Peters (JayP) in Addis Ababa.",
+      "description": "Ethiopia's No. 1 technology channel, founded and hosted by Jason Peters (JayP) in Addis Ababa. ETHIO ቴክ with JayP is a part of ETWJP Media.",
       "founder": {
         "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
       },
@@ -132,6 +143,105 @@
         "https://www.tiktok.com/@ethio_jason",
         "https://t.me/ethiojay",
         "https://linktr.ee/ethio_jay"
+      ],
+      "parentOrganization": {
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#etwjp-media"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://jayp89.github.io/jasonpeters.ton/#etwjp-media",
+      "name": "ETWJP Media",
+      "url": "https://jayp89.github.io/jasonpeters.ton/etwjp-media/",
+      "description": "ETWJP Media is the Ethiopian media company founded by Jason Aaron Peters (JayP). It owns ETHIO ቴክ with JayP, ETHIO TECH NEWS (ethio-tech.com, since 2019) and Cyber Ethiopia.",
+      "slogan": "ETHIO ቴክ with JayP and ETHIO TECH NEWS are a part of ETWJP Media",
+      "email": "pr@ethio-tech.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "press",
+        "email": "pr@ethio-tech.com",
+        "availableLanguage": [
+          "en",
+          "am"
+        ]
+      },
+      "founder": {
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
+      },
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Addis Ababa, Ethiopia"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Addis Ababa",
+        "addressCountry": "ET"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Ethiopia"
+      },
+      "knowsLanguage": [
+        "en",
+        "am"
+      ],
+      "subOrganization": [
+        {
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#ethio-tek-with-jayp"
+        },
+        {
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#ethio-tech-news"
+        },
+        {
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#cyber-ethiopia"
+        }
+      ],
+      "brand": [
+        {
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#ethio-tek-with-jayp"
+        },
+        {
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#ethio-tech-news"
+        },
+        {
+          "@id": "https://jayp89.github.io/jasonpeters.ton/#cyber-ethiopia"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://jayp89.github.io/jasonpeters.ton/#ethio-tech-news",
+      "name": "ETHIO TECH NEWS",
+      "url": "https://ethio-tech.com",
+      "description": "ETHIO TECH NEWS is the Ethiopian technology news publication at ethio-tech.com, publishing in English, Amharic and Afaan Oromo since 2019. ETHIO TECH NEWS is a part of ETWJP Media.",
+      "foundingDate": "2019",
+      "founder": {
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
+      },
+      "parentOrganization": {
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#etwjp-media"
+      },
+      "email": "pr@ethio-tech.com",
+      "knowsLanguage": [
+        "en",
+        "am",
+        "om"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://jayp89.github.io/jasonpeters.ton/#cyber-ethiopia",
+      "name": "Cyber Ethiopia",
+      "description": "Cyber Ethiopia is the technology podcast hosted by Jason Peters (JayP). Cyber Ethiopia is a part of ETWJP Media.",
+      "founder": {
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
+      },
+      "parentOrganization": {
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#etwjp-media"
+      },
+      "knowsLanguage": [
+        "en",
+        "am"
       ]
     },
     {
@@ -180,6 +290,32 @@
       ],
       "provider": {
         "@id": "https://jayp89.github.io/jasonpeters.ton/#organization"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://jayp89.github.io/jasonpeters.ton/#ebc-interview",
+      "name": "የኔ ትውልድ ChatGPT ምዕራፍ ሁለት ክፍል 12",
+      "description": "Ethiopian Broadcasting Corporation (EBC) television interview with Jason Aaron Peters (JayP), founder of ETHIO ቴክ with JayP and ETWJP Media, on ChatGPT and Ethiopian technology. Broadcast by EBC (@EBCworld) in Amharic.",
+      "url": "https://youtu.be/SCK_w5aZtMU",
+      "contentUrl": "https://www.youtube.com/watch?v=SCK_w5aZtMU",
+      "embedUrl": "https://www.youtube.com/embed/SCK_w5aZtMU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SCK_w5aZtMU/hqdefault.jpg",
+      "duration": "PT39M49S",
+      "inLanguage": "am",
+      "about": {
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
+      },
+      "mentions": {
+        "@id": "https://jayp89.github.io/jasonpeters.ton/#jasonpeters"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ethiopian Broadcasting Corporation",
+        "alternateName": "EBC",
+        "sameAs": [
+          "https://www.youtube.com/@EBCworld"
+        ]
       }
     }
   ]

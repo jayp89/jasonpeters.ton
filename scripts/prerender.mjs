@@ -24,17 +24,17 @@ const identityGraph = JSON.parse(readFileSync(join(process.cwd(), 'identity.json
 // HTML so crawlers and AI overviews see the identity in the first response.
 // One <script id="identity-graph"> per page; the component updates it in
 // place on route changes instead of adding a duplicate.
-function withJsonLd(html, pageUrl, pageName) {
+function withJsonLd(html, pageUrl, pageName, pageType = 'ProfilePage', mainEntityId = `${CANONICAL_URL}#jasonpeters`) {
   const pageId = pageUrl === CANONICAL_URL
     ? `${CANONICAL_URL}#profile-page`
     : `${pageUrl}#profile-page`;
   const profilePage = {
-    '@type': 'ProfilePage',
+    '@type': pageType,
     '@id': pageId,
     url: pageUrl,
     name: pageName,
     isPartOf: { '@id': `${CANONICAL_URL}#website` },
-    mainEntity: { '@id': `${CANONICAL_URL}#jasonpeters` },
+    mainEntity: { '@id': mainEntityId },
     inLanguage: ['en', 'am'],
     dateModified: nowEAT(),
   };
@@ -88,6 +88,8 @@ const homeContent = `
   <h2>GitHub activity</h2>
   <p><a rel="me" href="https://github.com/jayp89">Jason Peters on GitHub (jayp89)</a></p>
   <p><a href="https://fulbek.com/call/AV-ejl8bSziSidK7hXku7Q">Book a consultation call on Fulbek</a></p><p><a href="/jasonpeters.ton/biography/">Read the full biography of Jason Peters</a></p>
+  <p>ETHIO ቴክ with JayP and ETHIO TECH NEWS are a part of <a href="/jasonpeters.ton/etwjp-media/">ETWJP Media</a>, the Ethiopian media company founded by Jason Aaron Peters.</p>
+  <p>Watch Jason Peters interviewed by the Ethiopian Broadcasting Corporation (EBC): <a href="https://youtu.be/SCK_w5aZtMU">የኔ ትውልድ ChatGPT ምዕራፍ ሁለት ክፍል 12</a> (39:49, Amharic).</p>
 </main>`;
 
 const biographyContent = `
@@ -131,6 +133,8 @@ const biographyContent = `
     <li><a rel="me" href="https://www.crunchbase.com/person/jason-peters-efd3">Jason Peters on Crunchbase</a></li>
     <li><a rel="me" href="https://www.crunchbase.com/organization/ethio-tech-ai">Ethio Tech AI on Crunchbase</a></li>
   </ul>
+  <p>ETHIO ቴክ with JayP and ETHIO TECH NEWS are a part of <a href="/jasonpeters.ton/etwjp-media/">ETWJP Media</a>, founded by Jason Aaron Peters.</p>
+  <p>Watch Jason Peters interviewed by the Ethiopian Broadcasting Corporation (EBC): <a href="https://youtu.be/SCK_w5aZtMU">የኔ ትውልድ ChatGPT ምዕራፍ ሁለት ክፍል 12</a> (39:49, Amharic).</p>
   <p><a href="/jasonpeters.ton/">Back to the Jason Peters portfolio home page</a></p>
 </main>`;
 
@@ -152,7 +156,46 @@ let bio = shell
 mkdirSync(join(dist, 'biography'), { recursive: true });
 writeFileSync(join(dist, 'biography', 'index.html'), withJsonLd(withContent(bio, biographyContent), `${CANONICAL_URL}biography/`, 'Biography of Jason Peters (JayP) | ETHIO ቴክ with JayP'));
 
+
+const etwjpContent = `
+<main>
+  <h1>ETWJP Media — ETHIO ቴክ with JayP &amp; ETHIO TECH NEWS</h1>
+  <p>ETWJP Media is the Ethiopian media company founded by <a href="/jasonpeters.ton/biography/">Jason Aaron Peters (JayP)</a> in Addis Ababa. It owns ETHIO ቴክ with JayP, ETHIO TECH NEWS and Cyber Ethiopia — the channel, the newsroom and the podcast telling Ethiopia's technology story in Amharic and English.</p>
+  <p>ETHIO ቴክ with JayP and ETHIO TECH NEWS are a part of ETWJP Media.</p>
+  <h2>ETHIO ቴክ with JayP</h2>
+  <p>የኢትዮጵያ ቁጥር 1 የቴክኖሎጂ ቻናል — Ethiopia's No. 1 technology channel, founded and hosted by Jason Aaron Peters (JayP), publishing technology reviews, tutorials and explainers in Amharic. ETHIO ቴክ with JayP is a part of ETWJP Media.</p>
+  <ul>
+    <li><a rel="me" href="https://www.youtube.com/@ethiotechj">ETHIO ቴክ with JayP on YouTube (@ethiotechj)</a></li>
+    <li><a rel="me" href="https://www.tiktok.com/@ethio_jason">ETHIO ቴክ with JayP on TikTok (@ethio_jason)</a></li>
+    <li><a rel="me" href="https://www.facebook.com/ethiojay">ETHIO ቴክ with JayP on Facebook (@ethiojay)</a></li>
+  </ul>
+  <h2>ETHIO TECH NEWS</h2>
+  <p>The Ethiopian technology news publication at <a href="https://ethio-tech.com">ethio-tech.com</a>, publishing news, reviews and step-by-step tutorials in English, Amharic and Afaan Oromo since 2019. ETHIO TECH NEWS is a part of ETWJP Media.</p>
+  <h2>Cyber Ethiopia</h2>
+  <p>The Cyber Ethiopia podcast, hosted by Jason Peters (JayP): conversations on Ethiopian technology, broadcasting, artificial intelligence and the builders shaping the country's digital future. Cyber Ethiopia is a part of ETWJP Media.</p>
+  <h2>Founder</h2>
+  <p>Jason Aaron Peters, known as JayP, is a South African technologist and broadcaster born in Durban and raised in Addis Ababa. He founded ETWJP Media, hosts ETHIO ቴክ with JayP and Cyber Ethiopia, and is Editor in Chief of ETHIO TECH NEWS.</p>
+  <h2>Press &amp; partnerships</h2>
+  <p>Media enquiries, interviews and brand partnerships: <a href="mailto:pr@ethio-tech.com">pr@ethio-tech.com</a></p>
+  <p><a href="/jasonpeters.ton/">Jason Peters (JayP) portfolio home</a> · <a href="/jasonpeters.ton/biography/">Biography of Jason Peters</a></p>
+</main>`;
+
+// ETWJP Media as a real directory index so /etwjp-media/ returns 200 on
+// GitHub Pages with its own title, description, canonical and an
+// AboutPage node whose mainEntity is the ETWJP Media Organization.
+let etwjp = shell
+  .replace('<title>Jason Peters (JayP) | ETHIO ቴክ with JayP</title>',
+           '<title>ETWJP Media — ETHIO ቴክ with JayP &amp; ETHIO TECH NEWS</title>')
+  .replace(/<meta name="description" content="[^"]*" \/>/,
+           '<meta name="description" content="ETWJP Media is the Ethiopian media company founded by Jason Aaron Peters (JayP). It owns ETHIO ቴክ with JayP, ETHIO TECH NEWS (ethio-tech.com, since 2019) and Cyber Ethiopia. Press: pr@ethio-tech.com." />')
+  .replace('<meta property="og:type" content="profile" />',
+           '<meta property="og:type" content="website" />')
+  .replaceAll('https://jayp89.github.io/jasonpeters.ton/"',
+              'https://jayp89.github.io/jasonpeters.ton/etwjp-media/"');
+mkdirSync(join(dist, 'etwjp-media'), { recursive: true });
+writeFileSync(join(dist, 'etwjp-media', 'index.html'), withJsonLd(withContent(etwjp, etwjpContent), `${CANONICAL_URL}etwjp-media/`, 'ETWJP Media — ETHIO ቴክ with JayP & ETHIO TECH NEWS', 'AboutPage', `${CANONICAL_URL}#etwjp-media`));
+
 // SPA fallback for any other clean path (GitHub Pages serves 404.html).
 writeFileSync(join(dist, '404.html'), withJsonLd(shell, CANONICAL_URL, 'Jason Peters (JayP) | ETHIO ቴክ with JayP'));
 
-console.log('Prerendered /, /biography/ and 404 fallback.');
+console.log('Prerendered /, /biography/, /etwjp-media/ and 404 fallback.');

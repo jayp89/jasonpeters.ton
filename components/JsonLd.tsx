@@ -10,6 +10,8 @@ import identityGraph from '../identity.json';
 export interface JsonLdProps {
   pageUrl?: string;
   pageName?: string;
+  pageType?: string;
+  mainEntityId?: string;
 }
 
 
@@ -26,17 +28,17 @@ function nowEAT(): string {
 const CANONICAL_URL = 'https://jayp89.github.io/jasonpeters.ton/';
 const PERSON_ID = `${CANONICAL_URL}#jasonpeters`;
 
-export function buildIdentityGraph(pageUrl: string, pageName: string) {
+export function buildIdentityGraph(pageUrl: string, pageName: string, pageType = 'ProfilePage', mainEntityId = PERSON_ID) {
   const pageId = pageUrl === CANONICAL_URL
     ? `${CANONICAL_URL}#profile-page`
     : `${pageUrl}#profile-page`;
   const profilePage = {
-    '@type': 'ProfilePage',
+    '@type': pageType,
     '@id': pageId,
     url: pageUrl,
     name: pageName,
     isPartOf: { '@id': `${CANONICAL_URL}#website` },
-    mainEntity: { '@id': PERSON_ID },
+    mainEntity: { '@id': mainEntityId },
     inLanguage: ['en', 'am'],
     dateModified: nowEAT(),
   };
@@ -50,9 +52,11 @@ export function buildIdentityGraph(pageUrl: string, pageName: string) {
 const JsonLd: React.FC<JsonLdProps> = ({
   pageUrl = CANONICAL_URL,
   pageName = 'Jason Peters (JayP) | ETHIO ቴክ with JayP',
+  pageType,
+  mainEntityId,
 }) => {
   useEffect(() => {
-    const graph = JSON.stringify(buildIdentityGraph(pageUrl, pageName));
+    const graph = JSON.stringify(buildIdentityGraph(pageUrl, pageName, pageType, mainEntityId));
     let script = document.getElementById('identity-graph') as HTMLScriptElement | null;
     if (!script) {
       script = document.createElement('script');
@@ -61,7 +65,7 @@ const JsonLd: React.FC<JsonLdProps> = ({
       document.head.appendChild(script);
     }
     script.textContent = graph;
-  }, [pageUrl, pageName]);
+  }, [pageUrl, pageName, pageType, mainEntityId]);
 
   return null;
 };

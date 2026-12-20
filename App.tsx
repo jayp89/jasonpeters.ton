@@ -8,6 +8,7 @@ import SplashScreen from './components/SplashScreen';
 import Background from './components/Background';
 import HomePage from './components/pages/HomePage';
 import BiographyPage from './components/pages/BiographyPage';
+import EtwjpMediaPage from './components/pages/EtwjpMediaPage';
 import { SOCIAL_LINKS } from './constants';
 import ethioTechLogo from './src/assets/logos/ethio-tech-logo';
 
@@ -72,6 +73,12 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
             >
               BUY $ETN
               <i className="fas fa-arrow-up-right-from-square text-[10px]" aria-hidden="true"></i>
+            </a>
+            <a
+              href={`${import.meta.env.BASE_URL}etwjp-media/`}
+              className="hidden md:inline-flex shrink-0 items-center px-3 py-2 font-orbitron font-bold tracking-wider text-xs text-gray-400 hover:text-[#CCFF00] transition-colors min-h-[40px]"
+            >
+              ETWJP MEDIA
             </a>
             {isHome && NAV_ITEMS.map((item) => (
               <a
@@ -168,6 +175,7 @@ const App: React.FC = () => {
                 <Routes>
                     <Route path="/" element={<HomePage />} />
                     <Route path="/biography" element={<BiographyPage />} />
+                    <Route path="/etwjp-media" element={<EtwjpMediaPage />} />
                     {/* Catch-all route to handle 404s or subpaths by redirecting to Home */}
                     <Route path="*" element={<Navigate to="/" replace />} />
                 </Routes>
