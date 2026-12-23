@@ -194,7 +194,7 @@ export const translations: Translations = {
         bio_chrono_row2_org: "105.3 Afro FM",
         bio_chrono_row2_role: "Presenter, Producer, Program Manager",
         bio_chrono_row2_notes: `Held multiple roles at Ethiopia's first private foreign-language radio station. He hosted "Rock 101 with JP."`,
-        bio_chrono_row3_period: "Sep 2011 - Jul 2012",
+        bio_chrono_row3_period: "2009 - Jul 2012",
         bio_chrono_row3_org: "Addis Regency Hotel",
         bio_chrono_row3_role: "Manager",
         bio_chrono_row3_notes: "Gained experience in hospitality sector management, customer service, and operations.",
@@ -233,7 +233,7 @@ export const translations: Translations = {
         bio_early_life_p4: `Peters' early professional life was characterized by demanding roles in management and media that collectively built his skills in business operations and public engagement.`,
         bio_early_life_p5: `His first major leadership role was as General Manager of <strong>Peters Industrial Enterprises PLC</strong> from 2008 to 2013. Immersed in the challenges of the industrial sector, his underlying passion for technology was evident. In 2011, he responded to a public call for the "Ubuntu Global Jam," confirming, "We Peters Industrial Enterprises PLC will be hosting the Ethiopian Jam." This action revealed his early efforts to cultivate a grassroots tech culture in Addis Ababa.`,
         bio_early_life_p6: `Concurrently, he embarked on a career that would define his public identity, joining <strong>105.3 Afro FM</strong> in June 2009. Over a six-year tenure, he held various roles, including presenter and producer, ultimately ascending to Program Manager. His time at Afro FM was a strategic immersion into the key demographic of tech early adopters. It was here that "JayP" became a recognized voice, building the public trust he would later leverage. He hosted "Rock 101 with JP," described as "ETHIOPIA'S FIRST AND ONLY ROCK SHOW," indicating a long-term passion for broadcasting.`,
-        bio_early_life_p7: `Further diversifying his skill set, Peters served as Manager at the <strong>Addis Regency Hotel</strong> from 2011 to 2012, sharpening his abilities in operational logistics and customer service.`,
+        bio_early_life_p7: `Further diversifying his skill set, Peters served as Manager at the <strong>Addis Regency Hotel</strong> from 2009 to July 2012, sharpening his abilities in operational logistics and customer service.`,
 
         // Marketing
         bio_marketing_title: "Mastering Marketing and Advertising (2013–2021)",
@@ -559,7 +559,7 @@ export const translations: Translations = {
         bio_chrono_row2_org: "105.3 Afro FM",
         bio_chrono_row2_role: "Ведущий, Продюсер, Программный менеджер",
         bio_chrono_row2_notes: `Занимал несколько должностей на первой в Эфиопии частной радиостанции на иностранном языке. Вел "Rock 101 with JP."`,
-        bio_chrono_row3_period: "Сен 2011 - Июл 2012",
+        bio_chrono_row3_period: "2009 - Июл 2012",
         bio_chrono_row3_org: "Addis Regency Hotel",
         bio_chrono_row3_role: "Менеджер",
         bio_chrono_row3_notes: "Получил опыт в управлении гостиничным сектором, обслуживании клиентов и операциях.",
@@ -598,7 +598,7 @@ export const translations: Translations = {
         bio_early_life_p4: `Ранняя профессиональная жизнь Питерса характеризовалась требовательными ролями в управлении и медиа, которые в совокупности сформировали его навыки в области бизнес-операций и взаимодействия с общественностью.`,
         bio_early_life_p5: `Его первая крупная руководящая роль была в качестве генерального директора <strong>Peters Industrial Enterprises PLC</strong> с 2008 по 2013 год. Погруженный в проблемы промышленного сектора, его скрытая страсть к технологиям была очевидна. В 2011 году он откликнулся на публичный призыв к "Ubuntu Global Jam", подтвердив: "Мы, Peters Industrial Enterprises PLC, будем проводить Ethiopian Jam". Это действие выявило его ранние усилия по развитию grassroots-технологической культуры в Аддис-Абебе.`,
         bio_early_life_p6: `Одновременно он начал карьеру, которая определит его общественный имидж, присоединившись к <strong>105.3 Afro FM</strong> в июне 2009 года. За шесть лет работы он занимал различные должности, включая ведущего и продюсера, в конечном итоге поднявшись до программного менеджера. Его время на Afro FM было стратегическим погружением в ключевую демографическую группу ранних последователей технологий. Именно здесь "JayP" стал узнаваемым голосом, завоевав общественное доверие, которое он позже использовал. Он вел "Rock 101 with JP", описанное как "ПЕРВОЕ И ЕДИНСТВЕННОЕ РОК-ШОУ ЭФИОПИИ", что указывает на давнюю страсть к радиовещанию.`,
-        bio_early_life_p7: `Далее диверсифицируя свой набор навыков, Питерс работал менеджером в <strong>Addis Regency Hotel</strong> с 2011 по 2012 год, оттачивая свои способности в операционной логистике и обслуживании клиентов.`,
+        bio_early_life_p7: `Далее диверсифицируя свой набор навыков, Питерс работал менеджером в <strong>Addis Regency Hotel</strong> с 2009 по июль 2012 года, оттачивая свои способности в операционной логистике и обслуживании клиентов.`,
         
         // Marketing
         bio_marketing_title: "Освоение маркетинга и рекламы (2013–2021)",
@@ -924,7 +924,7 @@ export const translations: Translations = {
         bio_chrono_row2_org: "105.3 አፍሮ ኤፍ ኤም",
         bio_chrono_row2_role: "አቅራቢ፣ ፕሮዲዩሰር፣ የፕሮግራም ሥራ አስኪያጅ",
         bio_chrono_row2_notes: `በኢትዮጵያ የመጀመሪያው የግል የውጭ ቋንቋ ሬዲዮ ጣቢያ ውስጥ በርካታ ሚናዎችን ተጫውቷል። "Rock 101 with JP" የተባለውን ፕሮግራም አቅርቧል።`,
-        bio_chrono_row3_period: "መስከረም 2011 - ሐምሌ 2012",
+        bio_chrono_row3_period: "2009 - ሐምሌ 2012",
         bio_chrono_row3_org: "አዲስ ሪጀንሲ ሆቴል",
         bio_chrono_row3_role: "ሥራ አስኪያጅ",
         bio_chrono_row3_notes: "በእንግዳ ተቀባይነት ዘርፍ አስተዳደር፣ በደንበኞች አገልግሎት እና በሥራ ክንዋኔዎች ልምድ አግኝቷል።",
@@ -963,7 +963,7 @@ export const translations: Translations = {
         bio_early_life_p4: `የፒተርስ ቀደምት የሙያ ህይወት በአስተዳደር እና በሚዲያ ውስጥ ባሉ ከባድ ሚናዎች ተለይቶ ይታወቃል፣ ይህም በንግድ ስራዎች እና በህዝብ ተሳትፎ ላይ ያለውን ችሎታ በጋራ ገንብቷል።`,
         bio_early_life_p5: `የመጀመሪያው ዋና የአመራር ሚና ከ2008 እስከ 2013 በ<strong>ፒተርስ ኢንዱስትሪያል ኢንተርፕራይዞች ኃ/የተ/የግ/ማ</strong> ውስጥ እንደ ዋና ሥራ አስኪያጅ ነበር። በኢንዱስትሪው ዘርፍ ተግዳሮቶች ውስጥ ተጠምቆ፣ ለቴክኖሎጂ ያለው ስሜት ግልጽ ነበር። በ2011 "ኡቡንቱ ግሎባል ጃም" ለተባለው ህዝባዊ ጥሪ ምላሽ ሰጥቷል፣ "እኛ ፒተርስ ኢንዱስትሪያል ኢንተርፕራይዞች ኃ/የተ/የግ/ማ የኢትዮጵያን ጃም እናስተናግዳለን" በማለት አረጋግጧል። ይህ ድርጊት በአዲስ አበባ ውስጥ የስር-ተኮር የቴክኖሎጂ ባህልን ለማዳበር ያደረገውን ቀደምት ጥረት ያሳያል።`,
         bio_early_life_p6: `በተመሳሳይ ጊዜ፣ የህዝብ ማንነቱን የሚገልጽ ስራ ጀመረ፣ በሰኔ 2009 <strong>105.3 አፍሮ ኤፍ ኤም</strong>ን ተቀላቀለ። በስድስት ዓመታት ቆይታው አቅራቢ እና ፕሮዲዩሰርን ጨምሮ የተለያዩ ሚናዎችን ተጫውቷል፣ በመጨረሻም ወደ ፕሮግራም ሥራ አስኪያጅነት አደገ። በአፍሮ ኤፍ ኤም ያሳለፈው ጊዜ በቴክኖሎጂ ቀደምት ተቀባዮች ቁልፍ ስነ-ህዝብ ውስጥ ስትራቴጂካዊ ጥምቀት ነበር። "JayP" እውቅና ያገኘ ድምጽ የሆነው እዚህ ነበር፣ በኋላ ላይ የሚጠቀምበትን የህዝብ አመኔታ በመገንባት። "የኢትዮጵያ የመጀመሪያ እና ብቸኛ የሮክ ትርኢት" ተብሎ የተገለጸውን "Rock 101 with JP" የተባለውን ፕሮግራም አቅርቧል፣ ይህም ለብሮድካስቲንግ የረጅም ጊዜ ፍቅር እንዳለው ያሳያል።`,
-        bio_early_life_p7: `ችሎታውን የበለጠ በማብዛት፣ ፒተርስ ከ2011 እስከ 2012 በ<strong>አዲስ ሪጀንሲ ሆቴል</strong> ውስጥ እንደ ሥራ አስኪያጅ ሆኖ አገልግሏል፣ በኦፕሬሽናል ሎጂስቲክስ እና በደንበኞች አገልግሎት ላይ ያለውን ችሎታ በማሻሻል።`,
+        bio_early_life_p7: `ችሎታውን የበለጠ በማብዛት፣ ፒተርስ ከ2009 እስከ ሐምሌ 2012 በ<strong>አዲስ ሪጀንሲ ሆቴል</strong> ውስጥ እንደ ሥራ አስኪያጅ ሆኖ አገልግሏል፣ በኦፕሬሽናል ሎጂስቲክስ እና በደንበኞች አገልግሎት ላይ ያለውን ችሎታ በማሻሻል።`,
 
         // Marketing
         bio_marketing_title: "ግብይት እና ማስታወቂያን መቆጣጠር (2013-2021)",
@@ -1289,7 +1289,7 @@ export const translations: Translations = {
         bio_chrono_row2_org: "105.3 Afro FM",
         bio_chrono_row2_role: "Dhiyeessaa, Qopheessaa, Hogganaa Sagantaa",
         bio_chrono_row2_notes: `Raadiyoo afaan alaa dhuunfaa kan Itoophiyaa kan jalqabaa irratti gaheewwan adda addaa qaba ture. "Rock 101 with JP" dhiyeesseera.`,
-        bio_chrono_row3_period: "Fulbaana 2011 - Adoolessa 2012",
+        bio_chrono_row3_period: "2009 - Adoolessa 2012",
         bio_chrono_row3_org: "Addis Regency Hotel",
         bio_chrono_row3_role: "Hogganaa",
         bio_chrono_row3_notes: "Bulchiinsa damee keessummeessummaa, tajaajila maamilaa fi hojiiwwan keessatti muuxannoo argate.",
@@ -1328,7 +1328,7 @@ export const translations: Translations = {
         bio_early_life_p4: `Jireenyi ogummaa Peters duraanii gaheewwan cimaa bulchiinsa fi miidiyaa keessatti kan ibsamu yoo ta'u, kunis walitti dhufee dandeettii isaa hojiiwwan daldalaa fi hirmaannaa ummataa irratti cimsate.`,
         bio_early_life_p5: `Gaheen isaa inni guddaan inni jalqabaa <strong>Peters Industrial Enterprises PLC</strong> keessatti Hogganaa Olaanaa ta'ee bara 2008 hanga 2013tti ture. Rakkoolee damee industirii keessa osoo jiruu, jaalalli teeknooloojiif qabu ifa ture. Bara 2011, waamicha ummataa "Ubuntu Global Jam" f deebii kennee, "Nutis Peters Industrial Enterprises PLC, Jamii Itoophiyaa ni qopheessina" jedhee mirkaneesse. Gochi kun Finfinnee keessatti aadaa teeknooloojii sadarkaa gadii horachuuf yaalii inni dura godhe agarsiisa.`,
         bio_early_life_p6: `Wal-fakkaataan, hojii eenyummaa ummataa isaa ibsu jalqabe, Waxabajjii 2009 <strong>105.3 Afro FM</strong>tti makame. Waggoota jahaaf, gaheewwan adda addaa qaba ture, dhiyeessaa fi qopheessaa dabalatee, dhuma irrattis gara Hogganaa Sagantaatti ol guddate. Yeroon isaa Afro FM keessatti garee demogiraafii ijoo fudhattoota teeknooloojii duraanii keessatti of-cuuphuu tarsiimoo ture. Asitti "JayP" sagalee beekamaa ta'e, amantaa ummataa kan booda itti fayyadamu ijaare. Inni "Rock 101 with JP", "SHOOWII ROOKII ITOOPHIYAA KAN JALQABAA FI TOKKO QOFFA" jedhamee ibsame, dhiyeesseera, kunis jaalala yeroo dheeraa tamsaasaaf qabu agarsiisa.`,
-        bio_early_life_p7: `Dandeettii isaa daran babal'isaa, Peters <strong>Addis Regency Hotel</strong> keessatti Hogganaa ta'ee bara 2011 hanga 2012tti hojjete, dandeettii isaa loojistikii hojii fi tajaajila maamilaa irratti cimsate.`,
+        bio_early_life_p7: `Dandeettii isaa daran babal'isaa, Peters <strong>Addis Regency Hotel</strong> keessatti Hogganaa ta'ee bara 2009 hanga Adoolessa 2012tti hojjete, dandeettii isaa loojistikii hojii fi tajaajila maamilaa irratti cimsate.`,
         
         // Marketing
         bio_marketing_title: "Gabaa fi Beeksisa Sirriitti Hubachuu (2013–2021)",

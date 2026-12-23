@@ -12,7 +12,7 @@ import { JourneyItem, SocialLink, EcosystemProject } from './types';
 export const JOURNEY_DATA: JourneyItem[] = [
   { companyKey: "journey_1_company", roleKey: "journey_1_role", period: "Apr 2008 - Apr 2013", logoUrl: petersIndustrialLogo },
   { companyKey: "journey_2_company", roleKey: "journey_2_role", period: "Jun 2009 - Oct 2015", logoUrl: afroFmLogo },
-  { companyKey: "journey_3_company", roleKey: "journey_3_role", period: "Sep 2011 - Jul 2012", logoUrl: addisRegencyLogo },
+  { companyKey: "journey_3_company", roleKey: "journey_3_role", period: "2009 - Jul 2012", logoUrl: addisRegencyLogo },
   { companyKey: "journey_4_company", roleKey: "journey_4_role", period: "Dec 2013 - Nov 2021", logoUrl: bunifuLogo },
   { companyKey: "journey_5_company", roleKey: "journey_5_role", period: "Sep 2014 - Oct 2015", logoUrl: afroFmLogo },
   { companyKey: "journey_6_company", roleKey: "journey_6_role", period: "Dec 2019 - Present", logoUrl: ethiotechAiLogo },
