@@ -57,7 +57,7 @@ const homeContent = `
   <ul>
     <li>Peters Industrial Enterprises PLC — General Manager, 2008–2013</li>
     <li>105.3 Afro FM — Presenter, Producer and Program Manager, 2009–2015</li>
-    <li>Addis Regency Hotel — Manager, 2011–2012</li>
+    <li>Addis Regency Hotel — Manager, 2009–Jul 2012</li>
     <li>Bunifu Advertising — General Partner and Marketing Director, 2013–2021</li>
     <li>Ethio Tech AI and Maqdala-AI — Founder and CEO, 2019–present</li>
     <li>ETHIO ቴክ with JayP — Founder and Host, 2019–present</li>
